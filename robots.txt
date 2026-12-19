@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aidenblog.github.io/bboddo.github.io/sitemap.xml
