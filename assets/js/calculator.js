@@ -301,7 +301,7 @@
   function estimateInsurance(grossAnnual) {
     if (grossAnnual <= 0) return 0;
     var m = grossAnnual / 12;
-    var floor10 = function (x) { return Math.floor(x / 10) * 10; };
+    var floor10 = function (x) { return Math.floor(x / 10 + 1e-6) * 10; };
     // 국민연금 4.75% (기준소득월액 상한 6,590,000원, 2026.7~2027.6)
     var npBase = Math.min(m, 6590000);
     var np = floor10(npBase * 0.0475);
@@ -470,10 +470,10 @@
 
   // ---------- 초기화/예시 ----------
   var EXAMPLE = {
-    gross: 5000, dependents: 1, children: 1,
-    cheongyak: 0, card: 1200, cash: 600, culture: 60, market: 120,
+    gross: 6000, dependents: 1, children: 1,
+    cheongyak: 120, card: 1200, cash: 600, culture: 60, market: 120,
     rentMonthly: 60, rentEligible: true,
-    pension: 300, irp: 300, gohyang: 20, medical: 100, prepaid: ''
+    pension: 300, irp: 300, gohyang: 20, medical: 300, prepaid: ''
   };
   var EMPTY = {
     gross: '', dependents: 0, children: 0, cheongyak: '', card: '', cash: '', culture: '', market: '',
