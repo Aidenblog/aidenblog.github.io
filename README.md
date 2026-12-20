@@ -23,6 +23,8 @@ tools/unemployment-calculator/
   index.html                            2026 실업급여(구직급여) 계산기 (3호기)
 tools/severance-calculator/
   index.html                            2026 퇴직금 & 퇴직소득세 실수령 계산기 (4호기)
+tools/deposit-calculator/
+  index.html                            2026 예·적금 이자 & 세후 실수령액 계산기 (5호기)
 guides/tax-refund/index.html            국세 환급금 조회·수령 방법
 guides/hidden-money/index.html          숨은 보험금·휴면예금 조회·환급 방법
 guides/nhis-refund/index.html           건강보험 환급금 조회·신청 방법
@@ -34,11 +36,13 @@ guides/pension-irp-tax-credit/index.html 2026 연금저축·IRP 세액공제 총
 guides/cheongyak-tax-deduction/index.html 2026 주택청약종합저축 소득공제 총정리
 guides/culture-fitness-deduction/index.html 2026 문화비·헬스장 소득공제 총정리
 guides/hometown-donation/index.html     2026 고향사랑기부제 세액공제 총정리
+guides/earned-income-credit/index.html  2026 근로장려금·자녀장려금 조건·금액 총정리
 assets/css/style.css                    공용 스타일 (반응형·인쇄)
 assets/js/calculator.js                 연말정산 계산기 로직 (브라우저 전용, 서버 전송 없음)
 assets/js/salary-calculator.js          실수령액 계산기 로직 (브라우저 전용)
 assets/js/unemployment-calculator.js    실업급여 계산기 로직 (브라우저 전용)
 assets/js/severance-calculator.js       퇴직금 계산기 로직 (브라우저 전용)
+assets/js/deposit-calculator.js         예·적금 이자 계산기 로직 (브라우저 전용)
 assets/img/*.png                        가이드 대표 카드 이미지
 sitemap.xml, robots.txt, favicon.svg, 404.html
 ```
@@ -74,6 +78,14 @@ sitemap.xml, robots.txt, favicon.svg, 404.html
 - 환산산출세액 = (환산급여 − 환산급여공제) × 기본세율(6/15/24/35/38/40/42/45%) − 누진공제, 산출세액 = 환산산출세액 × 근속연수 ÷ 12(원 미만 절사), 지방소득세 = 산출세액 × 10%(10원 미만 절사)
 - IRP 계좌 수령 시 과세이연, 55세 이후 연금수령 시 실제 수령연차 10년 이하 30%·10~20년 40%·20년 초과 50% 감면(2026.1.1. 이후 연금수령분부터)
 - 검증: `work/verify_severance.py`(Python 독립 계산 + quickjs로 JS 실행 대조) — 3년·1,200만 / 7년·4,500만 / 15년·1억 2,000만 및 통합 케이스 일치 확인
+
+## 예·적금 이자 계산기 기준 (2026년)
+
+- 정기예금 단리: 원금 × 연이율 × (개월 ÷ 12), 월복리: 원금 × ((1 + 연이율/12)^개월 − 1)
+- 정기적금 단리: 월납입액 × (연이율/12) × (개월 × (개월 + 1) ÷ 2), 월복리: 월납입액 × (((1 + 연이율/12)^개월 − 1) ÷ (연이율/12)) × (1 + 연이율/12) − 총납입원금
+- 일반과세 15.4%(소득세 14% + 지방소득세 1.4%), 상호금융 세금우대 1.4%(농어촌특별세), 상호금융 저율과세 5.9%(소득세 5% + 농특세 0.9%, 2026년 가입분), 비과세종합저축 0%
+- 세전 이자·각 세목은 원 미만 절사, 세후 연환산 수익률 = 세후 이자 ÷ 납입 원금 × 12 ÷ 가입개월 수
+- 검증: `work/verify_deposit.py`(Python Fraction 독립 계산 + quickjs로 JS 실행 대조) — 예금/적금 × 단리/월복리 × 과세구분 4종 16조합 및 추가 9케이스 일치 확인
 
 > 간이 추정치이며 세무·법률 자문이 아닙니다. 자세한 가정은 계산기 페이지 하단에 표시됩니다.
 
