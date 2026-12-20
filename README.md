@@ -27,6 +27,8 @@ guides/nhis-refund/index.html           건강보험 환급금 조회·신청 �
 guides/kpass/index.html                 K-패스 모두의 카드 교통비 환급 총정리
 guides/telecom-refund/index.html        통신비 미환급액 조회·환급 방법 총정리
 guides/unemployment-benefit/index.html  2026 실업급여 조건·금액·신청 방법 총정리
+guides/wolse-tax-credit/index.html       2026 월세 세액공제 조건·금액 총정리
+guides/pension-irp-tax-credit/index.html 2026 연금저축·IRP 세액공제 총정리
 assets/css/style.css                    공용 스타일 (반응형·인쇄)
 assets/js/calculator.js                 연말정산 계산기 로직 (브라우저 전용, 서버 전송 없음)
 assets/js/salary-calculator.js          실수령액 계산기 로직 (브라우저 전용)
@@ -67,4 +69,4 @@ sitemap.xml, robots.txt, favicon.svg, 404.html
 
 ## 가이드 원고 변환
 
-가이드 6편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다.
+가이드 8편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다.
