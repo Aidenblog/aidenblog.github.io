@@ -249,6 +249,7 @@
       return {
         key: key,
         label: METHODS[key].label,
+        short: METHODS[key].short,
         firstPayment: c.firstPayment,
         lastPayment: c.lastPayment,
         totalInterest: c.totalInterest,
@@ -406,7 +407,7 @@
       r.comparison.forEach(function (c) {
         var cur = c.key === r.method ? ' class="current"' : '';
         ch += '<tr' + cur + '>' +
-          '<td>' + esc(c.label) + '</td>' +
+          '<td>' + esc(c.short || c.label) + '</td>' +
           '<td class="num">' + esc(fmtWon(c.firstPayment)) + '</td>' +
           '<td class="num">' + esc(fmtWon(c.lastPayment)) + '</td>' +
           '<td class="num">' + esc(fmtWon(c.totalInterest)) + '</td>' +
