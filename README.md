@@ -40,6 +40,13 @@ sitemap.xml, robots.txt, favicon.svg, 404.html
 
 > 간이 추정치이며 세무·법률 자문이 아닙니다. 자세한 가정은 계산기 페이지 하단에 표시됩니다.
 
+## 폰트
+
+- 웹: **SUIT (수트)** v2.0.5 (SUNN, https://sun.fo/suit) — SIL Open Font License 1.1, 상업적 이용 가능.
+  `assets/css/style.css` 상단에서 jsDelivr(`sun-typeface/SUIT@2.0.5`) 가변 웹폰트(Variable woff2)를 `@import`하고 `font-family` 첫 순위로 둡니다.
+- 요약 카드 이미지: 같은 SUIT 정적 TTF(Regular/Bold)로 `downloads/nada0429-draft-2026-12-16/make_*_card.py`가 렌더링합니다.
+- SUIT에 없는 글리프(`—` U+2014, `›` U+203A)는 카드에서는 `―`(U+2015)와 직접 그린 꺾쇠로 대체합니다.
+
 ## 가이드 원고 변환
 
 가이드 3편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다.
