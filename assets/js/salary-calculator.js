@@ -135,7 +135,7 @@
   // ---------- 계산 ----------
   function compute(st) {
     var warnings = [];
-    var monthlyGross = st.mode === 'annual' ? st.amount / 12 : st.amount;
+    var monthlyGross = st.mode === 'annual' ? Math.round(st.amount / 12) : Math.round(st.amount);
     var nonTax = Math.min(st.nonTaxMonthly || 0, monthlyGross);
     var monthlyTaxable = Math.max(0, monthlyGross - nonTax);
 
