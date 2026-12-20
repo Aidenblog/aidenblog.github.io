@@ -1,15 +1,15 @@
-# Aidenblog 생활금융 (bboddo.github.io)
+# Aidenblog 생활금융 (aidenblog.github.io)
 
 연말정산 환급 계산기와 환급금·숨은돈 가이드를 제공하는 정적 사이트입니다.
 
-- **라이브 URL**: https://aidenblog.github.io/bboddo.github.io/
-- **저장소**: `Aidenblog/bboddo.github.io` (PUBLIC)
+- **라이브 URL**: https://aidenblog.github.io/
+- **저장소**: `Aidenblog/aidenblog.github.io` (PUBLIC)
 - **배포 방식**: GitHub Pages (레거시 빌드) — **`gh-pages` 브랜치 루트**를 배포 소스로 사용합니다.
   - 기본 브랜치는 `main`입니다. 수정 후 아래처럼 두 브랜치에 함께 푸시하세요.
     ```bash
     git push origin main main:gh-pages
     ```
-  - 푸시 후 30초~1분 안에 Pages가 자동 빌드됩니다. (`gh api repos/Aidenblog/bboddo.github.io/pages --jq .status`)
+  - 푸시 후 30초~1분 안에 Pages가 자동 빌드됩니다. (`gh api repos/Aidenblog/aidenblog.github.io/pages --jq .status`)
 
 ## 폴더 구조
 
