@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 대출 이자 &amp; 월 상환액 계산기 — 원리금균등·원금균등·만기일시 비교 | Aidenblog 생활금융</title>
+<meta name="description" content="2026년 기준 대출 이자 &amp; 월 상환액 계산기. 대출 금액·연 이자율·대출 기간·거치기간을 넣고 원리금균등상환·원금균등상환·만기일시상환을 고르면 첫 달 월 상환액, 총 납입 이자, 총 상환액, 이자 비율과 세 가지 상환 방식 비교표, 연차별·월별 상환 스케줄을 바로 계산합니다. DSR·스트레스 DSR·중도상환수수료 2025~2026년 개편 안내 포함.">
+<meta name="keywords" content="대출 계산기, 대출 이자 계산기, 월 상환액 계산기, 이자 계산기, 원리금균등상환, 원금균등상환, 만기일시상환, 거치기간, 대출 이자 계산, 주택담보대출 계산기, 신용대출 이자, 2026 대출 금리, 상환 스케줄, 총 납입 이자, DSR, 총부채원리금상환비율, 스트레스 DSR, 중도상환수수료, 2026 중도상환수수료, 대출 갈아타기, 원리금균등 계산 공식, 대출 한도">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0e2a44">
+<link rel="canonical" href="https://aidenblog.github.io/tools/loan-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aidenblog 생활금융">
+<meta property="og:title" content="2026 대출 이자 &amp; 월 상환액 계산기 — 원리금균등·원금균등·만기일시 비교">
+<meta property="og:description" content="대출 금액·연이율·기간을 넣고 원리금균등·원금균등·만기일시 상환 방식을 비교해 월 상환액과 총 이자를 1분 만에 확인하세요.">
+<meta property="og:url" content="https://aidenblog.github.io/tools/loan-calculator/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261220i">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026 대출 이자 & 월 상환액 계산기",
+  "url": "https://aidenblog.github.io/tools/loan-calculator/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "대출 금액·연 이자율·대출 기간·거치기간을 입력하고 원리금균등상환·원금균등상환·만기일시상환을 비교해 첫 달 월 상환액·총 납입 이자·총 상환액·이자 비율과 연차별·월별 상환 스케줄을 계산하는 무료 웹 계산기.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "원리금균등·원금균등·만기일시상환은 어떻게 다른가?",
+      "acceptedAnswer": { "@type": "Answer", "text": "원리금균등상환은 매월 원금과 이자를 합친 금액이 같고, 원금균등상환은 매월 같은 원금에 남은 잔액의 이자를 더해 첫 달 부담이 가장 크고 매월 줄어듭니다. 만기일시상환은 기간 중 이자만 내다가 만기에 원금을 한 번에 갚는 방식입니다. 이자율이 0보다 크면 같은 조건에서 총 이자는 원금균등, 원리금균등, 만기일시 순으로 적습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "1억 원을 연 4.2%로 10년 동안 빌리면 월 상환액과 총 이자는 얼마인가?",
+      "acceptedAnswer": { "@type": "Answer", "text": "거치기간 없이 원 단위 반올림으로 계산하면 원리금균등상환은 첫 달 1,021,984원(매월 거의 같은 금액)이고 총 이자 22,638,044원, 총 상환액 122,638,044원입니다. 원금균등상환은 첫 달 1,183,333원에서 마지막 달 836,290원까지 줄어들며 총 이자 21,175,000원, 만기일시상환은 매월 이자 350,000원만 내고 만기에 1억 원을 갚아 총 이자 42,000,000원입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "거치기간을 두면 상환액은 어떻게 되나?",
+      "acceptedAnswer": { "@type": "Answer", "text": "거치기간에는 원금을 갚지 않고 이자만 냅니다. 그 기간만큼 본상환 기간이 줄어들어 원리금균등·원금균등의 월 상환액과 총 이자가 늘어납니다. 1억 원·연 4.2%·10년 원리금균등에서 거치기간 12개월을 두면 월 상환액이 1,021,984원에서 1,113,525원으로, 총 이자가 22,638,044원에서 24,460,711원으로 늘어납니다. 만기일시상환은 원래 매월 이자만 내므로 거치기간 유무에 따른 차이가 없습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "DSR이란 무엇이고 2026년 한도는 어떻게 되나?",
+      "acceptedAnswer": { "@type": "Answer", "text": "DSR(총부채원리금상환비율)은 연간 소득에서 모든 가계대출의 1년 원리금 상환액이 차지하는 비율입니다. 총대출액(신청액 포함)이 1억 원을 넘는 차주는 은행 40%, 제2금융권 50% 이내에서 대출을 받을 수 있습니다. 예를 들어 연소득 6,000만 원이면 은행 DSR 40% 기준으로 연 원리금 상환액이 2,400만 원을 넘지 않아야 합니다. 실제 한도는 DSR·LTV·가격별 한도 가운데 가장 낮은 값으로 정해집니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "스트레스 DSR은 실제로 내는 이자를 올리나?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 스트레스 DSR은 대출 심사 때만 금리를 더해 한도를 보수적으로 계산하는 제도이고 실제 대출금리는 바뀌지 않습니다. 2026년 하반기 기준(2027년 상반기까지 유지) 수도권·규제지역 주택담보대출 변동형 등은 3.0%p, 지방 주택담보대출은 2단계로 1.5%의 50%인 0.75%p, 신용·기타대출은 1.5%p(신용대출 총 잔액 1억 원 초과 시)가 더해집니다. 만기까지 금리가 고정된 대출은 가산되지 않습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "중도상환수수료는 얼마나 내고 2025~2026년 개편으로 어떻게 달라졌나?",
+      "acceptedAnswer": { "@type": "Answer", "text": "중도상환수수료는 원칙적으로 부과가 금지되지만 대출 실행일부터 3년 이내에 갚으면 예외적으로 실비용 범위에서 부과됩니다. 2025년 1월 13일 이후 체결한 계약부터 자금운용 기회비용과 행정·모집비용만 반영하는 개편이 시행되어 5대 시중은행 주택담보대출 평균 수수료율이 고정금리 1.40%·변동금리 1.20%에서 모두 0.65% 수준으로 내려갔습니다. 2026년 1월 재산정에서는 금리 하락기 기회비용이 반영되어 일부 은행 요율이 다시 올라 5대 은행 담보대출 고정 0.59~0.75%, 변동 0.55~0.95%, 신용대출 0.01~0.20% 수준입니다. 상호금융·새마을금고도 2026년 1월 1일 취급분부터 실비용 기준으로 바뀌어 담보대출이 0.6~0.9%대(조합별 상이)로 낮아졌습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "중도상환수수료는 3년이 지나면 없어지나? 갈아타면 어떻게 되나?",
+      "acceptedAnswer": { "@type": "Answer", "text": "대출 실행일부터 3년이 지난 뒤 갚으면 중도상환수수료는 0원입니다. 다만 다른 은행으로 대환하거나 재대출하면 새 계약으로 보아 대환일 기준 요율이 적용되고 3년 부과기간도 다시 시작됩니다. 요율은 계약을 체결한 시점의 공시 요율을 따르며, 제도가 개편되어도 이미 받은 대출에는 소급 적용되지 않습니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Aidenblog 생활금융 홈">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Aidenblog 생활금융<small>환급금·절세·숨은돈 도구함</small></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../../index.html">홈</a>
+      <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+      <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+      <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+      <a href="../../guides/kpass/index.html">교통비 환급</a>
+      <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+      <a href="../../guides/wolse-tax-credit/index.html">월세 공제</a>
+      <a href="../../guides/pension-irp-tax-credit/index.html">연금·IRP</a>
+      <a href="../salary-calculator/index.html">실수령액 계산기</a>
+      <a href="../yearend-settlement-calculator/index.html">연말정산 계산기</a>
+      <a class="nav-cta" href="./index.html" aria-current="page">대출 이자 계산기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="tool-hero">
+    <div class="wrap">
+      <p class="breadcrumb" style="padding-top:0"><a href="../../index.html">홈</a><span>›</span>도구<span>›</span>대출 이자 계산기</p>
+      <h1>2026 대출 이자 &amp; 월 상환액 계산기</h1>
+      <p>대출 금액·연 이자율·대출 기간을 넣고 <strong>원리금균등상환 · 원금균등상환 · 만기일시상환</strong>을 골라 비교하면 <strong>첫 달 월 상환액·총 납입 이자·총 상환액·이자 비율</strong>과 <strong>연차별·월별 상환 스케줄</strong>을 바로 계산해 드립니다. 거치기간도 넣을 수 있고, 입력한 금액은 서버로 전송되지 않고 이 브라우저에서만 계산됩니다.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="calc-layout">
+      <!-- 입력 폼 -->
+      <form class="calc-form" id="calcForm" novalidate>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+          <button type="button" class="link-btn" id="exampleBtn">예시값으로 채워보기</button>
+          <span style="color:#cbd5e1">·</span>
+          <button type="button" class="link-btn" id="resetBtn">입력 초기화</button>
+        </div>
+
+        <fieldset class="fieldset">
+          <legend>1. 대출 금액과 연 이자율</legend>
+          <p class="fs-note">대출 금액은 <strong>만 원 단위</strong>로 입력합니다. 예: 1억 원이면 10000을 입력하세요.</p>
+          <div class="field-grid">
+            <div class="field full">
+              <label for="amount">대출 금액 (원금)</label>
+              <div class="input-wrap">
+                <input type="number" id="amount" name="amount" inputmode="numeric" min="0" step="1" placeholder="예: 10000">
+                <span class="unit">만원</span>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn amount-preset" data-amount="5000">5,000만</button>
+                <button type="button" class="preset-btn amount-preset" data-amount="10000">1억</button>
+                <button type="button" class="preset-btn amount-preset" data-amount="20000">2억</button>
+                <button type="button" class="preset-btn amount-preset" data-amount="30000">3억</button>
+                <button type="button" class="preset-btn amount-preset" data-amount="50000">5억</button>
+              </div>
+              <span class="hint">1억 원 = 10000만 원 · 5,000만 원 = 5000만 원</span>
+            </div>
+            <div class="field">
+              <label for="annualRate">연 이자율 (%)</label>
+              <div class="input-wrap">
+                <input type="number" id="annualRate" name="annualRate" inputmode="decimal" min="0" max="30" step="0.01" placeholder="예: 4.2">
+                <span class="unit">%</span>
+              </div>
+              <span class="hint">상품에 표시된 연이율(소수 둘째 자리까지). 월 이율은 연이율 ÷ 12로 계산합니다.</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>2. 대출 기간과 상환 방식</legend>
+          <p class="fs-note">기간은 <strong>년 또는 개월</strong> 중 편한 단위로 입력하세요. 빠른 선택을 누르면 년 단위로 자동 설정됩니다.</p>
+          <div class="field-grid">
+            <div class="field full">
+              <label for="term">대출 기간</label>
+              <div style="display:flex;gap:8px;align-items:center">
+                <div class="input-wrap" style="flex:1">
+                  <input type="number" id="term" name="term" inputmode="numeric" min="0" step="1" placeholder="예: 10">
+                  <span class="unit" id="termUnit">년</span>
+                </div>
+                <div class="mode-toggle" role="group" aria-label="기간 단위">
+                  <button type="button" class="mode-btn unit-btn active" data-unit="year" aria-pressed="true">년</button>
+                  <button type="button" class="mode-btn unit-btn" data-unit="month" aria-pressed="false">개월</button>
+                </div>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn term-preset" data-years="1">1년</button>
+                <button type="button" class="preset-btn term-preset" data-years="3">3년</button>
+                <button type="button" class="preset-btn term-preset" data-years="5">5년</button>
+                <button type="button" class="preset-btn term-preset" data-years="10">10년</button>
+                <button type="button" class="preset-btn term-preset" data-years="20">20년</button>
+                <button type="button" class="preset-btn term-preset" data-years="30">30년</button>
+              </div>
+              <span class="hint">년 단위로 바꾸면 입력한 개월 수가 년으로 환산됩니다(예: 120개월 → 10년).</span>
+            </div>
+            <div class="field full">
+              <span class="field-label">상환 방식</span>
+              <div class="mode-toggle wrap" role="group" aria-label="상환 방식">
+                <button type="button" class="mode-btn method-btn active" data-method="equal" aria-pressed="true">원리금균등상환</button>
+                <button type="button" class="mode-btn method-btn" data-method="principal" aria-pressed="false">원금균등상환</button>
+                <button type="button" class="mode-btn method-btn" data-method="bullet" aria-pressed="false">만기일시상환</button>
+              </div>
+              <span class="hint" id="methodHint">매월 원금과 이자를 합친 같은 금액을 납부합니다. 소득이 일정한 직장인에게 많이 쓰입니다.</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>3. 거치기간 (선택)</legend>
+          <p class="fs-note">거치기간에는 <strong>원금을 갚지 않고 이자만</strong> 냅니다. 기본 0개월이며 <strong>대출 기간보다 짧아야</strong> 합니다.</p>
+          <div class="field-grid">
+            <div class="field">
+              <label for="grace">거치기간</label>
+              <div class="input-wrap">
+                <input type="number" id="grace" name="grace" inputmode="numeric" min="0" step="1" placeholder="0 (없음)">
+                <span class="unit">개월</span>
+              </div>
+              <span class="hint">예: 12를 입력하면 첫 1년은 매월 이자만 냅니다. 비워 두면 0개월로 계산합니다.</span>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+
+      <!-- 결과 -->
+      <section class="calc-result" aria-label="계산 결과">
+        <div class="result-main" aria-live="polite">
+          <div class="label">월 상환액 (거치 후 본상환 첫 달)</div>
+          <div class="amount" id="resAmount">0원</div>
+          <span class="res-badge cap" id="resBadge" style="display:none">원리금균등상환</span>
+          <div class="sub" id="resSub" style="margin-top:6px">대출 금액·연 이자율·기간을 입력하면 월 상환액과 총 이자가 바로 계산됩니다.</div>
+          <div class="result-refund" id="refundBox" style="display:none"></div>
+        </div>
+
+        <div class="result-stats">
+          <div class="stat"><div class="k">총 납입 이자</div><div class="v" id="statInterest">0원</div></div>
+          <div class="stat"><div class="k">총 상환액 (원금+이자)</div><div class="v" id="statTotal">0원</div></div>
+          <div class="stat"><div class="k">이자 비율 (총 상환액 중)</div><div class="v" id="statRatio">0%</div></div>
+        </div>
+
+        <div class="warnings" id="warnings" aria-live="polite"></div>
+
+        <div class="breakdown">
+          <h3>계산 상세 내역</h3>
+          <table>
+            <tbody id="breakdownBody"></tbody>
+          </table>
+        </div>
+
+        <div class="breakdown">
+          <h3>상환 방식 3종 비교 — 만기일시 대비 이자 절감액</h3>
+          <div class="compare-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr><th>상환 방식</th><th>첫 달 상환액</th><th>마지막 달 상환액</th><th>총 이자</th><th>총 상환액</th><th>만기일시 대비 절감</th></tr>
+              </thead>
+              <tbody id="compareBody"></tbody>
+            </table>
+          </div>
+          <p class="compare-note" id="compareNote"></p>
+        </div>
+
+        <div class="breakdown">
+          <h3>연차별 상환 요약</h3>
+          <div class="compare-wrap">
+            <table class="schedule-table">
+              <thead>
+                <tr><th>연차 (회차)</th><th>납입액</th><th>원금</th><th>이자</th><th>잔여 원금</th></tr>
+              </thead>
+              <tbody id="yearlyBody"></tbody>
+            </table>
+          </div>
+          <details class="schedule-details" id="scheduleDetails">
+            <summary id="monthlySummary">월별 상환 스케줄 전체 보기</summary>
+            <div class="schedule-scroll">
+              <table class="schedule-table">
+                <thead>
+                  <tr><th>회차</th><th>납입액</th><th>원금</th><th>이자</th><th>잔여 원금</th></tr>
+                </thead>
+                <tbody id="monthlyBody"></tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+
+        <div class="calc-notes">
+          <strong>이 계산기의 가정 (2026년 기준)</strong>
+          <ul>
+            <li><strong>월 이율</strong> = 연이율 ÷ 12. 실제 금융기관이 일수(365일) 기준으로 이자를 계산하는 상품은 결과가 조금 다를 수 있습니다.</li>
+            <li><strong>거치기간</strong> g개월 동안은 매월 이자(원금 × 월 이율)만 납부하고 원금은 줄지 않습니다. 본상환 기간은 m = 총개월 − g개월입니다.</li>
+            <li><strong>원리금균등상환</strong> — 월 상환액 A = 원금 × r × (1+r)^m ÷ ((1+r)^m − 1) (r = 0이면 원금 ÷ m). 매월 이자 = 잔액 × r, 매월 원금 = A − 이자. 마지막 회차는 남은 원금을 모두 상환합니다.</li>
+            <li><strong>원금균등상환</strong> — 매월 원금 = 원금 ÷ m, 매월 이자 = 잔액 × r. 첫 달 상환액이 가장 크고 매월 줄어들며, 마지막 회차는 남은 원금을 모두 상환합니다.</li>
+            <li><strong>만기일시상환</strong> — 매월 이자 = 원금 × r만 납부하고 만기 회차에 원금 전액과 마지막 달 이자를 함께 상환합니다.</li>
+            <li><strong>원 단위 정책</strong> — 매월 이자·상환액은 원 미만 반올림(사사오입), 마지막 회차 잔액은 원 단위로 정리합니다. 실제 금융기관의 원천징수·절사 방식에 따라 1~수십 원 차이가 날 수 있습니다.</li>
+            <li><strong>이자 비율</strong> = 총 납입 이자 ÷ 총 상환액(원금+이자) × 100. 원금 대비 이자 비율은 총 납입 이자 ÷ 원금 × 100입니다.</li>
+            <li>변동금리·우대금리·중도상환수수료·인지세·보증료·DSR 심사 결과는 반영하지 않았습니다. 참고용 예상치입니다.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <aside class="ad-slot" aria-label="광고 영역">광고·제휴 링크 영역 (추후 애드센스 배치 예정)</aside>
+
+    <section class="section content-note">
+      <div class="section-head">
+        <h2>대출 이자와 월 상환액, 이것만 알면 됩니다</h2>
+        <p>세 가지 상환 방식 비교 · 월 상환액 계산 공식 · 거치기간 · DSR · 2025~2026년 중도상환수수료 개편</p>
+      </div>
+      <div class="article-body">
+        <p>대출을 받을 때 가장 먼저 궁금한 건 "매달 얼마를 내나"와 "이자를 얼마나 더 내나"다. 같은 금액, 같은 금리, 같은 기간이라도 상환 방식을 어떻게 고르느냐에 따라 매월 부담과 총 이자가 크게 달라진다.</p>
+        <p>세 가지 상환 방식의 차이부터 계산 공식, 실제 숫자 예시, 그리고 대출 한도를 좌우하는 DSR과 중도상환수수료까지 순서대로 정리한다.</p>
+
+        <h2>1. 세 가지 상환 방식, 무엇이 다른가</h2>
+        <p>원금을 언제, 얼마씩 갚느냐에 따라 <strong>원리금균등상환</strong>, <strong>원금균등상환</strong>, <strong>만기일시상환</strong>으로 나뉜다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>구분</th><th>월 상환액</th><th>총 이자</th><th>특징</th><th>이런 경우에</th></tr></thead>
+            <tbody>
+              <tr><td>원리금균등상환</td><td>매월 거의 같음</td><td>중간</td><td>원금+이자 합계가 일정. 초기에는 이자 비중이 크고 후반으로 갈수록 원금 비중이 커짐</td><td>소득이 일정한 직장인, 매월 부담을 예측하고 싶을 때</td></tr>
+              <tr><td>원금균등상환</td><td>첫 달 최대 → 매월 감소</td><td>가장 적음</td><td>매월 같은 원금 + 남은 잔액의 이자. 초기 부담이 크지만 갈수록 줄어듦</td><td>초기 상환 여력이 있고 총 이자를 줄이고 싶을 때</td></tr>
+              <tr><td>만기일시상환</td><td>이자만 (가장 적음)</td><td>가장 많음</td><td>기간 중 이자만 내다 만기에 원금 전액을 한 번에 상환</td><td>만기에 목돈이 들어올 예정이거나 단기 한도대출</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tip">이자율이 0보다 크면 같은 조건에서 총 이자는 <strong>원금균등 &lt; 원리금균등 &lt; 만기일시</strong> 순으로 적다. 원금을 빨리 갚을수록 이자가 붙는 기간이 짧아지기 때문이다. 다만 만기일시는 만기에 원금을 다시 조달해야 하는 부담이 있고, 금리가 오르면 재대출 비용이 커질 수 있다.</p>
+
+        <h2>2. 월 상환액 계산 공식</h2>
+        <p>연 이율을 12로 나눈 <strong>월 이율 r</strong>을 기준으로 매월 계산한다. 원금을 P, 본상환 개월 수를 m이라고 하면 이렇다.</p>
+        <div class="info-box">
+          <h3>상환 방식별 계산식</h3>
+          <ul>
+            <li><b>원리금균등상환</b> — 월 상환액 A = P × r × (1+r)^m ÷ ((1+r)^m − 1). r = 0이면 P ÷ m. 매월 이자 = 잔액 × r, 매월 원금 = A − 이자</li>
+            <li><b>원금균등상환</b> — 매월 원금 = P ÷ m, k회차 이자 = 잔액 × r. 매월 상환액 = (P ÷ m) + 잔액 × r</li>
+            <li><b>만기일시상환</b> — 매월 이자 = P × r, 만기 회차에 P + 마지막 달 이자 상환</li>
+          </ul>
+        </div>
+        <p>원리금균등 공식에서 (1+r)^m이 커질수록 월 상환액은 작아진다. 그래서 같은 금리라도 기간을 10년에서 30년으로 늘리면 월 부담은 절반 이하로 줄지만, 이자를 내는 기간이 길어져 총 이자는 크게 늘어난다.</p>
+
+        <h2>3. 예시 — 1억 원 · 연 4.2% · 10년이면?</h2>
+        <p>거치기간 없이 원 단위 반올림으로 계산하면 세 가지 방식의 차이가 이렇게 나온다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>상환 방식 (1억 원 · 연 4.2% · 10년)</th><th>첫 달 상환액</th><th>마지막 달 상환액</th><th>총 이자</th><th>총 상환액</th></tr></thead>
+            <tbody>
+              <tr><td>원리금균등상환</td><td>1,021,984원</td><td>1,021,948원</td><td>22,638,044원</td><td>122,638,044원</td></tr>
+              <tr><td>원금균등상환</td><td>1,183,333원</td><td>836,290원</td><td>21,175,000원</td><td>121,175,000원</td></tr>
+              <tr><td>만기일시상환</td><td>350,000원</td><td>100,350,000원</td><td>42,000,000원</td><td>142,000,000원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>원금균등상환은 원리금균등보다 첫 달에 16만 원가량 더 내지만 총 이자를 1,463,044원 아낀다. 만기일시는 매월 35만 원만 내면 되지만 총 이자가 4,200만 원으로, 원금균등보다 2,082만 5,000원이나 많다.</p>
+        <p class="tip">같은 1억 원·연 4.2%라도 기간을 30년으로 늘리면 원리금균등 월 상환액은 489,017원으로 줄어드는 대신 총 이자는 76,046,248원으로 뛴다. 월 부담과 총 이자는 반대로 움직인다.</p>
+
+        <h2>4. 거치기간을 두면 달라지는 것</h2>
+        <p>거치기간은 원금 상환을 미루고 이자만 내는 기간이다. 예를 들어 1억 원·연 4.2%·10년 원리금균등에서 거치기간을 12개월 두면 첫 1년은 매월 이자 35만 원만 내고, 남은 108개월 동안 원금 1억 원을 갚는다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>조건 (1억 원 · 연 4.2% · 10년 · 원리금균등)</th><th>본상환 첫 달</th><th>월 상환액(본상환)</th><th>총 이자</th></tr></thead>
+            <tbody>
+              <tr><td>거치기간 0개월</td><td>1,021,984원</td><td>매월 거의 동일</td><td>22,638,044원</td></tr>
+              <tr><td>거치기간 12개월</td><td>1,113,525원</td><td>거치 12개월은 이자 350,000원</td><td>24,460,711원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>거치기간이 길수록 본상환 기간이 짧아져 월 상환액이 늘고 총 이자도 많아진다. 만기일시상환은 원래 매월 이자만 내므로 거치기간을 두어도 총 이자가 달라지지 않는다.</p>
+
+        <h2>5. DSR·스트레스 DSR — 2026년 대출 한도 기준</h2>
+        <p><strong>DSR(총부채원리금상환비율)</strong>은 연간 소득에서 모든 가계대출의 1년 원리금 상환액이 차지하는 비율이다. 총대출액(신청액 포함)이 1억 원을 넘는 차주에게 적용되며, 은행은 40%, 제2금융권은 50% 이내에서 대출이 나온다. 연소득 6,000만 원이면 은행 DSR 40% 기준으로 연 원리금 상환액이 2,400만 원을 넘지 않아야 한다.</p>
+        <p><strong>스트레스 DSR</strong>은 대출 심사 때만 금리를 더해 한도를 보수적으로 계산하는 제도다. 실제로 내는 대출금리는 바뀌지 않는다. 2025년 7월 3단계가 시행됐고 2026년 하반기 기준으로 수도권·규제지역 주택담보대출(변동형 등)에는 3.0%p, 지방 주택담보대출에는 2단계로 1.5%의 50%인 0.75%p, 신용·기타대출에는 1.5%p가 더해진다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>대출 구분 (2026년 하반기 · 2027년 상반기 유지)</th><th>스트레스 금리</th><th>적용 비율</th><th>심사 시 가산</th></tr></thead>
+            <tbody>
+              <tr><td>주택담보대출 — 수도권·규제지역</td><td>3.0%</td><td>3단계 100%</td><td>3.00%p</td></tr>
+              <tr><td>주택담보대출 — 지방(규제지역 외)</td><td>1.5%</td><td>2단계 50%</td><td>0.75%p</td></tr>
+              <tr><td>신용대출·기타대출</td><td>1.5%</td><td>3단계 100%</td><td>1.50%p</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>신용대출은 총 잔액이 1억 원을 초과할 때만 스트레스 금리가 붙고, 만기까지 금리가 고정된 대출은 가산되지 않는다. 만기 3~5년 고정금리 신용대출은 60%만 반영한다. 지방 주택담보대출의 2단계 적용은 금융위원회가 2026년 12월 10일 가계부채 점검회의에서 2027년 6월 30일까지 한 번 더 연장했다.</p>
+        <p class="tip">실제 대출 한도는 DSR·LTV·가격별 한도 가운데 가장 낮은 값으로 정해진다. 이 계산기는 월 상환액을 보여 줄 뿐 DSR 심사 결과나 대출 가능 금액을 판정하지 않는다.</p>
+
+        <h2>6. 중도상환수수료 — 2025~2026년 실비용 개편</h2>
+        <p>중도상환수수료는 금융소비자 보호법상 원칙적으로 부과가 금지되지만, 대출 실행일부터 <strong>3년 이내</strong>에 갚는 경우 예외적으로 부과할 수 있다. 2025년 1월 13일 이후 체결한 계약부터는 <strong>자금운용 기회비용</strong>과 <strong>행정·모집비용</strong> 등 실제로 든 비용 범위 안에서만 부과하는 개편이 시행됐다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>구분</th><th>개편 전(2024년)</th><th>2025년 개편 후</th><th>2026년 공시</th></tr></thead>
+            <tbody>
+              <tr><td>5대 은행 주택담보대출 — 고정금리</td><td>평균 1.40%</td><td>평균 0.65%</td><td>0.59~0.75%</td></tr>
+              <tr><td>5대 은행 주택담보대출 — 변동금리</td><td>평균 1.20%</td><td>평균 0.65%</td><td>0.55~0.95%</td></tr>
+              <tr><td>5대 은행 신용대출</td><td>0.60~0.80%</td><td>0.01~0.04%</td><td>0.01~0.20%</td></tr>
+              <tr><td>상호금융 조합 담보대출</td><td>최고 2.0%</td><td>조합별 상이</td><td>0.6~0.9%대 (2026.1.1 취급분부터)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>2025년 1월 금융위원회는 5대 시중은행 주택담보대출 평균 수수료율이 고정금리 1.40%·변동금리 1.20%에서 모두 0.65% 수준으로 내려갔다고 발표했다. 다만 은행들은 실비용을 매년 다시 계산해 1월에 공시하는데, 2026년에는 금리 하락기(2024년 10월~2025년 9월)의 기회비용이 반영되어 일부 은행 요율이 다시 올랐다. KB국민은행 고정형 주담대가 0.58%에서 0.75%로 오르고 우리은행 변동형 주담대가 0.73%에서 0.95%로 오르는 등 은행별로 방향이 갈렸다.</p>
+        <div class="info-box">
+          <h3>중도상환수수료 — 꼭 기억할 4가지</h3>
+          <ul>
+            <li><b>부과기간 3년</b> — 대출 실행일부터 3년이 지나면 수수료 0원. 수수료 ≒ 중도상환 금액 × 요율 × (남은 기간 ÷ 3년)으로 계산</li>
+            <li><b>계약 시점 요율</b> — 제도가 좋아져도 이미 받은 대출에는 소급 적용되지 않음. 2025년 1월 13일 전 계약은 약정 요율 그대로</li>
+            <li><b>대환하면 새 계약</b> — 다른 은행으로 갈아타면 새 요율이 적용되고 3년 부과기간도 다시 시작</li>
+            <li><b>상호금융·새마을금고도 개편</b> — 2026년 1월 1일 취급분부터 실비용 기준 적용, 조합별 요율 상이</li>
+          </ul>
+        </div>
+        <p class="tip">대출을 갈아타거나 중도 상환할 때는 금리 차이뿐 아니라 중도상환수수료와 새 대출의 인지세·근저당 설정 비용까지 함께 비교해야 손익이 보인다. 요율은 은행연합회 소비자포털 등에 공시된 최신 값을 확인하자.</p>
+
+        <h2>7. 자주 묻는 질문</h2>
+        <p class="faq-q">Q. 원리금균등·원금균등·만기일시상환은 어떻게 다른가?</p>
+        <p class="faq-a">원리금균등상환은 매월 원금과 이자를 합친 금액이 같고, 원금균등상환은 매월 같은 원금에 남은 잔액의 이자를 더해 첫 달 부담이 가장 크고 매월 줄어듭니다. 만기일시상환은 기간 중 이자만 내다가 만기에 원금을 한 번에 갚는 방식입니다. 이자율이 0보다 크면 같은 조건에서 총 이자는 원금균등, 원리금균등, 만기일시 순으로 적습니다.</p>
+        <p class="faq-q">Q. 1억 원을 연 4.2%로 10년 동안 빌리면 월 상환액과 총 이자는 얼마인가?</p>
+        <p class="faq-a">거치기간 없이 원 단위 반올림으로 계산하면 원리금균등상환은 첫 달 1,021,984원(매월 거의 같은 금액)이고 총 이자 22,638,044원, 총 상환액 122,638,044원입니다. 원금균등상환은 첫 달 1,183,333원에서 마지막 달 836,290원까지 줄어들며 총 이자 21,175,000원, 만기일시상환은 매월 이자 350,000원만 내고 만기에 1억 원을 갚아 총 이자 42,000,000원입니다.</p>
+        <p class="faq-q">Q. 거치기간을 두면 상환액은 어떻게 되나?</p>
+        <p class="faq-a">거치기간에는 원금을 갚지 않고 이자만 냅니다. 그 기간만큼 본상환 기간이 줄어들어 원리금균등·원금균등의 월 상환액과 총 이자가 늘어납니다. 1억 원·연 4.2%·10년 원리금균등에서 거치기간 12개월을 두면 월 상환액이 1,021,984원에서 1,113,525원으로, 총 이자가 22,638,044원에서 24,460,711원으로 늘어납니다. 만기일시상환은 원래 매월 이자만 내므로 거치기간 유무에 따른 차이가 없습니다.</p>
+        <p class="faq-q">Q. DSR이란 무엇이고 2026년 한도는 어떻게 되나?</p>
+        <p class="faq-a">DSR(총부채원리금상환비율)은 연간 소득에서 모든 가계대출의 1년 원리금 상환액이 차지하는 비율입니다. 총대출액(신청액 포함)이 1억 원을 넘는 차주는 은행 40%, 제2금융권 50% 이내에서 대출을 받을 수 있습니다. 예를 들어 연소득 6,000만 원이면 은행 DSR 40% 기준으로 연 원리금 상환액이 2,400만 원을 넘지 않아야 합니다. 실제 한도는 DSR·LTV·가격별 한도 가운데 가장 낮은 값으로 정해집니다.</p>
+        <p class="faq-q">Q. 스트레스 DSR은 실제로 내는 이자를 올리나?</p>
+        <p class="faq-a">아닙니다. 스트레스 DSR은 대출 심사 때만 금리를 더해 한도를 보수적으로 계산하는 제도이고 실제 대출금리는 바뀌지 않습니다. 2026년 하반기 기준(2027년 상반기까지 유지) 수도권·규제지역 주택담보대출 변동형 등은 3.0%p, 지방 주택담보대출은 2단계로 1.5%의 50%인 0.75%p, 신용·기타대출은 1.5%p(신용대출 총 잔액 1억 원 초과 시)가 더해집니다. 만기까지 금리가 고정된 대출은 가산되지 않습니다.</p>
+        <p class="faq-q">Q. 중도상환수수료는 얼마나 내고 2025~2026년 개편으로 어떻게 달라졌나?</p>
+        <p class="faq-a">중도상환수수료는 원칙적으로 부과가 금지되지만 대출 실행일부터 3년 이내에 갚으면 예외적으로 실비용 범위에서 부과됩니다. 2025년 1월 13일 이후 체결한 계약부터 자금운용 기회비용과 행정·모집비용만 반영하는 개편이 시행되어 5대 시중은행 주택담보대출 평균 수수료율이 고정금리 1.40%·변동금리 1.20%에서 모두 0.65% 수준으로 내려갔습니다. 2026년 1월 재산정에서는 금리 하락기 기회비용이 반영되어 일부 은행 요율이 다시 올라 5대 은행 담보대출 고정 0.59~0.75%, 변동 0.55~0.95%, 신용대출 0.01~0.20% 수준입니다. 상호금융·새마을금고도 2026년 1월 1일 취급분부터 실비용 기준으로 바뀌어 담보대출이 0.6~0.9%대(조합별 상이)로 낮아졌습니다.</p>
+        <p class="faq-q">Q. 중도상환수수료는 3년이 지나면 없어지나? 갈아타면 어떻게 되나?</p>
+        <p class="faq-a">대출 실행일부터 3년이 지난 뒤 갚으면 중도상환수수료는 0원입니다. 다만 다른 은행으로 대환하거나 재대출하면 새 계약으로 보아 대환일 기준 요율이 적용되고 3년 부과기간도 다시 시작됩니다. 요율은 계약을 체결한 시점의 공시 요율을 따르며, 제도가 개편되어도 이미 받은 대출에는 소급 적용되지 않습니다.</p>
+
+        <div class="info-box">
+          <h3>더 정확하게 확인하려면</h3>
+          <ul>
+            <li>실제 적용 금리·상환 스케줄·수수료는 대출 약정서와 금융기관 약관이 기준입니다. 변동금리 상품은 기준금리 변동에 따라 매월 상환액이 달라집니다.</li>
+            <li>문의: 금융감독원 1332, 은행연합회 소비자포털, 각 금융기관 고객센터</li>
+            <li>함께 보면 좋은 글: <a href="../../guides/cheongyak-tax-deduction/index.html">2026 주택청약종합저축 소득공제 총정리</a>, <a href="../../guides/wolse-tax-credit/index.html">2026 월세 세액공제 총정리</a>, <a href="../../tools/deposit-calculator/index.html">2026 예·적금 이자 &amp; 세후 실수령액 계산기</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="guide-grid" style="margin-top:18px">
+        <a class="card guide-card" href="../../guides/cheongyak-tax-deduction/index.html">
+          <div class="thumb"><img src="../../assets/img/cheongyak-2026-summary-card.png?v=20261220c" alt="2026 주택청약종합저축 소득공제 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">연말정산</span>
+            <h3>2026 주택청약종합저축 소득공제 총정리</h3>
+            <p>연 300만원 40% 공제·무주택확인서 제출 기한</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/wolse-tax-credit/index.html">
+          <div class="thumb"><img src="../../assets/img/wolse-2026-summary-card.png?v=20261220c" alt="2026 월세 세액공제 조건·금액 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">연말정산</span>
+            <h3>2026 월세 세액공제 조건·금액 총정리</h3>
+            <p>월세의 17%·15% 세액공제, 최대 170만원</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/pension-irp-tax-credit/index.html">
+          <div class="thumb"><img src="../../assets/img/pension-irp-2026-summary-card.png?v=20261220c" alt="2026 연금저축·IRP 세액공제 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">연말정산</span>
+            <h3>2026 연금저축·IRP 세액공제 총정리</h3>
+            <p>900만원 한도·최대 148만 5천원 환급</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong>Aidenblog 생활금융</strong>
+        <p>환급금·절세·숨은돈을 1분 만에 확인하는 생활 금융 도구함</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <a href="../../index.html">홈</a>
+        <a href="../../tools/yearend-settlement-calculator/index.html">연말정산 계산기</a>
+        <a href="../../tools/salary-calculator/index.html">실수령액 계산기</a>
+        <a href="../../tools/unemployment-calculator/index.html">실업급여 계산기</a>
+        <a href="../../tools/severance-calculator/index.html">퇴직금 계산기</a>
+        <a href="../../tools/deposit-calculator/index.html">예·적금 이자 계산기</a>
+        <a href="../../tools/loan-calculator/index.html">대출 이자 계산기</a>
+        <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+        <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+        <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+        <a href="../../guides/kpass/index.html">교통비 환급</a>
+        <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+        <a href="../../guides/unemployment-benefit/index.html">실업급여 가이드</a>
+        <a href="../../guides/wolse-tax-credit/index.html">월세 세액공제 가이드</a>
+        <a href="../../guides/pension-irp-tax-credit/index.html">연금저축·IRP 가이드</a>
+        <a href="../../guides/cheongyak-tax-deduction/index.html">주택청약 소득공제 가이드</a>
+        <a href="../../guides/culture-fitness-deduction/index.html">문화비·헬스장 공제 가이드</a>
+        <a href="../../guides/hometown-donation/index.html">고향사랑기부제 가이드</a>
+        <a href="../../guides/earned-income-credit/index.html">근로·자녀장려금 가이드</a>
+      </nav>
+    </div>
+    <nav class="foot-legal" aria-label="사이트 정보">
+      <a href="../../about/index.html">소개</a>
+      <a href="../../privacy/index.html">개인정보처리방침</a>
+      <a href="../../terms/index.html">이용약관</a>
+      <a href="../../contact/index.html">문의</a>
+    </nav>
+    <p class="disclaimer">© 2026 Aidenblog. 이 사이트의 글과 계산기는 일반 정보 제공을 목적으로 하며 세무·법률·투자·대출 자문이 아닙니다. 계산 결과는 입력값과 2026년 기준 금융 관련 법령·공시 자료를 바탕으로 한 예상치이므로, 실제 이자·상환액·수수료·대출 한도는 금융기관 약관과 금융감독원(1332)·각 금융기관 안내와 다를 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/loan-calculator.js?v=20261220a"></script>
+</body>
+</html>

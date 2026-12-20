@@ -1075,6 +1075,60 @@ a { color: var(--teal-dark); }
 .compare-table tr.current td:first-child { color: var(--navy); font-weight: 800; }
 .compare-note { margin: 8px 0 0; font-size: 12px; color: var(--muted); line-height: 1.5; }
 
+/* ---------- Loan calculator extras ---------- */
+.schedule-details {
+  margin-top: 12px;
+  border-top: 1px solid #eef2f6;
+  padding-top: 10px;
+}
+.schedule-details summary {
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--teal-dark);
+  padding: 2px 0;
+  list-style-position: inside;
+}
+.schedule-details summary:hover { text-decoration: underline; }
+.schedule-scroll {
+  max-height: 340px;
+  overflow: auto;
+  margin-top: 8px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  -webkit-overflow-scrolling: touch;
+}
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+.schedule-table th, .schedule-table td {
+  padding: 7px 6px;
+  border-bottom: 1px solid #eef2f6;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.schedule-table th:first-child, .schedule-table td:first-child {
+  text-align: left;
+  white-space: normal;
+}
+.schedule-table th {
+  font-size: 11.5px;
+  color: var(--muted);
+  font-weight: 700;
+  background: #f8fafc;
+}
+.schedule-scroll .schedule-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.schedule-table td { color: var(--navy); font-weight: 600; }
+.schedule-table tr.grace td { color: var(--muted); background: #f8fafc; font-weight: 500; }
+.schedule-table tr:last-child td { border-bottom: 0; }
+
 /* ---------- 404 ---------- */
 .center-page {
   min-height: 60vh;
@@ -1120,6 +1174,8 @@ a { color: var(--teal-dark); }
   .bar-amount small { font-size: 10px; }
   .mode-btn { padding: 8px 11px; font-size: 13px; }
   .select-wrap select { font-size: 14.5px; }
+  .schedule-table { font-size: 11.5px; }
+  .schedule-table th, .schedule-table td { padding: 6px 4px; }
   .article-body { font-size: 16.5px; }
   .article-body table { font-size: 13.5px; }
   .article-body th, .article-body td { padding: 7px 6px; }
