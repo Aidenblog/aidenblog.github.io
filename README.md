@@ -17,13 +17,20 @@
 index.html                              메인 허브 (대표 도구 + 가이드 카드)
 tools/yearend-settlement-calculator/
   index.html                            2026 연말정산 세액·소득공제 예상 환급 계산기
+tools/salary-calculator/
+  index.html                            2026 월급 실수령액·4대보험·소득세 계산기
+tools/unemployment-calculator/
+  index.html                            2026 실업급여(구직급여) 계산기 (3호기)
 guides/tax-refund/index.html            국세 환급금 조회·수령 방법
 guides/hidden-money/index.html          숨은 보험금·휴면예금 조회·환급 방법
 guides/nhis-refund/index.html           건강보험 환급금 조회·신청 방법
 guides/kpass/index.html                 K-패스 모두의 카드 교통비 환급 총정리
 guides/telecom-refund/index.html        통신비 미환급액 조회·환급 방법 총정리
+guides/unemployment-benefit/index.html  2026 실업급여 조건·금액·신청 방법 총정리
 assets/css/style.css                    공용 스타일 (반응형·인쇄)
-assets/js/calculator.js                 계산기 로직 (브라우저 전용, 서버 전송 없음)
+assets/js/calculator.js                 연말정산 계산기 로직 (브라우저 전용, 서버 전송 없음)
+assets/js/salary-calculator.js          실수령액 계산기 로직 (브라우저 전용)
+assets/js/unemployment-calculator.js    실업급여 계산기 로직 (브라우저 전용)
 assets/img/*.png                        가이드 대표 카드 이미지
 sitemap.xml, robots.txt, favicon.svg, 404.html
 ```
@@ -40,6 +47,15 @@ sitemap.xml, robots.txt, favicon.svg, 404.html
 - 의료비(총급여 3% 초과분 15%, 700만 원 한도), 자녀세액공제(9세 이상, 1명 25만·2명 55만·3명 이상 55만+40만)
 - 지방소득세는 결정세액의 10%로 계산
 
+## 실업급여 계산기 기준 (2026년 1월 1일 이후 이직자)
+
+- 1일 기초일액 = 최근 3개월 평균 월급 ÷ 30일 (또는 1일 평균임금 직접 입력)
+- 1일 구직급여액 = 기초일액 × 60%, 상한 68,100원(기초일액 상한 113,500원 × 60%), 하한 66,048원(최저시급 10,320원 × 8시간 × 80%)
+- 하한액은 소정근로시간에 비례: 8h 66,048 / 7h 57,792 / 6h 49,536 / 5h 41,280 / 4h 이하 33,024 (시간당 8,256원)
+- 2025년 이직자(종전 기준): 상한 66,000원(기초일액 110,000원 × 60%), 하한 64,192원(최저시급 10,030원 × 8시간 × 80%)
+- 소정급여일수(고용보험법 별표 1): 50세 미만 120·150·180·210·240일 / 50세 이상·장애인 120·180·210·240·270일
+- 대기기간 7일(지급 없음), 수급기한 이직일 다음 날부터 12개월
+
 > 간이 추정치이며 세무·법률 자문이 아닙니다. 자세한 가정은 계산기 페이지 하단에 표시됩니다.
 
 ## 폰트
@@ -51,4 +67,4 @@ sitemap.xml, robots.txt, favicon.svg, 404.html
 
 ## 가이드 원고 변환
 
-가이드 5편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다.
+가이드 6편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다.

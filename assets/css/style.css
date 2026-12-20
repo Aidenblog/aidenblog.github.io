@@ -927,6 +927,100 @@ a { color: var(--teal-dark); }
   color: var(--muted);
 }
 
+/* ---------- Unemployment calculator extras ---------- */
+.mode-toggle.wrap { flex-wrap: wrap; }
+.field > .field-label {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #2b3b4e;
+  line-height: 1.4;
+  margin-bottom: 2px;
+}
+
+.select-wrap {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='none' stroke='%235b6b7f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 12px 8px;
+  overflow: hidden;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.select-wrap:focus-within {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, .14);
+}
+.select-wrap select {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--navy);
+  padding: 10px 34px 10px 12px;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+}
+
+.res-badge {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  line-height: 1.5;
+}
+.res-badge.cap { background: #d9f2ee; color: #0b5c56; border-color: #9adbd3; }
+.res-badge.floor { background: #fef3e2; color: #7c3d06; border-color: #f6d7a7; }
+.res-badge.mid { background: #e6eef7; color: #0e2a44; border-color: #b9d5e6; }
+.result-main .result-refund { margin-top: 12px; font-size: 12.5px; }
+
+.table-scroll {
+  overflow-x: auto;
+  margin: 0 0 20px;
+  -webkit-overflow-scrolling: touch;
+}
+.article-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  line-height: 1.5;
+  margin: 0 0 20px;
+}
+.table-scroll table { margin: 0; min-width: 560px; }
+.article-body th,
+.article-body td {
+  border: 1px solid var(--line);
+  padding: 9px 10px;
+  text-align: center;
+  vertical-align: middle;
+}
+.article-body th {
+  background: #eef4f8;
+  color: var(--navy);
+  font-weight: 700;
+}
+.article-body td:first-child {
+  font-weight: 700;
+  color: var(--navy);
+  background: #f8fafc;
+}
+.article-body td small { display: block; font-size: 12px; font-weight: 500; color: var(--muted); }
+.article-body .faq-q { margin: 22px 0 4px; font-size: 16px; font-weight: 700; color: var(--navy); letter-spacing: -.015em; }
+.article-body .faq-a { margin: 0 0 16px; }
+
 /* ---------- 404 ---------- */
 .center-page {
   min-height: 60vh;
@@ -966,7 +1060,10 @@ a { color: var(--teal-dark); }
   .bar-label, .bar-amount { font-size: 12px; }
   .bar-amount small { font-size: 10px; }
   .mode-btn { padding: 8px 11px; font-size: 13px; }
+  .select-wrap select { font-size: 14.5px; }
   .article-body { font-size: 16.5px; }
+  .article-body table { font-size: 13.5px; }
+  .article-body th, .article-body td { padding: 7px 6px; }
   .article-body .info-box { padding: 14px 14px; }
 }
 
