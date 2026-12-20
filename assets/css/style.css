@@ -1026,6 +1026,28 @@ a { color: var(--teal-dark); }
 .article-body .faq-q { margin: 22px 0 4px; font-size: 16px; font-weight: 700; color: var(--navy); letter-spacing: -.015em; }
 .article-body .faq-a { margin: 0 0 16px; }
 
+/* ---------- Severance calculator extras ---------- */
+.input-wrap input[type="date"] {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  font: inherit;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--navy);
+  padding: 9px 12px;
+  background: transparent;
+}
+.period-summary {
+  display: block;
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.result-main .result-refund b { color: #fff; }
+
 /* ---------- 404 ---------- */
 .center-page {
   min-height: 60vh;

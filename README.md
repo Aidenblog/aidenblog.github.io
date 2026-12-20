@@ -21,6 +21,8 @@ tools/salary-calculator/
   index.html                            2026 월급 실수령액·4대보험·소득세 계산기
 tools/unemployment-calculator/
   index.html                            2026 실업급여(구직급여) 계산기 (3호기)
+tools/severance-calculator/
+  index.html                            2026 퇴직금 & 퇴직소득세 실수령 계산기 (4호기)
 guides/tax-refund/index.html            국세 환급금 조회·수령 방법
 guides/hidden-money/index.html          숨은 보험금·휴면예금 조회·환급 방법
 guides/nhis-refund/index.html           건강보험 환급금 조회·신청 방법
@@ -31,10 +33,12 @@ guides/wolse-tax-credit/index.html       2026 월세 세액공제 조건·금액
 guides/pension-irp-tax-credit/index.html 2026 연금저축·IRP 세액공제 총정리
 guides/cheongyak-tax-deduction/index.html 2026 주택청약종합저축 소득공제 총정리
 guides/culture-fitness-deduction/index.html 2026 문화비·헬스장 소득공제 총정리
+guides/hometown-donation/index.html     2026 고향사랑기부제 세액공제 총정리
 assets/css/style.css                    공용 스타일 (반응형·인쇄)
 assets/js/calculator.js                 연말정산 계산기 로직 (브라우저 전용, 서버 전송 없음)
 assets/js/salary-calculator.js          실수령액 계산기 로직 (브라우저 전용)
 assets/js/unemployment-calculator.js    실업급여 계산기 로직 (브라우저 전용)
+assets/js/severance-calculator.js       퇴직금 계산기 로직 (브라우저 전용)
 assets/img/*.png                        가이드 대표 카드 이미지
 sitemap.xml, robots.txt, favicon.svg, 404.html
 ```
@@ -60,6 +64,17 @@ sitemap.xml, robots.txt, favicon.svg, 404.html
 - 소정급여일수(고용보험법 별표 1): 50세 미만 120·150·180·210·240일 / 50세 이상·장애인 120·180·210·240·270일
 - 대기기간 7일(지급 없음), 수급기한 이직일 다음 날부터 12개월
 
+## 퇴직금 계산기 기준 (2026년)
+
+- 법정 퇴직금 = 1일 평균임금 × 30일 × (계속근로일수 ÷ 365) — 입사일·퇴사일(마지막 근무일) 모두 포함, 1년 이상·주 15시간 이상 지급 대상
+- 1일 평균임금 = (최근 3개월 월평균 급여 × 3 + 연간 상여금 × 3/12 + 미사용 연차수당 × 3/12) ÷ 퇴직일 이전 3개월의 달력상 일수(89~92일; 퇴사일을 포함해 거꾸로 3개월)
+- 1일 통상임금을 입력하면 평균임금보다 클 때 통상임금 적용(근로기준법 제2조 제2항)
+- 퇴직소득세(2026년 현행): 근속연수(1년 미만 절상)별 근속연수공제(5년 이하 100만×연수 / 10년 이하 500만+200만×(연수−5) / 20년 이하 1,500만+250만×(연수−10) / 20년 초과 4,000만+300만×(연수−20))
+- 환산급여 = (퇴직소득금액 − 근속연수공제) × 12 ÷ 근속연수, 환산급여공제(800만 이하 100% / 7,000만 이하 800만+(환산급여−800만)×60% / 1억 이하 4,520만+(환산급여−7,000만)×55% / 3억 이하 6,170만+(환산급여−1억)×45% / 3억 초과 1억 5,170만+(환산급여−3억)×35%)
+- 환산산출세액 = (환산급여 − 환산급여공제) × 기본세율(6/15/24/35/38/40/42/45%) − 누진공제, 산출세액 = 환산산출세액 × 근속연수 ÷ 12(원 미만 절사), 지방소득세 = 산출세액 × 10%(10원 미만 절사)
+- IRP 계좌 수령 시 과세이연, 55세 이후 연금수령 시 실제 수령연차 10년 이하 30%·10~20년 40%·20년 초과 50% 감면(2026.1.1. 이후 연금수령분부터)
+- 검증: `work/verify_severance.py`(Python 독립 계산 + quickjs로 JS 실행 대조) — 3년·1,200만 / 7년·4,500만 / 15년·1억 2,000만 및 통합 케이스 일치 확인
+
 > 간이 추정치이며 세무·법률 자문이 아닙니다. 자세한 가정은 계산기 페이지 하단에 표시됩니다.
 
 ## 폰트
@@ -71,4 +86,4 @@ sitemap.xml, robots.txt, favicon.svg, 404.html
 
 ## 가이드 원고 변환
 
-가이드 10편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다.
+가이드 11편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다. (원고의 `| ... |` 블록은 표로, `[소제목]` 블록은 info-box로, `Q.`/`A.` 줄은 FAQ 문단으로 변환됩니다.)
