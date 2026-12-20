@@ -171,6 +171,7 @@
     var warnings = [];
     var mode = st.mode === 'years' ? 'years' : 'date';
     var invalid = false;
+    var incomplete = false;
     var serviceDays = 0, taxYears = 0, periodDays = 0;
     var periodStart = '', periodEnd = '';
     var shortPeriod = false;
@@ -178,7 +179,7 @@
     if (mode === 'date') {
       var s = parseDate(st.startDate), e = parseDate(st.endDate);
       if (!s || !e) {
-        invalid = true;
+        incomplete = true;
       } else if (e.getTime() < s.getTime()) {
         invalid = true;
         warnings.push('퇴사일이 입사일보다 앞설 수 없습니다. 날짜를 확인해 주세요.');
@@ -202,7 +203,7 @@
       }
     }
 
-    if (invalid) {
+    if (invalid || incomplete) {
       serviceDays = 0; taxYears = 0; periodDays = 0;
     }
 
@@ -241,6 +242,7 @@
     return {
       mode: mode,
       invalid: invalid,
+      incomplete: incomplete,
       has: has,
       belowYear: belowYear,
       serviceDays: serviceDays,
