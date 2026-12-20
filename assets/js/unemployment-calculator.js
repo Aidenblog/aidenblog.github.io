@@ -84,7 +84,7 @@
     var monthlyWage = st.mode === 'monthly' ? amountWon : amountWon * 30;
     var dailyBaseRaw = st.mode === 'monthly' ? amountWon / 30 : amountWon;
     var dailyBase = Math.round(dailyBaseRaw);
-    var sixty = floorWon(dailyBase * 0.6);
+    var sixty = floorWon(dailyBaseRaw * 0.6);
 
     var payout = 0;
     var applied = 'none';
