@@ -380,8 +380,30 @@ a { color: var(--teal-dark); }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 6px 14px; }
 .site-footer nav a { color: var(--muted); text-decoration: none; font-weight: 600; }
 .site-footer nav a:hover { color: var(--teal-dark); }
+.foot-legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.foot-legal a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+.foot-legal a:hover { color: var(--teal-dark); text-decoration: underline; }
+.foot-legal a:not(:last-child)::after {
+  content: "|";
+  margin: 0 10px;
+  color: #cbd5e1;
+  font-weight: 400;
+  text-decoration: none;
+  display: inline-block;
+}
 .disclaimer {
-  margin-top: 18px;
+  margin-top: 14px;
   padding-top: 16px;
   border-top: 1px solid var(--line);
   font-size: 12.5px;
@@ -794,6 +816,117 @@ a { color: var(--teal-dark); }
   padding: 10px 0 0;
 }
 
+/* ---------- Salary calculator extras ---------- */
+.mode-toggle {
+  display: inline-flex;
+  background: #eef2f6;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 3px;
+  gap: 3px;
+}
+.mode-btn {
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--muted);
+  padding: 8px 14px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+.mode-btn.active {
+  background: #fff;
+  color: var(--navy);
+  box-shadow: var(--shadow-sm);
+}
+
+.preset-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+.preset-label {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 600;
+  margin-right: 2px;
+}
+.preset-btn {
+  border: 1px solid var(--line-strong);
+  background: #fff;
+  color: #2b3b4e;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.preset-btn:hover {
+  border-color: var(--teal);
+  color: var(--teal-dark);
+  background: var(--teal-soft);
+}
+
+.deduct-bars {
+  display: grid;
+  gap: 11px;
+  padding: 2px 0 10px;
+}
+.bars-empty {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.bar-row {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr) 128px;
+  align-items: center;
+  gap: 10px;
+}
+.bar-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2b3b4e;
+  white-space: nowrap;
+}
+.bar-track {
+  display: block;
+  height: 10px;
+  border-radius: 999px;
+  background: #eef2f6;
+  overflow: hidden;
+}
+.bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--teal), #22a79b);
+  transition: width .2s ease;
+}
+.bar-row.tax .bar-fill {
+  background: linear-gradient(90deg, #d97706, #f0a13a);
+}
+.bar-amount {
+  text-align: right;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--navy);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  line-height: 1.25;
+}
+.bar-amount small {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
 /* ---------- 404 ---------- */
 .center-page {
   min-height: 60vh;
@@ -829,11 +962,16 @@ a { color: var(--teal-dark); }
   .result-stats .stat .v { margin-top: 0; }
   .site-nav a { padding: 7px 8px; font-size: 13px; }
   .brand small { display: none; }
+  .bar-row { grid-template-columns: 70px minmax(0, 1fr) 102px; gap: 6px 8px; }
+  .bar-label, .bar-amount { font-size: 12px; }
+  .bar-amount small { font-size: 10px; }
+  .mode-btn { padding: 8px 11px; font-size: 13px; }
   .article-body { font-size: 16.5px; }
   .article-body .info-box { padding: 14px 14px; }
 }
 
 @media print {
   .site-header, .site-footer, .ad-slot, .calc-form { display: none; }
+  .deduct-bars { display: none; }
   .calc-layout { grid-template-columns: 1fr; }
 }
