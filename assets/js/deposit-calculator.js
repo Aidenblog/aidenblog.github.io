@@ -244,6 +244,10 @@
     return (v * 100).toFixed(digits === undefined ? 2 : digits) + '%';
   }
 
+  function rateText(r) {
+    return r === 0 ? '0%' : (r * 100).toFixed(1) + '%';
+  }
+
   function fmtMonths(n) {
     if (n >= 12 && n % 12 === 0) return n + '개월 (' + (n / 12) + '년)';
     return n + '개월';
@@ -318,9 +322,9 @@
       }
       h += row('세전 이자', fmtWon(r.preTaxInterest), 'total');
 
-      h += '<tr class="section-row"><td colspan="2">2. 이자소득세 (' + esc(t.label) + ' ' + (t.rate * 100).toFixed(1) + '%)</td></tr>';
+      h += '<tr class="section-row"><td colspan="2">2. 이자소득세 (' + esc(t.label) + ' ' + rateText(t.rate) + ')</td></tr>';
       h += row('과세 구분', esc(t.label));
-      h += row('세율', esc(pct(t.rate, 1) + ' (' + t.detail + ')'));
+      h += row('세율', esc(rateText(t.rate) + ' (' + t.detail + ')'));
       if (t.income > 0) h += row('소득세 (' + (t.income * 100).toFixed(1) + '%)', fmtWon(r.tax.incomeTax));
       if (t.local > 0) h += row('지방소득세 (' + (t.local * 100).toFixed(1) + '%)', fmtWon(r.tax.localTax));
       if (t.farm > 0) h += row('농어촌특별세 (' + (t.farm * 100).toFixed(1) + '%)', fmtWon(r.tax.farmTax));
@@ -346,7 +350,7 @@
         var cur = c.key === r.taxType ? ' class="current"' : '';
         ch += '<tr' + cur + '>' +
           '<td>' + esc(c.type.label) + '</td>' +
-          '<td>' + (c.type.rate * 100).toFixed(1) + '%</td>' +
+          '<td>' + esc(rateText(c.type.rate)) + '</td>' +
           '<td class="num">' + esc(fmtWon(c.totalTax)) + '</td>' +
           '<td class="num">' + esc(fmtWon(c.netInterest)) + '</td>' +
           '<td class="num">' + esc(fmtWon(c.maturityNet)) + '</td>' +
