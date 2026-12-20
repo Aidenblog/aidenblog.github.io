@@ -61,6 +61,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aidenblog.github.io/guides/cheongyak-tax-deduction/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aidenblog.github.io/guides/culture-fitness-deduction/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aidenblog.github.io/tools/salary-calculator/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
