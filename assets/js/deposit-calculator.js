@@ -354,7 +354,7 @@
           '<td class="num">' + esc(fmtWon(c.totalTax)) + '</td>' +
           '<td class="num">' + esc(fmtWon(c.netInterest)) + '</td>' +
           '<td class="num">' + esc(fmtWon(c.maturityNet)) + '</td>' +
-          '<td class="num save">' + (c.saving > 0 ? '−' + esc(fmtWon(c.saving)) : '—') + '</td>' +
+          '<td class="num save">' + (c.saving > 0 ? esc(fmtWon(c.saving)) : '—') + '</td>' +
           '</tr>';
       });
       $('compareNote').textContent = '같은 세전 이자(' + fmtWon(r.preTaxInterest) + ') 기준 · 절세액은 일반과세 15.4% 대비 차액입니다.';
