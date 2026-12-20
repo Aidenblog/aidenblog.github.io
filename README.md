@@ -20,6 +20,8 @@ tools/yearend-settlement-calculator/
 guides/tax-refund/index.html            국세 환급금 조회·수령 방법
 guides/hidden-money/index.html          숨은 보험금·휴면예금 조회·환급 방법
 guides/nhis-refund/index.html           건강보험 환급금 조회·신청 방법
+guides/kpass/index.html                 K-패스 모두의 카드 교통비 환급 총정리
+guides/telecom-refund/index.html        통신비 미환급액 조회·환급 방법 총정리
 assets/css/style.css                    공용 스타일 (반응형·인쇄)
 assets/js/calculator.js                 계산기 로직 (브라우저 전용, 서버 전송 없음)
 assets/img/*.png                        가이드 대표 카드 이미지
@@ -49,4 +51,4 @@ sitemap.xml, robots.txt, favicon.svg, 404.html
 
 ## 가이드 원고 변환
 
-가이드 3편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다.
+가이드 5편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다.
