@@ -25,6 +25,8 @@ tools/severance-calculator/
   index.html                            2026 퇴직금 & 퇴직소득세 실수령 계산기 (4호기)
 tools/deposit-calculator/
   index.html                            2026 예·적금 이자 & 세후 실수령액 계산기 (5호기)
+tools/loan-calculator/
+  index.html                            2026 대출 이자 & 월 상환액 계산기 (6호기)
 guides/tax-refund/index.html            국세 환급금 조회·수령 방법
 guides/hidden-money/index.html          숨은 보험금·휴면예금 조회·환급 방법
 guides/nhis-refund/index.html           건강보험 환급금 조회·신청 방법
@@ -37,12 +39,14 @@ guides/cheongyak-tax-deduction/index.html 2026 주택청약종합저축 소득�
 guides/culture-fitness-deduction/index.html 2026 문화비·헬스장 소득공제 총정리
 guides/hometown-donation/index.html     2026 고향사랑기부제 세액공제 총정리
 guides/earned-income-credit/index.html  2026 근로장려금·자녀장려금 조건·금액 총정리
+guides/jeonse-guarantee-fee/index.html   2026 전세보증금 반환보증 보증료 지원사업 총정리
 assets/css/style.css                    공용 스타일 (반응형·인쇄)
 assets/js/calculator.js                 연말정산 계산기 로직 (브라우저 전용, 서버 전송 없음)
 assets/js/salary-calculator.js          실수령액 계산기 로직 (브라우저 전용)
 assets/js/unemployment-calculator.js    실업급여 계산기 로직 (브라우저 전용)
 assets/js/severance-calculator.js       퇴직금 계산기 로직 (브라우저 전용)
 assets/js/deposit-calculator.js         예·적금 이자 계산기 로직 (브라우저 전용)
+assets/js/loan-calculator.js            대출 이자 계산기 로직 (브라우저 전용)
 assets/img/*.png                        가이드 대표 카드 이미지
 sitemap.xml, robots.txt, favicon.svg, 404.html
 ```
@@ -98,4 +102,4 @@ sitemap.xml, robots.txt, favicon.svg, 404.html
 
 ## 가이드 원고 변환
 
-가이드 11편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다. (원고의 `| ... |` 블록은 표로, `[소제목]` 블록은 info-box로, `Q.`/`A.` 줄은 FAQ 문단으로 변환됩니다.)
+가이드 13편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다. (원고의 `| ... |` 블록은 표로, `[소제목]` 블록은 info-box로, `Q.`/`A.` 줄은 FAQ 문단으로 변환됩니다.)
