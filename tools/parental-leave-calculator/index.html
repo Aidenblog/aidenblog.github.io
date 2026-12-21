@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 육아휴직 급여 계산기 — 일반·6+6 부모함께·한부모 특례 월별 수령액 | Aidenblog 생활금융</title>
+<meta name="description" content="2026년 기준 육아휴직 급여 계산기. 월 통상임금과 육아휴직 기간(1~18개월)을 넣고 일반 육아휴직·부모함께육아휴직제(6+6)·한부모 특례를 고르면 월별 예상 수령액, 총 예상 수령액, 상한(250만·300만·350만·400만·450만·200만·160만 원)과 하한(70만 원) 적용 내역, 3제도 비교를 바로 계산합니다. 2025년 개편(사후지급금 폐지·매월 전액 지급)과 신청 방법, 육아기 근로시간 단축·출산전후휴가 급여까지 정리했습니다.">
+<meta name="keywords" content="육아휴직 계산기, 육아휴직 급여 계산기, 2026 육아휴직 급여, 육아휴직 급여 상한, 육아휴직 급여 250만원, 200만원, 160만원, 하한 70만원, 6+6 부모육아휴직제, 부모함께육아휴직제, 한부모 육아휴직, 한부모 특례 300만원, 사후지급금 폐지, 육아휴직 1년 6개월, 18개월, 통상임금, 고용24, 육아기 근로시간 단축 급여, 출산전후휴가 급여 220만원, 육아휴직 급여 신청, 육아휴직 비과세">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0e2a44">
+<link rel="canonical" href="https://aidenblog.github.io/tools/parental-leave-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aidenblog 생활금융">
+<meta property="og:title" content="2026 육아휴직 급여 계산기 — 일반·6+6 부모함께·한부모 특례 월별 수령액">
+<meta property="og:description" content="월 통상임금과 휴직 기간을 넣고 일반·부모함께(6+6)·한부모 특례를 고르면 월별 예상 수령액과 총액, 상한·하한 적용 내역을 1분 만에 확인하세요.">
+<meta property="og:url" content="https://aidenblog.github.io/tools/parental-leave-calculator/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261221a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026 육아휴직 급여 계산기",
+  "url": "https://aidenblog.github.io/tools/parental-leave-calculator/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "월 통상임금과 육아휴직 기간(1~18개월)을 입력하고 일반 육아휴직·부모함께육아휴직제(6+6)·한부모 특례를 선택해 월별 예상 수령액·총 예상 수령액·상한 및 하한 적용 내역을 계산하는 무료 웹 계산기.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2026년 육아휴직 급여는 한 달에 얼마인가?",
+      "acceptedAnswer": { "@type": "Answer", "text": "일반 육아휴직 급여는 1~3개월 월 통상임금의 100%(상한 250만 원), 4~6개월 100%(상한 200만 원), 7개월 이후 80%(상한 160만 원)이고 모든 구간 하한은 월 70만 원입니다. 월 통상임금 350만 원으로 12개월 사용하면 1~3개월 250만 원×3, 4~6개월 200만 원×3, 7~12개월 160만 원×6으로 총 2,310만 원입니다(세전·비과세)."}
+    },
+    {
+      "@type": "Question",
+      "name": "2025년과 달라진 육아휴직 제도는 무엇인가?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2025년 1월 1일 이후 육아휴직 기간부터 상한이 월 150만 원에서 1~3개월 250만 원, 4~6개월 200만 원, 7개월 이후 160만 원으로 올랐고, 복직 후 6개월 뒤에 주던 사후지급금(25%)이 폐지되어 매월 전액 지급됩니다. 2025년 2월 23일부터는 부모가 모두 3개월 이상 육아휴직을 사용하거나 한부모·중증장애아동 부모인 경우 육아휴직 기간이 1년에서 1년 6개월(최대 18개월)로 늘어났습니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "부모함께육아휴직제(6+6)는 어떻게 계산하나?",
+      "acceptedAnswer": { "@type": "Answer", "text": "자녀 출생 후 18개월이 될 때까지 부모가 모두 육아휴직을 사용하면, 두 사람이 공통으로 사용한 기간(최대 첫 6개월)에 대해 각각 월 통상임금의 100%를 상한 1개월 250만·2개월 250만·3개월 300만·4개월 350만·5개월 400만·6개월 450만 원까지(하한 70만 원) 지급합니다. 부모의 휴직 기간이 겹치지 않아도 되고, 먼저 사용한 사람은 일반 급여로 받은 뒤 두 번째 부모가 신청할 때 차액이 소급 지급됩니다. 부부가 모두 통상임금 500만 원으로 6개월씩 쓰면 각 2,000만 원, 12개월씩 쓰면 각 2,960만 원입니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "한부모 근로자는 육아휴직 급여를 얼마나 더 받나?",
+      "acceptedAnswer": { "@type": "Answer", "text": "한부모가족지원법 제4조제1호의 모 또는 부에 해당하는 피보험자는 육아휴직 첫 3개월 상한이 250만 원에서 300만 원으로 올라갑니다(하한 70만 원). 4~6개월 상한 200만 원, 7개월 이후 80%·160만 원은 일반과 같습니다. 월 통상임금 350만 원으로 12개월이면 2,460만 원으로 일반 육아휴직(2,310만 원)보다 150만 원 많고, 한부모는 육아휴직 기간도 최대 1년 6개월까지 쓸 수 있습니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "육아휴직 급여는 누가, 언제, 어떻게 신청하나?",
+      "acceptedAnswer": { "@type": "Answer", "text": "고용보험 피보험자로서 육아휴직을 30일 이상 부여받고 휴직 시작일 이전 피보험단위기간이 합산 180일 이상이면 받을 수 있습니다. 육아휴직 시작일 이후 1개월부터 종료일 이후 12개월 이내에 고용24 온라인·모바일 또는 관할 고용센터에 신청하고, 매월 또는 모아서 신청할 수 있습니다. 육아휴직 급여 신청서, 회사가 발급한 육아휴직 확인서(최초 1회), 통상임금 증명자료가 필요하며 회사가 확인서를 고용센터에 제출해야 합니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "육아휴직 급여도 세금을 떼나? 육아기 근로시간 단축·출산전후휴가 급여는?",
+      "acceptedAnswer": { "@type": "Answer", "text": "고용보험법에 따른 육아휴직 급여, 육아기 근로시간 단축 급여, 출산전후휴가 급여는 소득세법 제12조에 따른 비과세 소득이라 소득세가 0원이고 연말정산 총급여에도 들어가지 않습니다. 회사가 자체 규정으로 주는 육아휴직 수당은 과세됩니다. 2026년부터 육아기 근로시간 단축 급여는 최초 주 10시간 단축분 통상임금 100%(기준 상한 월 250만 원), 초과 단축분 80%(상한 월 160만 원)이고, 출산전후휴가 급여는 상한이 30일 기준 월 220만 원입니다."}
+    },
+    {
+      "@type": "Question",
+      "name": "육아휴직 중 회사에서 급여를 받으면 급여가 깎이나?",
+      "acceptedAnswer": { "@type": "Answer", "text": "육아휴직 기간 중 사업주로부터 육아휴직을 이유로 금품을 지급받은 경우, 매월 받은 금품과 육아휴직 급여를 합한 금액이 육아휴직 시작일 기준 월 통상임금을 넘으면 그 초과하는 금액을 육아휴직 급여에서 빼고 지급합니다(고용보험법 시행령 제98조). 이 계산기는 회사가 지급한 금품 없이 고용센터에서 받는 육아휴직 급여만 계산했습니다."}
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Aidenblog 생활금융 홈">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Aidenblog 생활금융<small>환급금·절세·숨은돈 도구함</small></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../../index.html">홈</a>
+      <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+      <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+      <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+      <a href="../../guides/kpass/index.html">교통비 환급</a>
+      <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+      <a href="../../guides/wolse-tax-credit/index.html">월세 공제</a>
+      <a href="../../guides/pension-irp-tax-credit/index.html">연금·IRP</a>
+      <a href="../salary-calculator/index.html">실수령액 계산기</a>
+      <a href="../yearend-settlement-calculator/index.html">연말정산 계산기</a>
+      <a class="nav-cta" href="./index.html" aria-current="page">육아휴직 급여 계산기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="tool-hero">
+    <div class="wrap">
+      <p class="breadcrumb" style="padding-top:0"><a href="../../index.html">홈</a><span>›</span>도구<span>›</span>육아휴직 급여 계산기</p>
+      <h1>2026 육아휴직 급여 계산기</h1>
+      <p>월 통상임금과 육아휴직 기간(1~18개월)을 넣고 <strong>일반 육아휴직 · 부모함께육아휴직제(6+6) · 한부모 특례</strong>를 고르면 <strong>월별 예상 수령액 · 총 예상 수령액 · 상한과 하한 적용 내역</strong>을 바로 계산해 드립니다. 2025년 개편(사후지급금 폐지·매월 전액 지급)과 2026년 현행 기준을 반영했고, 입력한 금액은 서버로 전송되지 않고 이 브라우저에서만 계산됩니다.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="calc-layout">
+      <!-- 입력 폼 -->
+      <form class="calc-form" id="calcForm" novalidate>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+          <button type="button" class="link-btn" id="exampleBtn">예시값으로 채워보기</button>
+          <span style="color:#cbd5e1">·</span>
+          <button type="button" class="link-btn" id="resetBtn">입력 초기화</button>
+        </div>
+
+        <fieldset class="fieldset">
+          <legend>1. 월 통상임금과 육아휴직 기간</legend>
+          <p class="fs-note">통상임금은 <strong>육아휴직 시작일 기준, 세전 월급</strong>으로 <strong>만 원 단위</strong>로 입력합니다. 예: 350만 원이면 350을 입력하세요.</p>
+          <div class="field-grid">
+            <div class="field full">
+              <label for="monthlyWage">월 통상임금 (세전)</label>
+              <div class="input-wrap">
+                <input type="number" id="monthlyWage" name="monthlyWage" inputmode="numeric" min="0" step="1" placeholder="예: 350">
+                <span class="unit">만원</span>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn wage-preset" data-wage="250">250만</button>
+                <button type="button" class="preset-btn wage-preset" data-wage="300">300만</button>
+                <button type="button" class="preset-btn wage-preset" data-wage="350">350만</button>
+                <button type="button" class="preset-btn wage-preset" data-wage="400">400만</button>
+                <button type="button" class="preset-btn wage-preset" data-wage="450">450만</button>
+                <button type="button" class="preset-btn wage-preset" data-wage="500">500만</button>
+              </div>
+              <span class="hint">정기적·일률적·고정적으로 지급하기로 정한 월 급여(소정근로 대가). 연장·야간·휴일수당, 변동 상여는 통상임금에서 제외됩니다.</span>
+            </div>
+            <div class="field">
+              <label for="months">육아휴직 기간</label>
+              <div class="input-wrap">
+                <input type="number" id="months" name="months" inputmode="numeric" min="1" max="18" step="1" placeholder="예: 12">
+                <span class="unit">개월</span>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn months-preset" data-months="3">3개월</button>
+                <button type="button" class="preset-btn months-preset" data-months="6">6개월</button>
+                <button type="button" class="preset-btn months-preset" data-months="12">12개월</button>
+                <button type="button" class="preset-btn months-preset" data-months="18">18개월</button>
+              </div>
+              <span class="hint">1~18개월. 원칙은 12개월이고, 부모가 모두 3개월 이상 사용했거나 한부모·중증장애아동 부모인 경우 최대 18개월까지 쓸 수 있습니다(2025.2.23. 시행).</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>2. 적용 제도</legend>
+          <p class="fs-note">받을 수 있는 제도를 고르면 그 기준으로 월별 급여를 계산합니다.</p>
+          <div class="field full">
+            <div class="mode-toggle wrap" role="group" aria-label="적용 제도">
+              <button type="button" class="mode-btn active" data-mode="general" aria-pressed="true">일반 육아휴직</button>
+              <button type="button" class="mode-btn" data-mode="together" aria-pressed="false">부모함께(6+6)</button>
+              <button type="button" class="mode-btn" data-mode="single" aria-pressed="false">한부모 특례</button>
+            </div>
+            <span class="hint" id="modeHint" style="margin-top:6px">일반 육아휴직 급여: 1~3개월 통상임금 100%(상한 250만 원), 4~6개월 100%(상한 200만 원), 7개월 이후 80%(상한 160만 원), 하한 70만 원.</span>
+          </div>
+
+          <div class="together-fields" id="togetherFields" hidden>
+            <label class="check-row" for="childWithin18">
+              <input type="checkbox" id="childWithin18" name="childWithin18" checked>
+              <span>육아휴직 개시 시점에 자녀가 <strong>생후 18개월 이내</strong>입니다</span>
+            </label>
+            <div class="field">
+              <label for="spouseMonths">배우자 육아휴직 사용 기간</label>
+              <div class="input-wrap">
+                <input type="number" id="spouseMonths" name="spouseMonths" inputmode="numeric" min="0" max="18" step="1" placeholder="예: 6">
+                <span class="unit">개월</span>
+              </div>
+              <span class="hint">배우자도 같은 자녀에 대해 육아휴직을 쓴 개월 수. 내 휴직과 기간이 겹치지 않아도 되고, 두 사람 중 짧게 쓴 기간(최대 6개월)까지 6+6 상한(250→250→300→350→400→450만 원)이 적용됩니다.</span>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+
+      <!-- 결과 -->
+      <section class="calc-result" aria-label="계산 결과">
+        <div class="result-main" aria-live="polite">
+          <div class="label">총 예상 수령액 (세전 · 비과세)</div>
+          <div class="amount" id="resAmount">0원</div>
+          <span class="res-badge cap" id="resBadge" style="display:none"></span>
+          <div class="sub" id="resSub" style="margin-top:6px">월 통상임금과 육아휴직 기간을 입력하면 월별·총 예상 수령액이 바로 계산됩니다.</div>
+          <div class="result-refund" id="refundBox" style="display:none"></div>
+        </div>
+
+        <div class="result-stats">
+          <div class="stat"><div class="k">월 평균 수령액</div><div class="v" id="statAvg">0원</div></div>
+          <div class="stat"><div class="k">최고 월 수령액</div><div class="v" id="statMax">0원</div></div>
+          <div class="stat"><div class="k">통상임금 대체율</div><div class="v" id="statRate">0%</div></div>
+        </div>
+
+        <div class="warnings" id="warnings" aria-live="polite"></div>
+
+        <div class="breakdown">
+          <h3>계산 상세 내역</h3>
+          <table>
+            <tbody id="breakdownBody"></tbody>
+          </table>
+        </div>
+
+        <div class="breakdown">
+          <h3>월별 예상 수령액 — 상한·하한 적용 내역</h3>
+          <div class="compare-wrap">
+            <table class="compare-table leave-table">
+              <thead>
+                <tr><th>월차</th><th>적용 기준</th><th>산정액</th><th>상한액</th><th>월 예상 수령액</th><th>적용 내역</th></tr>
+              </thead>
+              <tbody id="monthlyBody"></tbody>
+            </table>
+          </div>
+          <p class="compare-note">산정액 = 월 통상임금 × 지급률(100% 또는 80%). 산정액이 상한액을 넘으면 상한액을, 하한(월 70만 원)보다 적으면 70만 원을 지급합니다.</p>
+        </div>
+
+        <div class="breakdown">
+          <h3>제도 3종 비교 — 같은 조건에서 총 예상 수령액</h3>
+          <div class="compare-wrap">
+            <table class="compare-table leave-table">
+              <thead>
+                <tr><th>제도</th><th>총 예상 수령액</th><th>일반 대비</th><th>비고</th></tr>
+              </thead>
+              <tbody id="compareBody"></tbody>
+            </table>
+          </div>
+          <p class="compare-note" id="compareNote"></p>
+        </div>
+
+        <div class="calc-notes">
+          <strong>이 계산기의 가정 (2026년 현행 기준)</strong>
+          <ul>
+            <li><strong>근거 법령</strong> — 고용보험법 시행령 제95조(육아휴직 급여)·제95조의3(출생 후 18개월 이내 자녀 특례·한부모 특례), 2025년 1월 1일 개편 반영.</li>
+            <li><strong>일반 육아휴직</strong> — 1~3개월 월 통상임금 100%·상한 250만 원, 4~6개월 100%·상한 200만 원, 7개월~종료 80%·상한 160만 원. 모든 구간 하한 월 70만 원.</li>
+            <li><strong>부모함께육아휴직제(구 6+6)</strong> — 자녀 생후 18개월 이내(육아휴직 개시 시점), 부모 모두 육아휴직 사용 시 공통 사용 기간(각자의 사용 개월 중 짧은 쪽, 최대 6개월)까지 통상임금 100%·상한 250·250·300·350·400·450만 원(하한 70만 원). 공통 기간을 넘어선 1~6개월은 일반 상한(1~3개월 250만, 4~6개월 200만), 7개월 이후는 80%·160만 원.</li>
+            <li><strong>한부모 특례</strong> — 「한부모가족지원법」 제4조제1호의 모 또는 부는 1~3개월 통상임금 100%·상한 300만 원(하한 70만 원), 4~6개월 200만 원, 7개월 이후 80%·160만 원.</li>
+            <li><strong>지급 방식</strong> — 2025년 1월 1일 이후 육아휴직 기간부터 사후지급금이 폐지되어 매월 전액 지급됩니다. 육아휴직 급여는 소득세법 제12조에 따른 비과세 소득(소득세 0원, 연말정산 총급여 미포함)입니다.</li>
+            <li><strong>원 단위</strong> — 산정액은 원 미만 반올림(사사오입). 입력 단위가 만 원이면 80% 계산도 원 단위로 떨어집니다. 1개월을 채우지 못한 기간은 일할 계산하며 이 계산기에서는 다루지 않습니다.</li>
+            <li><strong>반영하지 않은 것</strong> — 사업주가 육아휴직을 이유로 지급한 금품(합산액이 월 통상임금을 초과하면 초과분 감액), 소급·분할 사용에 따른 지급 시점, 실업급여 수급 이력에 따른 피보험단위기간 제외. 실제 지급 여부와 금액은 관할 고용센터 심사로 확정됩니다.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <aside class="ad-slot" aria-label="광고 영역">광고·제휴 링크 영역 (추후 애드센스 배치 예정)</aside>
+
+    <section class="section content-note">
+      <div class="section-head">
+        <h2>2026 육아휴직 급여, 이것만 알면 됩니다</h2>
+        <p>일반·부모함께(6+6)·한부모 특례 상한 비교 · 2025년 개편 · 신청 방법 · 육아기 단축·출산전후휴가 급여</p>
+      </div>
+      <div class="article-body">
+        <p>육아휴직을 앞두고 가장 먼저 궁금한 건 "매달 얼마를, 총 얼마나 받나"다. 2026년 육아휴직 급여는 2025년 1월 1일 개편된 <strong>고용보험법 시행령 제95조·제95조의3</strong> 기준이 그대로 적용된다. 통상임금과 개월 차에 따라 상한·하한이 정해지고, 자녀가 생후 18개월 이내라면 부모가 함께 쓰는 <strong>부모함께육아휴직제(구 6+6)</strong>로 상한이 최대 450만 원까지 올라간다.</p>
+        <p>제도별 상한과 실제 예시 숫자, 신청 절차와 2026년에 달라진 육아기 근로시간 단축·출산전후휴가 급여까지 순서대로 정리한다.</p>
+
+        <h2>1. 2026년 육아휴직 급여 한눈에 보기</h2>
+        <p>모든 금액은 육아휴직 시작일을 기준으로 한 <strong>월 통상임금(세전)</strong>을 바탕으로 계산하고, 모든 구간에 <strong>하한 월 70만 원</strong>이 적용된다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>구분</th><th>1~3개월</th><th>4~6개월</th><th>7개월 이후</th></tr></thead>
+            <tbody>
+              <tr><td>일반 육아휴직</td><td>통상임금 100%<br>상한 250만 원</td><td>통상임금 100%<br>상한 200만 원</td><td>통상임금 80%<br>상한 160만 원</td></tr>
+              <tr><td>부모함께(6+6)</td><td colspan="2">공통 사용 기간(최대 6개월) 통상임금 100%<br>상한 250·250·300·350·400·450만 원<br><small>공통 기간을 넘으면 일반 상한(250·200만 원)</small></td><td>통상임금 80%<br>상한 160만 원</td></tr>
+              <tr><td>한부모 특례</td><td>통상임금 100%<br>상한 300만 원</td><td>통상임금 100%<br>상한 200만 원</td><td>통상임금 80%<br>상한 160만 원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>육아휴직 급여는 고용보험에서 지급하며, 육아휴직 기간은 원칙적으로 <strong>1년(12개월)</strong>이다. 부모가 모두 3개월 이상 육아휴직을 사용하거나 한부모·중증장애아동 부모인 경우에는 <strong>1년 6개월(최대 18개월)</strong>까지 늘어난다(2025년 2월 23일 시행). 급여도 법정 육아휴직 기간만큼 18개월까지 지급된다.</p>
+        <p class="tip">육아휴직 급여는 <strong>비과세 소득</strong>이다. 소득세법 제12조가 고용보험법에 따른 육아휴직 급여·육아기 근로시간 단축 급여·출산전후휴가 급여를 비과세로 정하고 있어 원천징수도, 연말정산 총급여 합산도 없다. 회사가 자체 규정으로 주는 육아휴직 수당은 과세된다.</p>
+
+        <h2>2. 2025년 개편으로 달라진 것</h2>
+        <p>2025년 1월 1일 이후의 육아휴직 기간부터 급여 상한이 크게 올랐고, 복직 후에 주던 사후지급금이 사라졌다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>구분</th><th>2025.1.1. 이전</th><th>2025.1.1. 이후 (2026년 현행)</th></tr></thead>
+            <tbody>
+              <tr><td>1~3개월</td><td>통상임금 80% · 상한 150만 원</td><td>통상임금 100% · 상한 250만 원</td></tr>
+              <tr><td>4~6개월</td><td>통상임금 80% · 상한 150만 원</td><td>통상임금 100% · 상한 200만 원</td></tr>
+              <tr><td>7~12개월</td><td>통상임금 80% · 상한 150만 원</td><td>통상임금 80% · 상한 160만 원</td></tr>
+              <tr><td>사후지급금</td><td>급여의 25%를 복직 후 6개월 근무 뒤 지급</td><td>폐지 — 매월 전액 지급</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="info-box">
+          <h3>2025~2026년, 함께 기억할 변화</h3>
+          <ul>
+            <li><b>사후지급금 폐지</b> — 2025년 1월 1일 이후 사용한 육아휴직 기간은 월별 급여 전액을 휴직 중에 받음(그 이전 기간은 종전 25% 사후지급 유지)</li>
+            <li><b>1년 6개월 확대</b> — 2025년 2월 23일부터 부모 모두 3개월 이상 사용, 한부모, 중증장애아동 부모는 최대 18개월</li>
+            <li><b>부모함께육아휴직제 첫 달 상한 인상</b> — 2025년 2월 23일부터 1개월째 상한 200만 원 → 250만 원</li>
+            <li><b>출산휴가·육아휴직 통합신청</b> — 출산 후 18개월 이내 육아휴직 사용 시 한 번에 신청 가능</li>
+            <li><b>육아기 근로시간 단축 급여</b> — 2026년 1월 1일부터 최초 10시간 단축분 상한 250만 원, 초과분 160만 원으로 인상</li>
+            <li><b>출산전후휴가 급여</b> — 2026년 1월 1일부터 상한 30일 기준 210만 원 → 220만 원</li>
+          </ul>
+        </div>
+
+        <h2>3. 부모함께육아휴직제(구 6+6) — 조건과 계산법</h2>
+        <p>자녀가 태어난 뒤 18개월 안에 부모가 모두 육아휴직을 쓰면 두 사람의 첫 6개월 급여 상한이 단계적으로 올라가는 제도다.</p>
+        <div class="info-box">
+          <h3>적용 조건</h3>
+          <ul>
+            <li><b>자녀 나이</b> — 부모의 육아휴직 개시 시점에 자녀가 생후 18개월 이내(휴직 도중 18개월을 넘겨도 예정된 휴직 기간은 적용)</li>
+            <li><b>부모 모두 사용</b> — 같은 자녀에 대해 부모가 모두 육아휴직을 사용. 두 사람의 휴직 기간이 겹치지 않아도, 나누어 사용해도 됨(분할 사용은 각 개시 시점이 생후 18개월 이내)</li>
+            <li><b>공통 사용 기간 기준</b> — 두 사람이 각각 사용한 기간 중 짧은 쪽을 기준으로 최대 6개월까지 특례 상한 적용. 짧게 쓴 기간을 넘어선 구간은 일반 상한(1~3개월 250만, 4~6개월 200만 원)으로 돌아감</li>
+            <li><b>순차 사용</b> — 먼저 쓴 사람은 일반 급여로 먼저 받고, 두 번째 부모가 급여를 신청할 때 특례 적용이 확인되어 첫 번째 부모의 차액이 소급 지급됨</li>
+          </ul>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>개월차</th><th>1개월</th><th>2개월</th><th>3개월</th><th>4개월</th><th>5개월</th><th>6개월</th></tr></thead>
+            <tbody>
+              <tr><td>부모함께 상한</td><td>250만</td><td>250만</td><td>300만</td><td>350만</td><td>400만</td><td>450만</td></tr>
+              <tr><td>일반 상한</td><td>250만</td><td>250만</td><td>250만</td><td>200만</td><td>200만</td><td>200만</td></tr>
+              <tr><td>차액</td><td>—</td><td>—</td><td>+50만</td><td>+150만</td><td>+200만</td><td>+250만</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>부부가 <strong>각각 6개월씩</strong> 쓰고 통상임금이 상한 이상이면 250+250+300+350+400+450만 원으로 <strong>각 2,000만 원(합산 4,000만 원)</strong>, 12개월씩 쓰면 7~12개월 160만 원×6을 더해 <strong>각 2,960만 원(합산 5,920만 원)</strong>을 받는다. 반대로 한 사람이 6개월, 다른 사람이 3개월만 쓰면 3개월까지는 두 사람 모두 250·250·300만 원, 남은 3개월은 일반 상한 200만 원씩 적용되어 6개월 쓴 사람이 1,400만 원, 3개월 쓴 사람이 800만 원이 된다.</p>
+        <p class="tip">공무원(교원 등)과 근로자 부부라면 고용보험 피보험자인 근로자에 대해서만 부모함께육아휴직제가 적용된다. 두 번째 부모의 신청 시점에 공무원 배우자의 육아휴직 경력 증빙을 내면 된다.</p>
+
+        <h2>4. 한부모 근로자 특례 — 첫 3개월 상한 300만 원</h2>
+        <p>「한부모가족지원법」 제4조제1호에 해당하는 모 또는 부인 피보험자는 육아휴직 첫 3개월 상한이 250만 원에서 <strong>300만 원</strong>으로 올라간다. 4~6개월 200만 원, 7개월 이후 80%·160만 원은 일반과 같고 하한은 70만 원이다. 한부모는 육아휴직 기간도 최대 1년 6개월까지 쓸 수 있다.</p>
+        <p>예를 들어 월 통상임금 350만 원으로 12개월을 쓰면 300만 원×3 + 200만 원×3 + 160만 원×6 = <strong>2,460만 원</strong>으로, 일반 육아휴직(2,310만 원)보다 150만 원 많다. 신청할 때는 한부모가족증명서 등 자격을 확인할 수 있는 자료가 필요하며, 담당 공무원이 행정정보 공동이용으로 확인하는 데 동의하지 않는 경우에만 직접 제출하면 된다.</p>
+
+        <h2>5. 계산 예시 — 통상임금별 총 수령액(12개월)</h2>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>월 통상임금</th><th>일반</th><th>한부모 특례</th><th>부모함께(배우자 6개월)</th></tr></thead>
+            <tbody>
+              <tr><td>200만 원</td><td>2,160만 원</td><td>2,160만 원</td><td>2,160만 원</td></tr>
+              <tr><td>250만 원</td><td>2,310만 원</td><td>2,310만 원</td><td>2,460만 원</td></tr>
+              <tr><td>350만 원</td><td>2,310만 원</td><td>2,460만 원</td><td>2,810만 원</td></tr>
+              <tr><td>400만 원</td><td>2,310만 원</td><td>2,460만 원</td><td>2,910만 원</td></tr>
+              <tr><td>500만 원</td><td>2,310만 원</td><td>2,460만 원</td><td>2,960만 원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>통상임금이 낮으면 상한이 아니라 통상임금이 기준이 된다. 월 통상임금 200만 원이면 1~6개월은 200만 원씩, 7~12개월은 80%인 160만 원씩 받아 2,160만 원이다. 반대로 통상임금이 70만 원보다 낮으면(예: 월 50만 원) 모든 구간에서 하한 70만 원이 적용되어 12개월에 840만 원을 받는다.</p>
+        <p class="tip">월 통상임금 350만 원·12개월 일반 기준으로 구간별로 나누면 1~3개월 750만 원(250만×3), 4~6개월 600만 원(200만×3), 7~12개월 960만 원(160만×6)이다. 위 계산기에 통상임금과 기간을 넣으면 월별로 상한·하한 중 무엇이 적용됐는지까지 표로 보여 준다.</p>
+
+        <h2>6. 신청 방법·기간·준비 서류</h2>
+        <div class="info-box">
+          <h3>육아휴직 급여 신청 한눈에 보기</h3>
+          <ul>
+            <li><b>수급 요건</b> — 육아휴직을 30일 이상 부여받은 고용보험 피보험자, 휴직 시작일 이전 피보험단위기간 합산 180일 이상(과거 실업급여를 받은 기간은 제외)</li>
+            <li><b>신청 기간</b> — 육아휴직 시작일 이후 1개월부터 휴직 종료일 이후 12개월 이내. 매월 단위로 신청하거나 종료 후 모아서 신청 가능, 기한을 넘기면 지급받을 수 없음</li>
+            <li><b>신청 방법</b> — 고용24(work24.go.kr) 온라인·모바일 신청 또는 관할 고용센터 방문·우편. 회사가 육아휴직 확인서를 고용센터에 제출해야 함</li>
+            <li><b>준비 서류</b> — 육아휴직 급여 신청서(별지 제100호), 육아휴직 확인서(최초 1회), 통상임금 증명자료(임금대장·근로계약서 사본), 회사에서 금품을 받은 경우 그 증빙, (부모함께) 배우자의 육아휴직 사실 증빙, (한부모) 한부모 자격 증빙</li>
+            <li><b>지급 한도</b> — 회사가 육아휴직을 이유로 준 금품과 육아휴직 급여를 합한 금액이 월 통상임금을 넘으면 초과분은 급여에서 뺌</li>
+            <li><b>문의</b> — 고용노동부 고객상담센터 1350, 고용24, 관할 고용센터 모성보호 급여 담당</li>
+          </ul>
+        </div>
+        <p>통상임금은 근로기준법 시행령 제6조의 통상임금(정기적·일률적·고정적으로 지급하기로 정한 급여)을 말한다. 급여명세서상 월급이 같아도 상여·수당 구조에 따라 통상임금이 달라질 수 있으므로, 신청 전 회사 인사담당자에게 <strong>육아휴직 시작일 기준 월 통상임금</strong>을 확인해 두는 것이 좋다.</p>
+
+        <h2>7. 육아기 근로시간 단축 급여·출산전후휴가 급여 (2026년)</h2>
+        <p>육아휴직 대신 근로시간을 줄여 일하거나 출산 전후에 휴가를 쓰는 경우의 급여도 2026년에 상한이 올랐다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>제도</th><th>2026년 지급 기준</th><th>대상·기간</th></tr></thead>
+            <tbody>
+              <tr><td>육아기 근로시간 단축 급여</td><td>최초 주 10시간 단축분 통상임금 100% · 기준 상한 월 250만 원<br>초과 단축분 통상임금 80% · 기준 상한 월 160만 원<br><small>2026.1.1. 인상(기존 220만·150만 원), 기준 하한 50만 원 · 실제 지급액 = 기준금액 × 단축시간 ÷ 단축 전 주 소정근로시간</small></td><td>만 12세 이하 또는 초등학교 6학년 이하 자녀<br>부모 각각 1년(육아휴직 미사용 기간 2배 가산 시 최대 3년)<br>단축 후 주 15~35시간, 30일 이상 사용·피보험단위 180일</td></tr>
+              <tr><td>출산전후휴가 급여</td><td>통상임금 기준 · 30일당 상한 220만 원<br><small>2026.1.1. 인상(기존 210만 원)</small></td><td>휴가 90일(쌍둥이 이상 120일), 출산 후 45일 이상 남아야 함<br>우선지원대상기업은 90일 전부 고용보험, 대기업은 마지막 30일(다태아 45일) 고용보험<br>피보험단위 180일, 휴가 종료 후 12개월 이내 신청</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tip">육아기 근로시간 단축은 <strong>단축한 시간에 비례</strong>해 지급된다. 주 40시간에서 30시간으로 줄이면 최초 10시간 단축분이 상한(250만 원)에 걸쳐 월 62만 5,000원, 20시간 줄이면 10시간은 100% 기준, 나머지 10시간은 80% 기준으로 계산해 월 102만 5,000원 수준이다. 통상임금이 상한보다 낮으면 실제 통상임금이 기준이 된다.</p>
+
+        <h2>8. 자주 묻는 질문</h2>
+        <p class="faq-q">Q. 2026년 육아휴직 급여는 한 달에 얼마인가?</p>
+        <p class="faq-a">일반 육아휴직 급여는 1~3개월 월 통상임금의 100%(상한 250만 원), 4~6개월 100%(상한 200만 원), 7개월 이후 80%(상한 160만 원)이고 모든 구간 하한은 월 70만 원입니다. 월 통상임금 350만 원으로 12개월 사용하면 1~3개월 250만 원×3, 4~6개월 200만 원×3, 7~12개월 160만 원×6으로 총 2,310만 원입니다(세전·비과세).</p>
+        <p class="faq-q">Q. 2025년과 달라진 육아휴직 제도는 무엇인가?</p>
+        <p class="faq-a">2025년 1월 1일 이후 육아휴직 기간부터 상한이 월 150만 원에서 1~3개월 250만 원, 4~6개월 200만 원, 7개월 이후 160만 원으로 올랐고, 복직 후 6개월 뒤에 주던 사후지급금(25%)이 폐지되어 매월 전액 지급됩니다. 2025년 2월 23일부터는 부모가 모두 3개월 이상 육아휴직을 사용하거나 한부모·중증장애아동 부모인 경우 육아휴직 기간이 1년에서 1년 6개월(최대 18개월)로 늘어났습니다.</p>
+        <p class="faq-q">Q. 부모함께육아휴직제(6+6)는 어떻게 계산하나?</p>
+        <p class="faq-a">자녀 출생 후 18개월이 될 때까지 부모가 모두 육아휴직을 사용하면, 두 사람이 공통으로 사용한 기간(최대 첫 6개월)에 대해 각각 월 통상임금의 100%를 상한 1개월 250만·2개월 250만·3개월 300만·4개월 350만·5개월 400만·6개월 450만 원까지(하한 70만 원) 지급합니다. 부모의 휴직 기간이 겹치지 않아도 되고, 먼저 사용한 사람은 일반 급여로 받은 뒤 두 번째 부모가 신청할 때 차액이 소급 지급됩니다. 부부가 모두 통상임금 500만 원으로 6개월씩 쓰면 각 2,000만 원, 12개월씩 쓰면 각 2,960만 원입니다.</p>
+        <p class="faq-q">Q. 한부모 근로자는 육아휴직 급여를 얼마나 더 받나?</p>
+        <p class="faq-a">한부모가족지원법 제4조제1호의 모 또는 부에 해당하는 피보험자는 육아휴직 첫 3개월 상한이 250만 원에서 300만 원으로 올라갑니다(하한 70만 원). 4~6개월 상한 200만 원, 7개월 이후 80%·160만 원은 일반과 같습니다. 월 통상임금 350만 원으로 12개월이면 2,460만 원으로 일반 육아휴직(2,310만 원)보다 150만 원 많고, 한부모는 육아휴직 기간도 최대 1년 6개월까지 쓸 수 있습니다.</p>
+        <p class="faq-q">Q. 육아휴직 급여는 누가, 언제, 어떻게 신청하나?</p>
+        <p class="faq-a">고용보험 피보험자로서 육아휴직을 30일 이상 부여받고 휴직 시작일 이전 피보험단위기간이 합산 180일 이상이면 받을 수 있습니다. 육아휴직 시작일 이후 1개월부터 종료일 이후 12개월 이내에 고용24 온라인·모바일 또는 관할 고용센터에 신청하고, 매월 또는 모아서 신청할 수 있습니다. 육아휴직 급여 신청서, 회사가 발급한 육아휴직 확인서(최초 1회), 통상임금 증명자료가 필요하며 회사가 확인서를 고용센터에 제출해야 합니다.</p>
+        <p class="faq-q">Q. 육아휴직 급여도 세금을 떼나? 육아기 근로시간 단축·출산전후휴가 급여는?</p>
+        <p class="faq-a">고용보험법에 따른 육아휴직 급여, 육아기 근로시간 단축 급여, 출산전후휴가 급여는 소득세법 제12조에 따른 비과세 소득이라 소득세가 0원이고 연말정산 총급여에도 들어가지 않습니다. 회사가 자체 규정으로 주는 육아휴직 수당은 과세됩니다. 2026년부터 육아기 근로시간 단축 급여는 최초 주 10시간 단축분 통상임금 100%(기준 상한 월 250만 원), 초과 단축분 80%(상한 월 160만 원)이고, 출산전후휴가 급여는 상한이 30일 기준 월 220만 원입니다.</p>
+        <p class="faq-q">Q. 육아휴직 중 회사에서 급여를 받으면 급여가 깎이나?</p>
+        <p class="faq-a">육아휴직 기간 중 사업주로부터 육아휴직을 이유로 금품을 지급받은 경우, 매월 받은 금품과 육아휴직 급여를 합한 금액이 육아휴직 시작일 기준 월 통상임금을 넘으면 그 초과하는 금액을 육아휴직 급여에서 빼고 지급합니다(고용보험법 시행령 제98조). 이 계산기는 회사가 지급한 금품 없이 고용센터에서 받는 육아휴직 급여만 계산했습니다.</p>
+
+        <div class="info-box">
+          <h3>더 정확하게 확인하려면</h3>
+          <ul>
+            <li>실제 지급 여부와 월별 지급액은 관할 고용센터의 심사와 회사가 제출한 육아휴직 확인서·통상임금 자료에 따라 확정됩니다.</li>
+            <li>문의: 고용노동부 고객상담센터 1350, 고용24(work24.go.kr), 거주지·사업장 소재지 관할 고용센터</li>
+            <li>함께 보면 좋은 글: <a href="../salary-calculator/index.html">2026 월급 실수령액 계산기</a>, <a href="../yearend-settlement-calculator/index.html">2026 연말정산 환급 계산기</a>, <a href="../unemployment-calculator/index.html">2026 실업급여 계산기</a>, <a href="../../guides/unemployment-benefit/index.html">2026 실업급여 조건·금액 총정리</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="guide-grid" style="margin-top:18px">
+        <a class="card guide-card" href="../../guides/unemployment-benefit/index.html">
+          <div class="thumb"><img src="../../assets/img/unemployment-2026-summary-card.png?v=20261220c" alt="2026 실업급여 조건·금액 총정리 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">실업급여</span>
+            <h3>2026 실업급여(구직급여) 조건·금액 총정리</h3>
+            <p>1일 상한 68,100원·하한 66,048원, 소정급여일수 120~270일</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/earned-income-credit/index.html">
+          <div class="thumb"><img src="../../assets/img/earned-income-credit-2026-summary-card.png?v=20261220a" alt="2026 근로장려금·자녀장려금 조건·금액 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">장려금</span>
+            <h3>2026 근로장려금·자녀장려금 조건·금액 총정리</h3>
+            <p>육아휴직으로 소득이 줄었다면 근로장려금 대상이 될 수 있습니다</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/wolse-tax-credit/index.html">
+          <div class="thumb"><img src="../../assets/img/wolse-2026-summary-card.png?v=20261220c" alt="2026 월세 세액공제 조건·금액 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">연말정산</span>
+            <h3>2026 월세 세액공제 조건·금액 총정리</h3>
+            <p>월세의 17%·15% 세액공제, 최대 170만원</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/tax-refund/index.html">
+          <div class="thumb"><img src="../../assets/img/tax-refund-2026-summary-card.png?v=20261220c" alt="국세 환급금 조회·수령 방법 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">국세</span>
+            <h3>국세 환급금 조회·수령 방법 총정리</h3>
+            <p>홈택스·손택스·정부24에서 수수료 없이 찾는 법</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong>Aidenblog 생활금융</strong>
+        <p>환급금·절세·숨은돈을 1분 만에 확인하는 생활 금융 도구함</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <a href="../../index.html">홈</a>
+        <a href="../../tools/yearend-settlement-calculator/index.html">연말정산 계산기</a>
+        <a href="../../tools/salary-calculator/index.html">실수령액 계산기</a>
+        <a href="../../tools/unemployment-calculator/index.html">실업급여 계산기</a>
+        <a href="../../tools/severance-calculator/index.html">퇴직금 계산기</a>
+        <a href="../../tools/deposit-calculator/index.html">예·적금 이자 계산기</a>
+        <a href="../../tools/loan-calculator/index.html">대출 이자 계산기</a>
+        <a href="../../tools/parental-leave-calculator/index.html">육아휴직 급여 계산기</a>
+        <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+        <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+        <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+        <a href="../../guides/kpass/index.html">교통비 환급</a>
+        <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+        <a href="../../guides/unemployment-benefit/index.html">실업급여 가이드</a>
+        <a href="../../guides/wolse-tax-credit/index.html">월세 세액공제 가이드</a>
+        <a href="../../guides/pension-irp-tax-credit/index.html">연금저축·IRP 가이드</a>
+        <a href="../../guides/cheongyak-tax-deduction/index.html">주택청약 소득공제 가이드</a>
+        <a href="../../guides/culture-fitness-deduction/index.html">문화비·헬스장 공제 가이드</a>
+        <a href="../../guides/hometown-donation/index.html">고향사랑기부제 가이드</a>
+        <a href="../../guides/earned-income-credit/index.html">근로·자녀장려금 가이드</a>
+        <a href="../../guides/jeonse-guarantee-fee/index.html">전세보증료 지원 가이드</a>
+      </nav>
+    </div>
+    <nav class="foot-legal" aria-label="사이트 정보">
+      <a href="../../about/index.html">소개</a>
+      <a href="../../privacy/index.html">개인정보처리방침</a>
+      <a href="../../terms/index.html">이용약관</a>
+      <a href="../../contact/index.html">문의</a>
+    </nav>
+    <p class="disclaimer">© 2026 Aidenblog. 이 사이트의 글과 계산기는 일반 정보 제공을 목적으로 하며 세무·법률·노무 자문이 아닙니다. 계산 결과는 입력값과 2026년 기준 고용보험법령(고용보험법 시행령 제95조·제95조의3)을 바탕으로 한 예상치이므로, 실제 수급 자격과 지급액은 고용노동부 고객상담센터(1350)·고용24·관할 고용센터 안내와 다를 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/parental-leave-calculator.js?v=20261221a"></script>
+</body>
+</html>
