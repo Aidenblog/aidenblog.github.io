@@ -508,8 +508,8 @@
     if (!r.has) {
       mainAmount.textContent = '—';
       mainSub.textContent = '출생연도·평균 기준소득월액·가입기간을 입력하면 예상 월 수령액과 조기·연기 손익분기를 바로 계산합니다.';
-      if (badge) badge.style.display = 'none';
-      if (badge2) badge2.style.display = 'none';
+      if (badge) { badge.style.display = 'none'; badge.textContent = ''; }
+      if (badge2) { badge2.style.display = 'none'; badge2.textContent = ''; }
       if (refund) refund.style.display = 'none';
       $('statAnnual').textContent = '0원';
       $('statDiff').textContent = '—';
