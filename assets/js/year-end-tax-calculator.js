@@ -524,14 +524,18 @@
       list.push('카드·현금 사용액을 입력하면 문턱(총급여의 25% = ' + fmtWon(c.threshold) + ')을 넘는지와 결제수단별 공제액을 바로 진단합니다.');
     } else if (c.total <= c.threshold) {
       var shortfall = c.threshold - c.total;
-      list.push('사용액 합계가 최저사용금액보다 ' + fmtWon(shortfall) + ' 부족해 소득공제가 0원입니다. 체크카드·현금영수증(30%)이나 전통시장·대중교통(40%)으로 부족분을 넘겨 쓰면 초과분부터 바로 공제됩니다.');
+      if (shortfall > 0) {
+        list.push('사용액 합계가 최저사용금액보다 ' + fmtWon(shortfall) + ' 부족해 소득공제가 0원입니다. 체크카드·현금영수증(30%)이나 전통시장·대중교통(40%)으로 부족분을 넘겨 쓰면 초과분부터 바로 공제됩니다.');
+      } else {
+        list.push('사용액 합계가 최저사용금액(총급여의 25%)과 딱 같아 아직 소득공제가 0원입니다. 1원이라도 넘으면 초과분부터 공제됩니다.');
+      }
       var alt = cloneState(st);
       alt.check = st.check + shortfall + 1000000;
       var r2 = compute(alt);
       var gainDed = r2.card.deduction;
       var gainTax = Math.max(0, r.totalDetermined - r2.totalDetermined);
       if (gainDed > 0) {
-        list.push('예: 부족분을 채우고 체크카드로 100만 원을 더 쓰면(연 1,100만 원 이하 소득 기준) 소득공제 ' + fmtWon(gainDed) + ', 세금 약 ' + fmtWon(gainTax) + ' 절감(지방소득세 포함, 한도 내).');
+        list.push('예: ' + (shortfall > 0 ? '부족분을 채우고 ' : '') + '체크카드·현금영수증으로 100만 원을 더 쓰면 소득공제 ' + fmtWon(gainDed) + ', 세금 약 ' + fmtWon(gainTax) + ' 절감(지방소득세 포함, 한도 내).');
       }
     } else {
       if (c.cardBase > c.threshold) {
