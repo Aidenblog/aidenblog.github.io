@@ -139,6 +139,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://aidenblog.github.io/guides/salary-deduction-guide/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://aidenblog.github.io/guides/severance-tax-guide/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://aidenblog.github.io/tools/salary-calculator/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
