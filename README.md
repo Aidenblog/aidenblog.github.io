@@ -52,6 +52,8 @@ guides/parental-leave-benefit/index.html 2026 육아휴직 급여 완벽 가이�
 guides/maternity-leave-benefit/index.html 2026 출산전후휴가·육아기 근로시간 단축 급여 가이드
 guides/unclaimed-insurance/index.html   2026~2027 숨은 보험금 & 휴면예금 조회·청구 완벽 가이드
 guides/car-tax-prepay/index.html        2027 자동차세 연납 할인 신청 방법 완벽 가이드
+guides/youth-savings-comparison/index.html 2026~2027 청년도약계좌·청년형 적금 vs 일반 고금리 적금 비교 완벽 가이드
+guides/mortgage-refinance/index.html    2026~2027 주택담보대출·전세대출 갈아타기(대환대출) 손익분기 완벽 가이드
 assets/css/style.css                    공용 스타일 (반응형·인쇄)
 assets/js/calculator.js                 연말정산 계산기 로직 (브라우저 전용, 서버 전송 없음)
 assets/js/salary-calculator.js          실수령액 계산기 로직 (브라우저 전용)
@@ -157,6 +159,12 @@ sitemap.xml, robots.txt, favicon.svg, 404.html
 
 > 간이 추정치이며 세무·법률 자문이 아닙니다. 자세한 가정은 계산기 페이지 하단에 표시됩니다.
 
+## 심층 가이드 18·19호 기준 (2026-12-21)
+
+- 18호 청년도약계좌·청년형 적금 vs 일반 고금리 적금(`guides/youth-savings-comparison/`): 청년미래적금(3년·월 50만 원·기본 5%+우대 2~3%p·공통 0.7%p→최고 7~8%·기여금 6%/12%·비과세, 2026년 1·2차 179만 9,000명), 청년도약계좌(2025.12.31 신규 종료·5년·월 70만 원·기여금 3.0~6.0%·3년 유지 시 60%), 2026년 12월 시중은행·저축은행 적금 금리(KDB 4.05%·청주저축은행 단비 6.00%), 이자소득세 15.4%·예금자보호 1억 원(2025.9.1~), 2027년 1분기 3차 모집 확대(우대형 15%·지방 25%)·생산적금융 ISA(2027.1.1~).
+- 19호 주담대·전세대출 갈아타기 손익분기(`guides/mortgage-refinance/`): 2026.12.18 5대 은행 주담대 변동 4.45~6.75%·고정 4.19~6.18%, 코픽스 3.74%·기준금리 3.25%, 대환대출 인프라 조건(아파트 주담대 10억 이하·6개월 경과·잔액 이내 / 보증부 전세대출 3개월 경과·같은 보증기관), 2026년 5대 은행 중도상환수수료(고정 0.59~0.75%·변동 0.55~0.95%, 3년·1,095일), 인지세 고객 부담(0/3.5만/7.5만 원), 손익분기 공식·예시(3억·0.65%·12개월 경과 137.5만 원 → 0.8%p 6.9개월, 전세 2억 7.1개월), 2027년 상반기 스트레스 DSR(수도권·규제지역 3.0%p·지방 0.75%p 2027.6.30까지·신용 1.5%p).
+- 요약 카드: `assets/img/youth-savings-2026-2027-summary-card.png`(860×1517), `assets/img/mortgage-refinance-2026-2027-summary-card.png`(860×1517) — `make_youth_savings_card.py`·`make_mortgage_refinance_card.py`로 SUIT-Regular/Bold 렌더링.
+
 ## 폰트
 
 - 웹: **SUIT (수트)** v2.0.5 (SUNN, https://sun.fo/suit) — SIL Open Font License 1.1, 상업적 이용 가능.
@@ -166,4 +174,4 @@ sitemap.xml, robots.txt, favicon.svg, 404.html
 
 ## 가이드 원고 변환
 
-가이드 17편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다. (원고의 `| ... |` 블록은 표로, `[소제목]` 블록은 info-box로, `Q.`/`A.` 줄은 FAQ 문단으로, `faq` 항목은 FAQPage JSON-LD로 변환됩니다.)
+가이드 19편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다. (원고의 `| ... |` 블록은 표로, `[소제목]` 블록은 info-box로, `Q.`/`A.` 줄은 FAQ 문단으로, `faq` 항목은 FAQPage JSON-LD로 변환됩니다.)
