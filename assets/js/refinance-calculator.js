@@ -405,8 +405,9 @@
           badge.className = 'res-badge floor';
           badge.textContent = r.diffH < 0 ? '금리 역전 — 대환 이득 없음' : '금리차 0.00%p — 손익분기 없음';
         }
-        mainSub.innerHTML = esc('총 갈아타기 비용 ' + fmtWon(r.totalCost) + ' · 월 상환액 차이 ' + fmtWon(r.monthlyPaymentDiff) +
-          ' · 금리차가 ' + (r.diffH > 0 ? '+' + (r.diffH / 100).toFixed(2) : (r.diffH / 100).toFixed(2)) + '%p라야 손익분기를 계산할 수 있습니다.');
+        mainSub.innerHTML = r.diffH < 0
+          ? esc('현재 금리보다 갈아탈 금리가 ' + (Math.abs(r.diffH) / 100).toFixed(2) + '%p 높아 금리 역전 상태입니다. 총 갈아타기 비용 ' + fmtWon(r.totalCost) + ' · 월 상환액 차이 ' + fmtWon(r.monthlyPaymentDiff) + '.')
+          : esc('현재 금리와 갈아탈 금리가 같아(0.00%p) 금리차가 없습니다. 총 갈아타기 비용 ' + fmtWon(r.totalCost) + ' · 월 상환액 차이 ' + fmtWon(r.monthlyPaymentDiff) + '.');
       } else {
         mainAmount.textContent = r.breakEvenMonths.toFixed(1) + '개월';
         if (badge) {
@@ -473,7 +474,7 @@
         h += row('손익분기 개월 (총비용 ÷ 월 절감액)', r.breakEvenMonths.toFixed(1) + '개월', 'total');
         h += row('스케줄 기준 누적 회수 (참고)', r.exactBreakEven === null ? '남은 기간 내 회수 불가' :
           (r.exactBreakEven === 0 ? '즉시 (비용 없음)' : r.exactBreakEven + '개월'));
-        h += row('판정', r.recoverable ? '남은 기간(' + fmtMonths(r.months) + ') 내 회수 가능' : '남은 기간(' + fmtMonths(r.months) + ') 내 회수 불가');
+        h += row('판정', r.recoverable ? '남은 기간(' + r.months + '개월) 내 회수 가능' : '남은 기간(' + r.months + '개월) 내 회수 불가');
       }
     } else {
       h += '<tr><td>대출 잔액과 금리를 입력하면 중도상환수수료·인지세·총 갈아타기 비용과 손익분기가 여기에 표시됩니다.</td><td class="num">—</td></tr>';
@@ -514,8 +515,13 @@
         if (r.curH < 100) {
           clampNote = ' 현재 금리(' + (r.curH / 100).toFixed(2) + '%)보다 큰 금리차는 대환 금리를 0%로 두고 계산합니다.';
         }
+        var hasActive = false;
+        for (var k = 0; k < r.scenarios.length; k++) {
+          if (r.scenarios[k].active) { hasActive = true; break; }
+        }
         noteEl.textContent = '현재 금리 ' + (r.curH / 100).toFixed(2) + '%에서 각 금리차를 뺀 대환 금리를 가정합니다. 월 절감액 = 잔액 × 금리차 ÷ 12, 총 이자 절감은 ' +
-          METHODS[r.method].short + ' ' + r.months + '개월 스케줄 기준입니다. 음영 행은 입력한 금리차(' + (r.diffH / 100).toFixed(2) + '%p)와 같은 시나리오입니다.' + clampNote;
+          METHODS[r.method].short + ' ' + r.months + '개월 스케줄 기준입니다. ' +
+          (hasActive ? '음영 행은 입력한 금리차(' + (r.diffH / 100).toFixed(2) + '%p)와 같은 시나리오입니다.' : '입력한 금리차(' + (r.diffH / 100).toFixed(2) + '%p)와 정확히 같은 시나리오는 없어 음영 표시가 없습니다.') + clampNote;
       }
     }
   }

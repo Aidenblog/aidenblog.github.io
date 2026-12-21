@@ -593,6 +593,7 @@ a { color: var(--teal-dark); }
   align-items: start;
   padding: 26px 0 20px;
 }
+.calc-layout > * { min-width: 0; }
 
 .calc-form { display: grid; gap: 16px; }
 
@@ -1217,7 +1218,7 @@ a { color: var(--teal-dark); }
 }
 
 @media (max-width: 900px) {
-  .calc-layout { grid-template-columns: 1fr; }
+  .calc-layout { grid-template-columns: minmax(0, 1fr); }
   .calc-result { position: static; }
   .feature-tool { grid-template-columns: 1fr; }
   .guide-grid { grid-template-columns: 1fr 1fr; }
