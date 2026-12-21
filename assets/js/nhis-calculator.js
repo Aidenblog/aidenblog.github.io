@@ -521,8 +521,12 @@
   }
 
   function row(label, value, cls, valueCls) {
+    var plain = String(value).replace(/<[^>]+>/g, '');
+    // 숫자·금액은 한 줄로(nowrap), 긴 문장형 값은 줄바꿈 허용(첫 열이 짜부라지는 것 방지)
+    var longVal = plain.length > 14;
+    var style = longVal ? ' style="white-space:normal;font-weight:600;line-height:1.45"' : '';
     return '<tr class="' + (cls || '') + '"><td>' + label + '</td><td class="num' +
-      (valueCls ? ' ' + valueCls : '') + '">' + value + '</td></tr>';
+      (valueCls ? ' ' + valueCls : '') + '"' + style + '>' + value + '</td></tr>';
   }
 
   function statusBadge(ok) {
