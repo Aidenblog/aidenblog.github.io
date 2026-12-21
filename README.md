@@ -46,6 +46,8 @@ guides/earned-income-credit/index.html  2026 근로장려금·자녀장려금 �
 guides/jeonse-guarantee-fee/index.html   2026 전세보증금 반환보증 보증료 지원사업 총정리
 guides/parental-leave-benefit/index.html 2026 육아휴직 급여 완벽 가이드
 guides/maternity-leave-benefit/index.html 2026 출산전후휴가·육아기 근로시간 단축 급여 가이드
+guides/unclaimed-insurance/index.html   2026~2027 숨은 보험금 & 휴면예금 조회·청구 완벽 가이드
+guides/car-tax-prepay/index.html        2027 자동차세 연납 할인 신청 방법 완벽 가이드
 assets/css/style.css                    공용 스타일 (반응형·인쇄)
 assets/js/calculator.js                 연말정산 계산기 로직 (브라우저 전용, 서버 전송 없음)
 assets/js/salary-calculator.js          실수령액 계산기 로직 (브라우저 전용)
@@ -130,4 +132,4 @@ sitemap.xml, robots.txt, favicon.svg, 404.html
 
 ## 가이드 원고 변환
 
-가이드 15편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다. (원고의 `| ... |` 블록은 표로, `[소제목]` 블록은 info-box로, `Q.`/`A.` 줄은 FAQ 문단으로 변환됩니다.)
+가이드 17편은 `downloads/nada0429-draft-2026-12-16/*.md` 원고를 `work/build_articles.py`로 변환한 HTML입니다. 새 가이드를 같은 형식으로 추가할 때 재사용할 수 있습니다. (원고의 `| ... |` 블록은 표로, `[소제목]` 블록은 info-box로, `Q.`/`A.` 줄은 FAQ 문단으로, `faq` 항목은 FAQPage JSON-LD로 변환됩니다.)
