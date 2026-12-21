@@ -480,7 +480,7 @@
       if (r.prior > 0) {
         h += row('종전 증여 산출세액', fmtWon(r.priorTaxBeforeSurcharge) + ' (종전 과세표준 ' + fmtWon(r.priorTaxable) + ')');
         h += row('납부세액공제 한도', fmtWon(r.priorCreditCap) + ' (이번 산출세액 × 종전 과세표준 ÷ 합산 과세표준)');
-        h += row('기납부세액 공제', '−' + fmtWon(r.priorPaidCredit));
+        h += row('기납부세액 공제', r.priorPaidCredit > 0 ? '−' + fmtWon(r.priorPaidCredit) : '0원');
       }
       h += row('자진신고 세액공제 (3%)', r.voluntaryFile ? (r.voluntaryCredit > 0 ? '−' + fmtWon(r.voluntaryCredit) : '0원') : '미적용 (기한 내 신고 결정 전)');
       h += row('최종 납부할 증여세', fmtWon(r.finalTax), 'total');
