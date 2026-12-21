@@ -5,6 +5,7 @@
 <pre id="out">loading</pre>
 <script>
 var f = document.getElementById('f');
+f.src = "./index.html?t=" + Date.now();
 f.addEventListener('load', function () {
   var d = f.contentDocument, w = f.contentWindow;
   function measure(label) {
@@ -21,6 +22,8 @@ f.addEventListener('load', function () {
     res.resAmount = d.getElementById('resAmount').textContent;
     res.badge = d.getElementById('resBadge').textContent;
     res.badge2 = d.getElementById('resBadge2').textContent;
+    res.badgeDisplay = w.getComputedStyle(d.getElementById('resBadge')).display;
+    res.scriptSrc = d.querySelector('script[src*="national-pension-calculator"]').getAttribute('src');
     res.warnings = d.getElementById('warnings').textContent;
     res.navRows = new Set([].map.call(d.querySelectorAll('.site-nav a'), function (a) { return Math.round(a.getBoundingClientRect().top); })).size;
     res.headerH = Math.round(d.querySelector('.site-header').getBoundingClientRect().height);
