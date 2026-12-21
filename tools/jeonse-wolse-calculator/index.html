@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026~2027 전월세 전환율 &amp; 월세·전세대출 비교 계산기 — 법정 전환율 5.25%·전세 vs 월세 실질 주거비 | Aidenblog 생활금융</title>
+<meta name="description" content="2026~2027 전월세 전환율 계산기. 2026년 11월 26일 기준금리 3.25% 인상 기준 법정 전환율 상한(기준금리 + 2.0%p = 5.25%)으로 보증금↔월세 전환과 역산을 계산하고, 총급여·전세대출 금리·보유 현금·보증금·월세를 넣으면 전세대출 이자 소득공제(원리금 40%·연 400만 원 한도)와 월세 세액공제(17%·15%·연 1,000만 원 한도)를 반영해 전세와 월세 중 어느 쪽이 연간 얼마나 유리한지 비교합니다.">
+<meta name="keywords" content="전월세 전환율, 전월세 전환율 계산기, 2026 전월세 전환율, 2027 전월세 전환율, 법정 전환율, 전월세 전환율 상한 5.25%, 기준금리 3.25%, 주택임대차보호법 제7조의2, 전세 월세 전환, 월세 전세 전환, 보증금 월세 계산기, 월세 보증금 역산, 반전세 전환 계산기, 전세 월세 비교, 전세 vs 월세, 실질 주거비 비교, 월세 세액공제, 월세 세액공제 17%, 15%, 1000만원 한도, 전세대출 이자 소득공제, 주택임차차입금 원리금 상환액 40%, 연 400만원 한도, 전세대출 계산기, 전세대출 이자, 환산보증금, 상가건물임대차보호법 12%, HF HUG 전환율 6.5%">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0e2a44">
+<link rel="canonical" href="https://aidenblog.github.io/tools/jeonse-wolse-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aidenblog 생활금융">
+<meta property="og:title" content="2026~2027 전월세 전환율 &amp; 월세·전세대출 비교 계산기 — 법정 전환율 5.25%·전세 vs 월세 실질 주거비">
+<meta property="og:description" content="법정 전환율 상한 5.25%(기준금리 3.25% + 2.0%p)로 보증금↔월세 전환·역산을 계산하고, 전세대출 이자 소득공제와 월세 세액공제를 반영해 전세 vs 월세 연간 실질 주거비를 비교하세요.">
+<meta property="og:url" content="https://aidenblog.github.io/tools/jeonse-wolse-calculator/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261221b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026~2027 전월세 전환율 & 월세·전세대출 비교 계산기",
+  "url": "https://aidenblog.github.io/tools/jeonse-wolse-calculator/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "법정 전월세 전환율 상한(한국은행 기준금리 + 연 2.0%p, 2026년 12월 5.25%)으로 보증금↔월세 전환과 역산을 계산하고, 총급여·전세대출 금리·보유 현금·보증금·월세를 입력해 전세대출 이자 소득공제(40%·연 400만 원 한도)와 월세 세액공제(17%·15%·연 1,000만 원 한도)를 포함한 연간·월간 실질 주거비를 비교하는 무료 웹 계산기.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2026년 12월 현재 법정 전월세 전환율 상한은 몇 %인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "주택임대차보호법 제7조의2와 시행령 제9조에 따라 연 10%와 한국은행 기준금리 + 연 2.0%p 중 낮은 비율입니다. 2026년 11월 26일 기준금리가 3.00%에서 3.25%로 인상되면서 상한은 3.25% + 2.0%p = 5.25%입니다. 기준금리가 바뀌면 상한도 함께 달라지고, 아무리 올라도 연 10%를 넘지 않습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "전세 보증금 3억 원을 보증금 2억 원과 월세로 바꾸면 월세는 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "전환금액 1억 원에 법정 상한 5.25%를 적용하면 연 525만 원, 월 437,500원입니다(1억 × 5.25% ÷ 12). 보증금을 모두 없애고 3억 원 전액을 월세로 바꾸면 월 1,312,500원입니다. 보증금 일부만 월세로 바꿀 때는 기존 월세가 있다면 그 금액에 전환 증가분을 더합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "월세 50만 원을 전세로 바꾸면 보증금은 얼마나 오르나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "월세 50만 원 × 12개월 = 600만 원을 법정 전환율 5.25%로 나누면 114,285,714원입니다(원 미만 반올림). 약 1억 1,428만 원이 보증금으로 오릅니다. 직접 전환율을 입력하면 그 비율로 같은 역산을 계산합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "법정 전환율은 모든 임대차 계약에 적용되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아닙니다. 법정 전환율 상한은 존속 중인 임대차에서 보증금을 월세로 전환할 때 적용되는 강행규정입니다. 신규 계약의 임대료 수준 자체를 규제하지 않으며, 계약갱신 시 임대료 5% 증액 상한과도 별개입니다. 상한을 넘긴 약정은 주택임대차보호법 제10조에 따라 임차인에게 불리한 부분이 효력이 없을 수 있습니다. 상가·업무용 오피스텔은 상가건물임대차보호법이 적용되어 연 12% 또는 기준금리 × 4.5배 중 낮은 비율입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "월세 세액공제는 얼마나 돌려받을 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "총급여 8,000만 원 이하 무주택 세대주 등이 낸 월세의 17%(총급여 5,500만 원 이하, 최대 170만 원) 또는 15%(5,500만 원 초과~8,000만 원, 최대 150만 원)를 세액공제 받습니다. 공제 대상 월세는 연 1,000만 원까지입니다. 12월 31일 기준 무주택이어야 하고 임대차계약서 주소와 주민등록 주소가 같아야 하며, 국민주택규모 이하 또는 기준시가 4억 원 이하 주택이어야 합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "전세대출 이자도 소득공제가 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "됩니다. 주택임차차입금 원리금 상환액의 40%를 연 400만 원 한도로 소득공제합니다(주택청약종합저축 소득공제와 합산 400만 원). 12월 31일 기준 무주택 세대주이고 전용 85㎡ 이하 국민주택규모 주택이며, 입주일·전입일 중 빠른 날 전후 3개월 이내에 대출기관에서 빌려 임대인 계좌로 직접 입금된 경우입니다. 원금 없이 이자만 갚아도 이자 상환액이 인정됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "전세와 월세 중 어느 쪽이 유리한가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "조건에 따라 다릅니다. 예를 들어 총급여 6,000만 원, 보유 현금 1억 원일 때 전세 보증금 3억 원·전세대출 4.0%는 연간 실질 주거비 7,472,000원, 월세 보증금 5,000만 원·월세 80만 원은 8,016,000원으로 전세가 연 544,000원 유리합니다. 다만 총급여가 8,000만 원을 넘어 월세 세액공제가 0%가 되면 차이가 2,444,800원으로 커지고, 전세대출 금리가 높거나 보유 현금이 적으면 월세가 유리해질 수 있습니다. 계산기에 내 조건을 넣어 확인하세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과가 실제와 다를 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "이 계산기는 참고용 예상치입니다. 전세대출은 이자만 상환하는 것으로 가정하고, 월세 보증금은 보유 현금으로 납부한다고 봅니다. 세금은 총급여에서 근로소득공제·기본공제 본인 1인·4대보험료 추정만 반영하므로 부양가족·연금·의료비 등 다른 공제에 따라 달라집니다. 전세보증금 반환보증 보증료, 보유 현금의 기회비용, 관리비·공과금, 변동금리도 반영하지 않았습니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Aidenblog 생활금융 홈">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Aidenblog 생활금융<small>환급금·절세·숨은돈 도구함</small></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../../index.html">홈</a>
+      <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+      <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+      <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+      <a href="../../guides/kpass/index.html">교통비 환급</a>
+      <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+      <a href="../../guides/wolse-tax-credit/index.html">월세 공제</a>
+      <a href="../../guides/pension-irp-tax-credit/index.html">연금·IRP</a>
+      <a href="../salary-calculator/index.html">실수령액 계산기</a>
+      <a href="../yearend-settlement-calculator/index.html">연말정산 계산기</a>
+      <a class="nav-cta" href="./index.html" aria-current="page">전월세 전환·비교 계산기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="tool-hero">
+    <div class="wrap">
+      <p class="breadcrumb" style="padding-top:0"><a href="../../index.html">홈</a><span>›</span>도구<span>›</span>전월세 전환·비교 계산기</p>
+      <h1>2026~2027 전월세 전환율 &amp; 월세·전세대출 비교 계산기</h1>
+      <p>법정 전환율 상한(<strong>한국은행 기준금리 3.25% + 연 2.0%p = 5.25%</strong>)으로 <strong>보증금 ↔ 월세 전환·역산</strong>을 계산하고, 총급여·전세대출 금리·보유 현금·보증금·월세를 넣으면 <strong>전세대출 이자 소득공제</strong>와 <strong>월세 세액공제</strong>까지 반영한 <strong>전세 vs 월세 연간 실질 주거비</strong>를 비교해 드립니다. 입력한 금액은 서버로 전송되지 않고 이 브라우저에서만 계산됩니다.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="tool-tabs" role="tablist" aria-label="계산기 기능 선택">
+      <button type="button" class="tool-tab active" id="tabBtnConvert" role="tab" aria-selected="true" aria-controls="panelConvert" data-tab="convert">① 보증금 ↔ 월세 전환 계산기</button>
+      <button type="button" class="tool-tab" id="tabBtnCompare" role="tab" aria-selected="false" aria-controls="panelCompare" data-tab="compare">② 전세(대출) vs 월세(세액공제) 실질 주거비 비교</button>
+    </div>
+
+    <!-- ===================== 탭 1: 전환 계산기 ===================== -->
+    <div class="tool-panel" id="panelConvert" role="tabpanel" aria-labelledby="tabBtnConvert">
+      <div class="calc-layout">
+        <!-- 입력 폼 -->
+        <form class="calc-form" id="convForm" novalidate>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+            <button type="button" class="link-btn" id="convExampleBtn">예시값으로 채워보기</button>
+            <span style="color:#cbd5e1">·</span>
+            <button type="button" class="link-btn" id="convResetBtn">입력 초기화</button>
+          </div>
+
+          <fieldset class="fieldset">
+            <legend>1. 전환 방향과 전환율</legend>
+            <p class="fs-note">보증금을 줄이고 월세로 바꾸는지, 월세를 줄이고 보증금으로 바꾸는지 고르세요. 전환율은 <strong>법정 상한 자동(기준금리 3.25% + 2.0%p = 5.25%)</strong> 또는 직접 입력을 선택할 수 있습니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <span class="field-label">전환 방향</span>
+                <div class="mode-toggle wrap" role="group" aria-label="전환 방향">
+                  <button type="button" class="mode-btn conv-mode-btn active" data-cmode="depositToRent" aria-pressed="true">보증금 → 월세</button>
+                  <button type="button" class="mode-btn conv-mode-btn" data-cmode="rentToDeposit" aria-pressed="false">월세 → 보증금</button>
+                </div>
+                <span class="hint" id="convModeHint">보증금 일부를 줄이고 그만큼 월세를 받는 경우입니다. 월세 = 기존 월세 + (기존 보증금 − 변경 후 보증금) × 전환율 ÷ 12.</span>
+              </div>
+              <div class="field full">
+                <span class="field-label">전환율 설정</span>
+                <div class="mode-toggle wrap" role="group" aria-label="전환율 설정">
+                  <button type="button" class="mode-btn rate-mode-btn active" data-rmode="legal" aria-pressed="true">법정 상한 자동 (5.25%)</button>
+                  <button type="button" class="mode-btn rate-mode-btn" data-rmode="manual" aria-pressed="false">직접 입력</button>
+                </div>
+                <span class="hint" id="rateHint">법정 상한 자동 적용: 한국은행 기준금리 3.25% + 연 2.0%p = 5.25% (연 10%와 비교해 낮은 비율)</span>
+              </div>
+              <div class="field" id="manualRateField" hidden>
+                <label for="manualRate">전환율 직접 입력 (연 %)</label>
+                <div class="input-wrap">
+                  <input type="number" id="manualRate" name="manualRate" inputmode="decimal" min="0" max="30" step="0.01" placeholder="예: 5.25">
+                  <span class="unit">%</span>
+                </div>
+                <span class="hint">법정 상한 5.25%를 넘으면 경고가 표시됩니다. 실제 시장 전환율은 지역·물건별로 3~6% 수준입니다.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>2. 현재 계약 조건</legend>
+            <p class="fs-note">금액은 <strong>만 원 단위</strong>로 입력합니다. 예: 보증금 3억 원 → 30000, 월세 50만 원 → 50.</p>
+            <div class="field-grid">
+              <div class="field">
+                <label for="curDeposit">현재 보증금</label>
+                <div class="input-wrap">
+                  <input type="number" id="curDeposit" name="curDeposit" inputmode="numeric" min="0" step="1" placeholder="예: 30000">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn dep-preset" data-target="curDeposit" data-val="10000">1억</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="curDeposit" data-val="20000">2억</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="curDeposit" data-val="30000">3억</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="curDeposit" data-val="50000">5억</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="curMonthly">현재 월세 (월)</label>
+                <div class="input-wrap">
+                  <input type="number" id="curMonthly" name="curMonthly" inputmode="numeric" min="0" step="1" placeholder="0 (전세)">
+                  <span class="unit">만원</span>
+                </div>
+                <span class="hint">전세라면 비워 두거나 0을 입력하세요.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>3. 변경할 조건</legend>
+            <div class="field-grid">
+              <div class="field full" id="depositToRentField">
+                <label for="targetDeposit">변경 후 보증금</label>
+                <div class="input-wrap">
+                  <input type="number" id="targetDeposit" name="targetDeposit" inputmode="numeric" min="0" step="1" placeholder="예: 20000 (0이면 전액 월세)">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn dep-preset" data-target="targetDeposit" data-val="0">0 (전액 월세)</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="targetDeposit" data-val="5000">5,000만</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="targetDeposit" data-val="10000">1억</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="targetDeposit" data-val="20000">2억</button>
+                </div>
+                <span class="hint">현재 보증금에서 이 금액만큼 남기고, 줄어든 차액을 월세로 전환합니다. 0을 입력하면 보증금 전액을 월세로 바꿉니다.</span>
+              </div>
+              <div class="field full" id="rentToDepositField" hidden>
+                <label for="targetMonthly">변경 후 월세 (월)</label>
+                <div class="input-wrap">
+                  <input type="number" id="targetMonthly" name="targetMonthly" inputmode="numeric" min="0" step="1" placeholder="예: 30 (0이면 전액 보증금)">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn dep-preset" data-target="targetMonthly" data-val="0">0 (전액 보증금)</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="targetMonthly" data-val="30">30만</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="targetMonthly" data-val="50">50만</button>
+                </div>
+                <span class="hint">현재 월세에서 이 금액만큼 남기고, 줄어든 월세를 보증금으로 전환합니다. 0을 입력하면 월세 전액을 보증금으로 바꿉니다.</span>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+
+        <!-- 결과 -->
+        <section class="calc-result" aria-label="전환 계산 결과">
+          <div class="result-main" aria-live="polite">
+            <div class="label" id="convLabel">변경 후 월세</div>
+            <div class="amount" id="convAmount">0원</div>
+            <span class="res-badge cap" id="convBadge" style="display:none"></span>
+            <div class="sub" id="convSub" style="margin-top:6px">현재 보증금·월세와 변경 후 보증금을 입력하면 월세가 바로 계산됩니다.</div>
+            <div class="result-refund" id="convRefund" style="display:none"></div>
+          </div>
+
+          <div class="result-stats">
+            <div class="stat"><div class="k" id="convStat1K">월세 증가액</div><div class="v" id="convStat1">0원</div></div>
+            <div class="stat"><div class="k" id="convStat2K">연간 월세</div><div class="v" id="convStat2">0원</div></div>
+            <div class="stat"><div class="k" id="convStat3K">전환금액 (보증금 감소)</div><div class="v" id="convStat3">0원</div></div>
+          </div>
+
+          <div class="warnings" id="convWarnings" aria-live="polite"></div>
+
+          <div class="breakdown">
+            <h3 id="convBreakHead">계산 상세 내역</h3>
+            <table>
+              <tbody id="convBreakdownBody"></tbody>
+            </table>
+          </div>
+
+          <div class="calc-notes">
+            <strong>이 계산기의 가정 (2026-12-21 기준)</strong>
+            <ul>
+              <li><strong>법정 전환율 상한</strong> = min(연 10%, 한국은행 기준금리 + 연 2.0%p). 2026년 11월 26일 기준금리 3.25% 인상 이후 상한은 <strong>5.25%</strong>입니다(주택임대차보호법 제7조의2·시행령 제9조).</li>
+              <li><strong>보증금 → 월세</strong> — 월세 증가분 = (기존 보증금 − 변경 후 보증금) × 전환율 ÷ 12. 기존 월세가 있으면 더합니다.</li>
+              <li><strong>월세 → 보증금</strong> — 보증금 증가분 = (기존 월세 − 변경 후 월세) × 12 ÷ 전환율.</li>
+              <li><strong>원 단위</strong> — 월세·보증금 결과는 원 미만 반올림(사사오입)입니다.</li>
+              <li><strong>적용 범위</strong> — 법정 전환율 상한은 존속 중인 임대차에서 보증금을 월세로 전환할 때 적용됩니다. 신규 계약의 임대료 자체를 규제하지 않으며, 계약갱신 시 임대료 5% 증액 상한과도 별개입니다.</li>
+              <li><strong>환산보증금</strong> = 보증금 + (월세 × 12 ÷ 전환율). 전환 전후가 같으면 같은 조건으로 바꾼 것입니다(반올림 오차 ±1원).</li>
+              <li>상가·업무용 오피스텔은 상가건물임대차보호법이 따로 적용됩니다(연 12% 또는 기준금리 × 4.5배 중 낮은 비율 → 현재 12%).</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ===================== 탭 2: 전세 vs 월세 비교 ===================== -->
+    <div class="tool-panel" id="panelCompare" role="tabpanel" aria-labelledby="tabBtnCompare" hidden>
+      <div class="calc-layout">
+        <!-- 입력 폼 -->
+        <form class="calc-form" id="cmpForm" novalidate>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+            <button type="button" class="link-btn" id="cmpExampleBtn">예시값으로 채워보기</button>
+            <span style="color:#cbd5e1">·</span>
+            <button type="button" class="link-btn" id="cmpResetBtn">입력 초기화</button>
+          </div>
+
+          <fieldset class="fieldset">
+            <legend>1. 내 조건 (총급여·보유 현금)</legend>
+            <p class="fs-note">총급여는 <strong>세전 연봉(만 원)</strong>, 보유 현금은 두 조건에 공통으로 넣을 수 있는 <strong>자기자본(만 원)</strong>입니다. 보유 현금은 전세대출 금액(전세보증금 − 보유 현금)을 줄이는 데 쓰입니다.</p>
+            <div class="field-grid">
+              <div class="field">
+                <label for="gross">총급여 (세전 연봉)</label>
+                <div class="input-wrap">
+                  <input type="number" id="gross" name="gross" inputmode="numeric" min="0" step="1" placeholder="예: 6000">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn cmp-preset" data-target="gross" data-val="4000">4,000만</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="gross" data-val="5500">5,500만</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="gross" data-val="6000">6,000만</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="gross" data-val="8000">8,000만</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="gross" data-val="10000">1억</button>
+                </div>
+                <span class="hint">총급여 5,500만 원 이하 17%, 5,500만~8,000만 원 이하 15%, 8,000만 원 초과 0%가 월세 세액공제에 적용됩니다.</span>
+              </div>
+              <div class="field">
+                <label for="cash">보유 현금 (자기자본)</label>
+                <div class="input-wrap">
+                  <input type="number" id="cash" name="cash" inputmode="numeric" min="0" step="1" placeholder="예: 10000">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn cmp-preset" data-target="cash" data-val="5000">5,000만</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="cash" data-val="10000">1억</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="cash" data-val="20000">2억</button>
+                </div>
+                <span class="hint">예: 1억 원이면 10000을 입력하세요.</span>
+              </div>
+              <div class="field full">
+                <label class="check-row" for="eligible"><input type="checkbox" id="eligible" name="eligible" checked> 무주택 세대주 요건 충족 (월세 세액공제·전세대출 이자 소득공제)</label>
+                <span class="hint">12월 31일 기준 무주택 세대주이고 전입신고·국민주택규모 등 요건을 갖췄다면 체크하세요. 해제하면 두 세제 혜택을 반영하지 않고 비교합니다.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>2. 전세 조건</legend>
+            <div class="field-grid">
+              <div class="field">
+                <label for="jeonseDeposit">전세 보증금</label>
+                <div class="input-wrap">
+                  <input type="number" id="jeonseDeposit" name="jeonseDeposit" inputmode="numeric" min="0" step="1" placeholder="예: 30000">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn cmp-preset" data-target="jeonseDeposit" data-val="20000">2억</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="jeonseDeposit" data-val="30000">3억</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="jeonseDeposit" data-val="40000">4억</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="jeonseDeposit" data-val="50000">5억</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="loanRate">전세대출 금리 (연)</label>
+                <div class="input-wrap">
+                  <input type="number" id="loanRate" name="loanRate" inputmode="decimal" min="0" max="30" step="0.01" placeholder="예: 4.0">
+                  <span class="unit">%</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn cmp-preset" data-target="loanRate" data-val="3.5">3.5%</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="loanRate" data-val="4.0">4.0%</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="loanRate" data-val="4.5">4.5%</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="loanRate" data-val="5.0">5.0%</button>
+                </div>
+                <span class="hint">전세대출은 이자만 납부(원금 상환 없음)하는 것으로 가정합니다.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>3. 월세 조건</legend>
+            <div class="field-grid">
+              <div class="field">
+                <label for="wolseDeposit">월세 보증금</label>
+                <div class="input-wrap">
+                  <input type="number" id="wolseDeposit" name="wolseDeposit" inputmode="numeric" min="0" step="1" placeholder="예: 5000">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn cmp-preset" data-target="wolseDeposit" data-val="1000">1,000만</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="wolseDeposit" data-val="3000">3,000만</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="wolseDeposit" data-val="5000">5,000만</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="wolseDeposit" data-val="10000">1억</button>
+                </div>
+                <span class="hint">월세 보증금은 보유 현금으로 낸다고 가정하며, 보증금 대출 이자는 반영하지 않습니다.</span>
+              </div>
+              <div class="field">
+                <label for="wolseMonthly">월세 (월)</label>
+                <div class="input-wrap">
+                  <input type="number" id="wolseMonthly" name="wolseMonthly" inputmode="numeric" min="0" step="1" placeholder="예: 80">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn cmp-preset" data-target="wolseMonthly" data-val="50">50만</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="wolseMonthly" data-val="60">60만</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="wolseMonthly" data-val="80">80만</button>
+                  <button type="button" class="preset-btn cmp-preset" data-target="wolseMonthly" data-val="100">100만</button>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+
+        <!-- 결과 -->
+        <section class="calc-result" aria-label="전세·월세 비교 결과">
+          <div class="result-main" aria-live="polite">
+            <div class="label" id="cmpLabel">연간 실질 주거비 차이</div>
+            <div class="amount" id="cmpAmount">0원</div>
+            <span class="res-badge cap" id="cmpBadge" style="display:none"></span>
+            <div class="sub" id="cmpSub" style="margin-top:6px">총급여·보유 현금·전세 보증금(대출 금리)·월세 보증금과 월세를 모두 입력하면 어느 쪽이 연간 얼마나 유리한지 바로 비교해 드립니다.</div>
+            <div class="result-refund" id="cmpRefund" style="display:none"></div>
+          </div>
+
+          <div class="result-stats">
+            <div class="stat"><div class="k">전세 연간 실질 주거비</div><div class="v" id="cmpStat1">0원</div></div>
+            <div class="stat"><div class="k">월세 연간 실질 주거비</div><div class="v" id="cmpStat2">0원</div></div>
+            <div class="stat"><div class="k">월 실질 주거비 차이</div><div class="v" id="cmpStat3">0원</div></div>
+          </div>
+
+          <div class="warnings" id="cmpWarnings" aria-live="polite"></div>
+
+          <div class="breakdown">
+            <h3>연간 실질 주거비 비교 — 막대</h3>
+            <div class="deduct-bars jeonse-bars" id="compareBars"></div>
+            <p class="compare-note" id="barsNote"></p>
+          </div>
+
+          <div class="breakdown">
+            <h3>전세 vs 월세 요약 비교표</h3>
+            <div class="compare-wrap">
+              <table class="compare-table rent-compare">
+                <thead>
+                  <tr><th>구분</th><th>전세 (대출 포함)</th><th>월세 (세액공제 포함)</th></tr>
+                </thead>
+                <tbody id="compareBody"></tbody>
+              </table>
+            </div>
+            <p class="compare-note" id="compareNote"></p>
+          </div>
+
+          <div class="breakdown">
+            <h3>계산 상세 내역</h3>
+            <table>
+              <tbody id="cmpBreakdownBody"></tbody>
+            </table>
+          </div>
+
+          <div class="calc-notes">
+            <strong>이 계산기의 가정 (2026-12-21 기준)</strong>
+            <ul>
+              <li><strong>전세대출</strong> = max(0, 전세보증금 − 보유 현금). 이자만 납부(원금 상환 없음) 가정. 연 이자 = 대출금 × 금리.</li>
+              <li><strong>주택임차차입금 소득공제</strong> = 연 이자 × 40%, 연 400만 원 한도(주택청약종합저축 소득공제와 합산 400만 원). 공제액이 줄인 산출세액 차이 × 1.1(지방소득세 포함)만큼 절세.</li>
+              <li><strong>월세 세액공제</strong> = min(연 월세, 1,000만 원) × 17%(총급여 5,500만 원 이하) 또는 15%(5,500만~8,000만 원 이하), 총급여 8,000만 원 초과 0%. 산출세액 한도, 지방소득세 10% 감소분 포함.</li>
+              <li><strong>세금 추정</strong> — 총급여 − 근로소득공제 − 기본공제(본인 1인 150만 원) − 4대보험료 근로자 부담 추정(국민연금 4.75%·건강보험 3.595%·장기요양 0.9448%·고용보험 0.9%) → 2026년 누진세율(6~45%).</li>
+              <li><strong>월세 보증금</strong>은 보유 현금으로 납부(대출 없음) 가정. 전세보증금 반환보증 보증료, 보유 현금의 기회비용, 관리비·공과금, 월세 인상, 변동금리, 다른 공제는 미반영.</li>
+              <li>부양가족·연금·의료비 등 개인 공제에 따라 실제 세금은 달라질 수 있으므로 참고용 예상치입니다.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <aside class="ad-slot" aria-label="광고 영역">광고·제휴 링크 영역 (추후 애드센스 배치 예정)</aside>
+
+    <section class="section content-note">
+      <div class="section-head">
+        <h2>전월세 전환율과 전세·월세 실질 주거비, 이것만 알면 됩니다</h2>
+        <p>법정 전환율 상한 5.25% · 보증금↔월세 전환 공식 · 전세대출 이자 소득공제 · 월세 세액공제 · 전세 vs 월세 비교</p>
+      </div>
+      <div class="article-body">
+        <p>전세에서 월세로, 월세에서 전세로 조건을 바꿀 때 기준이 되는 숫자가 <strong>전월세 전환율</strong>이다. 보증금을 줄이고 월세를 늘리거나, 반대로 월세를 줄이고 보증금을 올릴 때 "연 몇 %를 적용하느냐"에 따라 월세와 보증금이 크게 달라진다.</p>
+        <p>2026년 11월 26일 한국은행 금융통화위원회가 기준금리를 3.00%에서 3.25%로 0.25%p 올렸다. 이에 따라 주택임대차보호법상 법정 전월세 전환율 상한도 <strong>3.25% + 2.0%p = 5.25%</strong>가 됐다. 2026년 한 해 기준금리가 2.50%에서 3.25%까지 세 차례 오르면서(7월 16일 2.75%, 8월 27일 3.00%, 11월 26일 3.25%) 상한도 4.50%에서 5.25%로 따라 올랐다.</p>
+        <p>이 계산기는 ① 보증금↔월세 전환(법정 상한 자동 또는 직접 입력)과 ② 전세대출 이자·소득공제까지 반영한 전세 vs 월세 실질 주거비 비교를 한 화면에서 계산한다.</p>
+
+        <h2>1. 법정 전월세 전환율 상한 — 기준금리 3.25% → 5.25%</h2>
+        <p>주택임대차보호법 제7조의2는 보증금의 전부 또는 일부를 월 단위 차임으로 전환할 때 <strong>다음 두 비율 중 낮은 비율</strong>을 넘지 못하도록 정하고 있다(같은 법 시행령 제9조).</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>구분</th><th>비율</th><th>2026-12-21 현재</th></tr></thead>
+            <tbody>
+              <tr><td>제1호 — 대통령령으로 정하는 비율</td><td>연 10%(연 1할)</td><td>10.00%</td></tr>
+              <tr><td>제2호 — 한국은행 기준금리 + 연 2.0%p</td><td>3.25% + 2.0%p</td><td>5.25%</td></tr>
+              <tr><td><strong>법정 전환율 상한</strong></td><td><strong>둘 중 낮은 비율</strong></td><td><strong>5.25%</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>기준금리가 오르내리면 상한도 함께 움직인다. 2025년 5월 29일 기준금리가 2.50%일 때는 상한이 4.50%였고, 2026년 7월 16일 2.75% → 4.75%, 8월 27일 3.00% → 5.00%, 11월 26일 3.25% → 5.25%로 올라왔다. 다만 기준금리가 아무리 올라도 상한은 연 10%를 넘지 않는다.</p>
+        <p>계산 공식은 간단하다. <strong>월세 = 전환금액 × 전환율 ÷ 12</strong>다. 예를 들어 전세 보증금 3억 원을 보증금 2억 원 + 월세로 바꾸면 전환금액 1억 원에 5.25%를 적용해 연 525만 원, 월 <strong>437,500원</strong>이 된다. 보증금을 모두 없애고 전액 월세로 바꾸면 3억 원 × 5.25% ÷ 12 = 월 1,312,500원이다.</p>
+        <p>반대로 월세를 보증금으로 돌리는 역산은 <strong>보증금 = 월세 × 12 ÷ 전환율</strong>이다. 월세 50만 원을 전세로 바꾸면 600만 원 ÷ 5.25% = 114,285,714원, 약 1억 1,428만 원이 보증금으로 오른다.</p>
+        <p class="tip">전환율을 직접 입력하면 법정 상한(5.25%)을 넘는지 바로 알려 준다. 예를 들어 6.5%를 입력하면 "법정 상한을 초과한다"는 경고가 뜬다.</p>
+
+        <h2>2. 법정 전환율이 적용되는 범위 — 모든 계약이 아니다</h2>
+        <p>법정 전환율은 <strong>존속 중인 임대차에서 보증금을 월세로 전환할 때</strong> 적용되는 강행규정이다. 임대인과 임차인이 합의해 새로 계약하거나 신규 임대차를 맺을 때 임대료 수준 자체를 규제하는 조항이 아니다. 또 계약갱신을 요구할 때 적용되는 임대료 증액 5% 상한과도 별개다.</p>
+        <p>임대인이 법정 상한을 넘겨 전환한 경우, 주택임대차보호법 제10조에 따라 임차인에게 불리한 약정은 효력이 없고 초과분에 대해 무효를 주장하거나 감액을 청구할 수 있다. 다만 실제 효력은 개별 사안에 따라 다르므로 분쟁이 있으면 대한법률구조공단이나 한국부동산원 임대차분쟁조정위원회에 상담하는 것이 안전하다.</p>
+        <p>자주 혼동하는 숫자가 두 가지 더 있다. 첫째, 상가·오피스텔(업무용)은 상가건물임대차보호법 제12조가 따로 적용되어 <strong>연 12% 또는 기준금리 × 4.5배 중 낮은 비율</strong>이다(현재 기준금리 3.25% × 4.5 = 14.625%이므로 12%). 둘째, 한국주택금융공사(HF)·주택도시보증공사(HUG)가 전세보증 심사 때 쓰는 전환율 6.5%(2026년 7월 1일 신청분부터)는 반전세의 총 임차보증금을 환산해 보증 가능 여부를 판단하는 심사 기준이지 법정 상한이 아니다.</p>
+
+        <h2>3. 전세대출 이자 소득공제 — 원리금 상환액의 40%, 연 400만 원</h2>
+        <p>전세대출을 받았다면 이자 부담을 조금 덜 수 있다. 소득세법 제52조와 같은 법 시행령 제112조의 <strong>주택임차차입금 원리금 상환액 소득공제</strong>다. 한 해 동안 갚은 원리금(원금 + 이자)의 <strong>40%</strong>를 근로소득금액에서 빼 주고, 한도는 <strong>연 400만 원</strong>이다(주택청약종합저축 소득공제와 합산해 400만 원).</p>
+        <p>대상은 과세기간 종료일(12월 31일) 현재 무주택 세대의 세대주(세대주가 이 공제를 받지 않으면 일정 요건의 근로소득 세대원)이고, 임차 주택은 전용면적 85㎡ 이하의 국민주택규모(수도권 외 읍·면 지역은 100㎡ 이하, 주거용 오피스텔 포함)여야 한다. 대출은 입주일과 전입일 중 빠른 날부터 전후 3개월 이내에 받아 <strong>은행에서 임대인 계좌로 직접 입금</strong>돼야 한다. 원금 없이 이자만 갚은 해에도 이자 상환액이 원리금 상환액으로 인정된다.</p>
+        <p>소득공제는 세금에서 바로 빼는 세액공제와 다르다. 과세표준이 줄어드는 만큼 <strong>한계세율</strong>과 지방소득세까지 합쳐서 절세된다. 총급여 6,000만 원(추정 한계세율 15%)이라면 전세대출 이자 800만 원의 40%인 320만 원이 소득공제되고, 소득세 48만 원 + 지방소득세 4만 8,000원 = <strong>52만 8,000원</strong>이 줄어든다.</p>
+
+        <h2>4. 월세 세액공제 — 17%·15%, 연 1,000만 원 한도</h2>
+        <p>월세를 낸다면 <strong>월세 세액공제</strong>(조세특례제한법 제95조의2)가 해당될 수 있다. 총급여 8,000만 원 이하이면서 12월 31일 현재 무주택 세대의 세대주(또는 요건을 갖춘 세대원)이면, 한 해 낸 월세의 <strong>17%</strong>(총급여 5,500만 원 이하, 최대 170만 원) 또는 <strong>15%</strong>(5,500만 원 초과~8,000만 원, 최대 150만 원)를 세금에서 빼 준다. 공제 대상 월세는 연 1,000만 원까지다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>총급여</th><th>공제율</th><th>월세 720만 원(월 60만)</th><th>월세 960만 원(월 80만)</th><th>최대(월세 1,000만)</th></tr></thead>
+            <tbody>
+              <tr><td>5,500만 원 이하</td><td>17%</td><td>122만 4,000원</td><td>163만 2,000원</td><td>170만 원</td></tr>
+              <tr><td>5,500만~8,000만 원 이하</td><td>15%</td><td>108만 원</td><td>144만 원</td><td>150만 원</td></tr>
+              <tr><td>8,000만 원 초과</td><td>0%</td><td>—</td><td>—</td><td>—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>조건도 확인해야 한다. 임대차계약서 주소와 주민등록 등본 주소가 같아야 하고(전입신고), 임차 주택은 국민주택규모 이하이거나 기준시가 4억 원 이하(주거용 오피스텔·고시원 포함)여야 한다. 2026년 귀속분부터는 주소지를 달리하는 무주택 맞벌이 주말부부가 각각 공제받을 수 있고(부부 합산 연 1,000만 원 한도), 자녀·손자녀가 합계 3명 이상이면 주거면적 기준이 100㎡ 이하로 완화됐다.</p>
+        <p>월세 세액공제는 산출세액을 넘으면 남는 만큼은 반영되지 않고, 지방소득세도 결정세액 기준으로 10% 함께 줄어든다. 월세 세액공제 합계가 13만 원(표준세액공제)보다 작으면 표준세액공제가 더 유리할 수 있다.</p>
+
+        <h2>5. 전세 vs 월세 — 연간 실질 주거비로 비교하는 법</h2>
+        <p>전세와 월세를 단순히 월세만 보고 비교하면 틀리기 쉽다. 전세는 목돈 대신 <strong>전세대출 이자</strong>가 나가고, 월세는 <strong>월세 세액공제</strong>라는 세제 혜택이 붙기 때문이다. 이 계산기는 두 조건의 연간 실질 주거비를 이렇게 계산한다.</p>
+        <div class="info-box">
+          <h3>실질 주거비 계산식</h3>
+          <ul>
+            <li><b>전세 실질 주거비</b> = 연간 전세대출 이자 − 전세대출 이자 소득공제로 줄어든 세금(소득세 + 지방소득세)</li>
+            <li><b>월세 실질 주거비</b> = 연간 월세 − 월세 세액공제로 줄어든 세금(소득세 + 지방소득세)</li>
+            <li><b>차이</b> = 두 실질 주거비의 차액. 월세 쪽이 작으면 전세가, 전세 쪽이 작으면 월세가 그만큼 유리하다.</li>
+          </ul>
+        </div>
+        <p><strong>예시</strong> — 총급여 6,000만 원, 보유 현금 1억 원일 때 전세 보증금 3억 원·전세대출 금리 4.0%와 월세 보증금 5,000만 원·월세 80만 원을 비교해 보자.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>구분</th><th>전세 (대출 포함)</th><th>월세 (세액공제 포함)</th></tr></thead>
+            <tbody>
+              <tr><td>보증금</td><td>3억 원</td><td>5,000만 원</td></tr>
+              <tr><td>대출금액</td><td>2억 원 (3억 − 보유 현금 1억)</td><td>없음 (현금 납부 가정)</td></tr>
+              <tr><td>연간 이자 / 월세</td><td>8,000,000원 (2억 × 4.0%)</td><td>9,600,000원 (월 80만 × 12)</td></tr>
+              <tr><td>소득공제 / 세액공제</td><td>3,200,000원 (이자 40%)</td><td>1,440,000원 (960만 × 15%)</td></tr>
+              <tr><td>세금 절감 (지방세 포함)</td><td>528,000원</td><td>1,584,000원</td></tr>
+              <tr><td>연간 실질 주거비</td><td>7,472,000원</td><td>8,016,000원</td></tr>
+              <tr><td>월 실질 주거비</td><td>622,667원</td><td>668,000원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>이 조건에서는 <strong>전세가 연 544,000원(월 45,333원) 유리</strong>하다. 10년 단순 환산으로는 544만 원 차이다. 총급여가 5,500만 원 이하라면 월세 세액공제율이 17%로 올라 월세 실질 주거비가 7,804,800원으로 내려가 차이가 332,800원으로 줄어든다. 반대로 총급여가 8,000만 원을 넘으면 월세 세액공제가 0%가 되어 월세 실질 주거비가 9,600,000원으로 뛰고, 전세가 연 2,444,800원 유리해진다.</p>
+        <p class="tip">전세대출 금리가 높거나 보유 현금이 적으면 결론이 뒤집힌다. 같은 조건에서 보유 현금 0원·전세대출 금리 4.5%(대출 3억 원, 연 이자 1,350만 원)로 바꾸면 소득공제는 400만 원 한도에 막혀 절감액이 66만 원에 그치고, 전세 실질 주거비가 12,840,000원으로 올라 월세가 연 4,824,000원 유리해진다. 전세대출 이자는 이자만 내는 만기일시 구조라고 가정했고, 월세 보증금은 보유 현금으로 낸다고 봤다.</p>
+
+        <h2>6. 계산기가 반영한 기준과 한계</h2>
+        <div class="info-box">
+          <h3>이 계산기의 가정 (2026-12-21 기준)</h3>
+          <ul>
+            <li><b>법정 전환율</b> = min(연 10%, 한국은행 기준금리 3.25% + 연 2.0%p) = 5.25%</li>
+            <li><b>세금 추정</b> — 총급여에서 근로소득공제(소득세법 제47조), 기본공제 본인 1인 150만 원, 4대보험료 근로자 부담 추정(국민연금 4.75%·건강보험 3.595%·장기요양 0.9448%·고용보험 0.9%)만 뺀 과세표준에 2026년 누진세율(6~45%)을 적용</li>
+            <li><b>전세대출</b> — 원금 상환 없이 이자만 납부, 소득공제는 이자 × 40%(연 400만 원 한도). 주택청약종합저축 소득공제는 반영하지 않음</li>
+            <li><b>월세 세액공제</b> — 총급여 5,500만 원 이하 17%, 5,500만~8,000만 원 15%, 8,000만 원 초과 0%, 월세액 연 1,000만 원 한도, 산출세액 한도</li>
+            <li><b>지방소득세</b> — 소득세 절감액의 10%를 함께 반영</li>
+            <li>전세보증금 반환보증 보증료, 보유 현금의 기회비용(예금 이자), 월세 인상, 관리비·공과금, 취득세·이사비, 다른 소득공제·세액공제(표준세액공제 포함), 변동금리는 반영하지 않음</li>
+            <li>부양가족·연금·의료비 등 개인별 공제에 따라 실제 세금과 달라질 수 있으므로 참고용 예상치로 활용하세요.</li>
+          </ul>
+        </div>
+        <p>실제 전환 계약이나 세금 신고 전에는 임대차계약서와 국세청 연말정산 안내(홈택스·손택스), 국토교통부·HUG 안심전세포털의 최신 기준을 확인하는 것이 좋다. 기준금리가 바뀌면 법정 전환율 상한도 다음 금융통화위원회 결정에 따라 달라진다.</p>
+
+        <div class="info-box">
+          <h3>더 정확하게 확인하려면</h3>
+          <ul>
+            <li>주택임대차 분쟁·법령: 대한법률구조공단(132), 한국부동산원 임대차분쟁조정위원회, 국가법령정보센터</li>
+            <li>전세대출·보증: 주택도시보증공사 HUG(1566-9009), 한국주택금융공사 HF(1688-8114), 금융감독원(1332)</li>
+            <li>세금: 국세청 상담센터(126), 홈택스 연말정산 간소화 서비스</li>
+            <li>함께 보면 좋은 글: <a href="../../guides/wolse-tax-credit/index.html">2026 월세 세액공제 조건·금액 총정리</a>, <a href="../../guides/jeonse-guarantee-fee/index.html">2026 전세보증금 반환보증 보증료 지원사업 총정리</a>, <a href="../../guides/cheongyak-tax-deduction/index.html">2026 주택청약종합저축 소득공제 총정리</a>, <a href="../loan-calculator/index.html">2026 대출 이자 &amp; 월 상환액 계산기</a></li>
+          </ul>
+        </div>
+
+        <h2>7. 자주 묻는 질문</h2>
+        <p class="faq-q">Q. 2026년 12월 현재 법정 전월세 전환율 상한은 몇 %인가요?</p>
+        <p class="faq-a">주택임대차보호법 제7조의2와 시행령 제9조에 따라 연 10%와 한국은행 기준금리 + 연 2.0%p 중 낮은 비율입니다. 2026년 11월 26일 기준금리가 3.00%에서 3.25%로 인상되면서 상한은 3.25% + 2.0%p = 5.25%입니다. 기준금리가 바뀌면 상한도 함께 달라지고, 아무리 올라도 연 10%를 넘지 않습니다.</p>
+        <p class="faq-q">Q. 전세 보증금 3억 원을 보증금 2억 원과 월세로 바꾸면 월세는 얼마인가요?</p>
+        <p class="faq-a">전환금액 1억 원에 법정 상한 5.25%를 적용하면 연 525만 원, 월 437,500원입니다(1억 × 5.25% ÷ 12). 보증금을 모두 없애고 3억 원 전액을 월세로 바꾸면 월 1,312,500원입니다. 보증금 일부만 월세로 바꿀 때는 기존 월세가 있다면 그 금액에 전환 증가분을 더합니다.</p>
+        <p class="faq-q">Q. 월세 50만 원을 전세로 바꾸면 보증금은 얼마나 오르나요?</p>
+        <p class="faq-a">월세 50만 원 × 12개월 = 600만 원을 법정 전환율 5.25%로 나누면 114,285,714원입니다(원 미만 반올림). 약 1억 1,428만 원이 보증금으로 오릅니다. 직접 전환율을 입력하면 그 비율로 같은 역산을 계산합니다.</p>
+        <p class="faq-q">Q. 법정 전환율은 모든 임대차 계약에 적용되나요?</p>
+        <p class="faq-a">아닙니다. 법정 전환율 상한은 존속 중인 임대차에서 보증금을 월세로 전환할 때 적용되는 강행규정입니다. 신규 계약의 임대료 수준 자체를 규제하지 않으며, 계약갱신 시 임대료 5% 증액 상한과도 별개입니다. 상한을 넘긴 약정은 주택임대차보호법 제10조에 따라 임차인에게 불리한 부분이 효력이 없을 수 있습니다. 상가·업무용 오피스텔은 상가건물임대차보호법이 적용되어 연 12% 또는 기준금리 × 4.5배 중 낮은 비율입니다.</p>
+        <p class="faq-q">Q. 월세 세액공제는 얼마나 돌려받을 수 있나요?</p>
+        <p class="faq-a">총급여 8,000만 원 이하 무주택 세대주 등이 낸 월세의 17%(총급여 5,500만 원 이하, 최대 170만 원) 또는 15%(5,500만 원 초과~8,000만 원, 최대 150만 원)를 세액공제 받습니다. 공제 대상 월세는 연 1,000만 원까지입니다. 12월 31일 기준 무주택이어야 하고 임대차계약서 주소와 주민등록 주소가 같아야 하며, 국민주택규모 이하 또는 기준시가 4억 원 이하 주택이어야 합니다.</p>
+        <p class="faq-q">Q. 전세대출 이자도 소득공제가 되나요?</p>
+        <p class="faq-a">됩니다. 주택임차차입금 원리금 상환액의 40%를 연 400만 원 한도로 소득공제합니다(주택청약종합저축 소득공제와 합산 400만 원). 12월 31일 기준 무주택 세대주이고 전용 85㎡ 이하 국민주택규모 주택이며, 입주일·전입일 중 빠른 날 전후 3개월 이내에 대출기관에서 빌려 임대인 계좌로 직접 입금된 경우입니다. 원금 없이 이자만 갚아도 이자 상환액이 인정됩니다.</p>
+        <p class="faq-q">Q. 전세와 월세 중 어느 쪽이 유리한가요?</p>
+        <p class="faq-a">조건에 따라 다릅니다. 예를 들어 총급여 6,000만 원, 보유 현금 1억 원일 때 전세 보증금 3억 원·전세대출 4.0%는 연간 실질 주거비 7,472,000원, 월세 보증금 5,000만 원·월세 80만 원은 8,016,000원으로 전세가 연 544,000원 유리합니다. 다만 총급여가 8,000만 원을 넘어 월세 세액공제가 0%가 되면 차이가 2,444,800원으로 커지고, 전세대출 금리가 높거나 보유 현금이 적으면 월세가 유리해질 수 있습니다. 계산기에 내 조건을 넣어 확인하세요.</p>
+        <p class="faq-q">Q. 계산 결과가 실제와 다를 수 있나요?</p>
+        <p class="faq-a">이 계산기는 참고용 예상치입니다. 전세대출은 이자만 상환하는 것으로 가정하고, 월세 보증금은 보유 현금으로 납부한다고 봅니다. 세금은 총급여에서 근로소득공제·기본공제 본인 1인·4대보험료 추정만 반영하므로 부양가족·연금·의료비 등 다른 공제에 따라 달라집니다. 전세보증금 반환보증 보증료, 보유 현금의 기회비용, 관리비·공과금, 변동금리도 반영하지 않았습니다.</p>
+      </div>
+
+      <div class="guide-grid" style="margin-top:18px">
+        <a class="card guide-card" href="../../guides/wolse-tax-credit/index.html">
+          <div class="thumb"><img src="../../assets/img/wolse-2026-summary-card.png?v=20261221a" alt="2026 월세 세액공제 조건·금액 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">연말정산</span>
+            <h3>2026 월세 세액공제 조건·금액 총정리</h3>
+            <p>월세의 17%·15% 세액공제, 최대 170만원</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/jeonse-guarantee-fee/index.html">
+          <div class="thumb"><img src="../../assets/img/jeonse-guarantee-fee-2026-summary-card.png?v=20261221a" alt="2026 전세보증금 반환보증 보증료 지원사업 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">주거</span>
+            <h3>2026 전세보증금 반환보증 보증료 지원사업 총정리</h3>
+            <p>보증금 3억 원 이하 무주택 임차인, 보증료 최대 40만 원 계좌 환급</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/cheongyak-tax-deduction/index.html">
+          <div class="thumb"><img src="../../assets/img/cheongyak-2026-summary-card.png?v=20261221a" alt="2026 주택청약종합저축 소득공제 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">연말정산</span>
+            <h3>2026 주택청약종합저축 소득공제 총정리</h3>
+            <p>연 300만원 40% 공제·무주택확인서 제출 기한</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../loan-calculator/index.html">
+          <div class="thumb"><img src="../../assets/img/jeonse-guarantee-fee-2026-summary-card.png?v=20261221a" alt="2026 대출 이자 &amp; 월 상환액 계산기 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026 대출 이자 &amp; 월 상환액 계산기</h3>
+            <p>원리금균등·원금균등·만기일시 월 상환액과 총 이자 비교</p>
+            <span class="more">열어보기 →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong>Aidenblog 생활금융</strong>
+        <p>환급금·절세·숨은돈을 1분 만에 확인하는 생활 금융 도구함</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <a href="../../index.html">홈</a>
+        <a href="../../tools/yearend-settlement-calculator/index.html">연말정산 계산기</a>
+        <a href="../../tools/salary-calculator/index.html">실수령액 계산기</a>
+        <a href="../../tools/unemployment-calculator/index.html">실업급여 계산기</a>
+        <a href="../../tools/severance-calculator/index.html">퇴직금 계산기</a>
+        <a href="../../tools/deposit-calculator/index.html">예·적금 이자 계산기</a>
+        <a href="../../tools/loan-calculator/index.html">대출 이자 계산기</a>
+        <a href="../../tools/parental-leave-calculator/index.html">육아휴직 급여 계산기</a>
+        <a href="../../tools/jeonse-wolse-calculator/index.html">전월세 전환·비교 계산기</a>
+        <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+        <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+        <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+        <a href="../../guides/kpass/index.html">교통비 환급</a>
+        <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+        <a href="../../guides/unemployment-benefit/index.html">실업급여 가이드</a>
+        <a href="../../guides/wolse-tax-credit/index.html">월세 세액공제 가이드</a>
+        <a href="../../guides/pension-irp-tax-credit/index.html">연금저축·IRP 가이드</a>
+        <a href="../../guides/cheongyak-tax-deduction/index.html">주택청약 소득공제 가이드</a>
+        <a href="../../guides/culture-fitness-deduction/index.html">문화비·헬스장 공제 가이드</a>
+        <a href="../../guides/hometown-donation/index.html">고향사랑기부제 가이드</a>
+        <a href="../../guides/earned-income-credit/index.html">근로·자녀장려금 가이드</a>
+        <a href="../../guides/jeonse-guarantee-fee/index.html">전세보증료 지원 가이드</a>
+        <a href="../../guides/parental-leave-benefit/index.html">육아휴직 급여 가이드</a>
+        <a href="../../guides/maternity-leave-benefit/index.html">출산전후휴가·육아기 단축 가이드</a>
+      </nav>
+    </div>
+    <nav class="foot-legal" aria-label="사이트 정보">
+      <a href="../../about/index.html">소개</a>
+      <a href="../../privacy/index.html">개인정보처리방침</a>
+      <a href="../../terms/index.html">이용약관</a>
+      <a href="../../contact/index.html">문의</a>
+    </nav>
+    <p class="disclaimer">© 2026 Aidenblog. 이 사이트의 글과 계산기는 일반 정보 제공을 목적으로 하며 세무·법률·투자·대출 자문이 아닙니다. 계산 결과는 입력값과 2026년 기준 법령·기준금리·세법을 바탕으로 한 예상치이므로, 실제 전환 계약·세금·대출 조건은 임대차계약서와 국세청(126)·금융감독원(1332)·각 기관 안내와 다를 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/jeonse-wolse-calculator.js?v=20261221a"></script>
+</body>
+</html>
