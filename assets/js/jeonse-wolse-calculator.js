@@ -65,6 +65,7 @@
 
   function fmtManWon(n) {
     n = Math.round(n || 0);
+    if (n <= 0) return '0원';
     if (n >= 100000000) return (n / 100000000).toFixed(2).replace(/\.?0+$/, '') + '억 원';
     return Math.round(n / 10000).toLocaleString('ko-KR') + '만 원';
   }
