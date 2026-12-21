@@ -115,7 +115,7 @@
 
     var birthYear = Math.round(Number(st.birthYear) || 0);
     var validYear = birthYear >= 1900 && birthYear <= 2020;
-    if (!validYear) warn('year_invalid', '출생연도를 1900~2020년 사이로 입력해 주세요.');
+    if (!validYear && birthYear !== 0) warn('year_invalid', '출생연도를 1900~2020년 사이로 입력해 주세요.');
 
     var rawB = Math.max(0, Math.round(Number(st.avgIncomeWon) || 0));
     var monthsRaw = Math.max(0, Math.round(Number(st.months) || 0));
@@ -411,8 +411,12 @@
 
   // ---------- 렌더링 ----------
   function row(label, value, cls, valueCls) {
+    var plain = String(value).replace(/<[^>]+>/g, '');
+    // 숫자·금액은 한 줄로(nowrap), 긴 문장형 값은 줄바꿈 허용(첫 열이 짜부라지는 것 방지)
+    var longVal = plain.length > 14;
+    var style = longVal ? ' style="white-space:normal;font-weight:600;line-height:1.45"' : '';
     return '<tr class="' + (cls || '') + '"><td>' + label + '</td><td class="num' +
-      (valueCls ? ' ' + valueCls : '') + '">' + value + '</td></tr>';
+      (valueCls ? ' ' + valueCls : '') + '"' + style + '>' + value + '</td></tr>';
   }
 
   function scenarioName(r) {
