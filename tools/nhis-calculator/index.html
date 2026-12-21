@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026~2027 건강보험료 &amp; 피부양자 탈락 진단 계산기 — 직장가입자 보험료·피부양자 자격 셀프 진단 | Aidenblog 생활금융</title>
+<meta name="description" content="2026~2027 건강보험료 계산기. 월 급여(비과세 제외 과세급여)와 보수외소득으로 직장가입자 건강보험료(7.19%, 본인 3.595%)·장기요양보험료(2026년 0.9448%·13.14% / 2027년 0.9994%·13.90%)·회사 부담분·연간 합계·보수외소득 추가 보험료(연 2,000만 원 초과분)를 계산하고, 관계·연간 합산소득·사업자등록·사업소득·재산세 과세표준을 넣으면 피부양자 자격 유지/탈락 여부(소득 2,000만 원·재산 5.4억·9억 기준)와 탈락 시 지역가입자 전환 예상 월 보험료를 바로 진단합니다.">
+<meta name="keywords" content="건강보험료 계산기, 2026 건강보험료, 2027 건강보험료, 건강보험료율 7.19%, 직장가입자 건강보험료, 건강보험료 본인부담 3.595%, 장기요양보험료, 장기요양보험료율 0.9448%, 0.9994%, 13.14%, 13.90%, 보수월액보험료 상한, 9,183,480원, 4,591,740원, 보수월액보험료 하한, 20,160원, 보수외소득, 보수외소득 월액보험료, 2,000만원 초과, 소득평가율 50%, 피부양자, 피부양자 자격, 피부양자 탈락, 피부양자 소득 기준 2,000만원, 피부양자 재산 기준 5.4억, 9억, 재산세 과세표준, 사업자등록 사업소득 0원, 사업소득 500만원, 주택임대소득, 형제자매 1.8억, 지역가입자, 지역가입자 보험료, 점수당 211.5원, 재산 기본공제 1억원, 자동차 보험료 폐지, 재산등급 점수표, 건강보험 전환, 국민건강보험공단">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0e2a44">
+<link rel="canonical" href="https://aidenblog.github.io/tools/nhis-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aidenblog 생활금융">
+<meta property="og:title" content="2026~2027 건강보험료 &amp; 피부양자 탈락 진단 계산기 — 직장가입자 보험료·피부양자 자격 셀프 진단">
+<meta property="og:description" content="건강보험료율 7.19%·장기요양보험료율 0.9448%(2027년 0.9994%)로 직장가입자 건강보험료·회사 부담분·보수외소득 추가 보험료를 계산하고, 소득 2,000만 원·재산세 과세표준 5.4억·9억 원 기준으로 피부양자 자격 유지/탈락과 탈락 시 지역가입자 예상 월 보험료를 진단하세요.">
+<meta property="og:url" content="https://aidenblog.github.io/tools/nhis-calculator/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261221b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026~2027 건강보험료 & 피부양자 탈락 진단 계산기",
+  "url": "https://aidenblog.github.io/tools/nhis-calculator/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "2026~2027년 건강보험료율 7.19%(근로자 3.595%)와 장기요양보험료율 0.9448%·0.9994%(건강보험료의 13.14%·13.90%), 보수월액보험료 상·하한(월 9,183,480원·20,160원), 보수외소득 연 2,000만 원 초과분 소득월액보험료를 반영해 직장가입자 건강보험료·회사 부담분·연간 합계를 계산하고, 피부양자 소득·재산 요건(합산소득 연 2,000만 원, 재산세 과세표준 5.4억·9억 원, 사업소득 0원·500만 원)으로 자격 유지/탈락을 진단하고 탈락 시 지역가입자 전환 예상 월 보험료(점수당 211.5원·재산 기본공제 1억 원)를 계산하는 무료 웹 도구.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2026년과 2027년 건강보험료율은 각각 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "건강보험료율은 2026년과 2027년 모두 7.19%입니다. 직장가입자는 가입자와 사용자가 절반씩 나눠 각각 3.595%를 부담합니다. 2027년 건강보험료율은 2026년 9월 8일 건강보험정책심의위원회에서 7.19% 동결로 결정됐고, 지역가입자 재산보험료 부과점수당 금액도 211.5원으로 유지됩니다. 다만 장기요양보험료율은 2026년 0.9448%(건강보험료의 13.14%)에서 2027년 0.9994%(건강보험료의 13.90%)로 인상됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "직장가입자 건강보험료는 어떻게 계산하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "보수월액(비과세 제외 과세급여) × 7.19%로 보험료를 산정하고 10원 미만을 절사한 뒤 가입자와 사용자가 50%씩 부담합니다. 예를 들어 월 보수월액 500만 원이면 건강보험료 총액은 359,500원, 근로자 본인 부담은 179,750원입니다. 여기에 건강보험료 × 0.9448%/7.19%(13.14%)로 계산한 장기요양보험료(본인 23,620원)가 함께 부과됩니다. 2026년 보수월액보험료는 상한 월 9,183,480원(본인 4,591,740원), 하한 월 20,160원(본인 10,080원)입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "보수외소득이 있으면 건강보험료가 얼마나 더 나오나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "급여 외 이자·배당·사업·임대·근로·연금·기타소득 합계가 연 2,000만 원을 넘으면 초과분에 대해 보수외 소득월액보험료가 추가됩니다. 보수외 소득월액 = {(연간 보수외소득 − 2,000만 원) ÷ 12} × 소득평가율이고, 이자·배당·사업·기타소득은 100%, 근로·연금소득은 50%를 반영합니다. 여기에 건강보험료율 7.19%와 장기요양보험료를 곱하고, 보험료는 본인이 전액 부담합니다. 월 상한은 건강보험료 4,591,740원입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "피부양자 자격을 유지하려면 소득 기준은 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "배우자·직계존속·직계비속 등 피부양자는 사업·금융·연금·근로·기타소득을 모두 합한 연간 소득이 2,000만 원 이하여야 합니다. 사업소득은 따로 봅니다. 사업자등록이 있으면 사업소득이 0원이어야 하고, 사업자등록이 없으면 사업소득이 연 500만 원 이하일 때 사업소득이 없는 것으로 봅니다. 다만 주택임대소득이 있으면 사업자등록 여부와 관계없이 자격을 잃습니다. 장애인·국가유공자(보훈보상대상자) 상이자는 사업자등록과 관계없이 사업소득 연 500만 원까지 인정됩니다. 기혼자는 부부 모두 소득·재산요건을 충족해야 합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "피부양자 재산 기준(5.4억·9억)은 어떻게 보나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "시세나 공시가격이 아니라 재산세 과세표준(토지·건축물·주택·선박·항공기)의 합계로 봅니다. 과세표준 합계가 5억 4,000만 원 이하이면 재산요건을 충족하고, 5억 4,000만 원을 초과해 9억 원 이하이면 연간 소득이 1,000만 원 이하여야 인정됩니다. 9억 원을 넘으면 소득과 관계없이 피부양자 자격을 잃습니다. 형제·자매는 재산세 과세표준 1억 8,000만 원 이하여야 하고, 미혼이면서 만 65세 이상·만 30세 미만·장애인·국가유공자 상이자 중 하나에 해당해야 합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "피부양자에서 탈락하면 보험료가 얼마나 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "직장가입자의 피부양자 자격을 잃으면 지역가입자로 전환되어 본인이 건강보험료 전액을 냅니다. 지역가입자 건강보험료는 소득월액 × 7.19%(소득월액 28만 원 이하이면 하한 20,160원)에 재산세 과세표준(전월세 평가 포함)에서 1억 원을 공제한 금액을 60등급 점수표로 환산한 점수 × 211.5원을 더해 산정합니다. 자동차는 2024년 2월부터 보험료 부과 대상에서 빠졌습니다. 이 계산기의 지역가입자 전환 예상 보험료는 1인 세대·본인 소득·재산만 반영한 간이 시뮬레이션입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년에 피부양자 기준이나 건강보험료율이 바뀌나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2026년 12월 21일 기준으로 2027년 피부양자 소득·재산 기준(소득 2,000만 원, 재산세 과세표준 5.4억·9억 원)을 바꾼다는 결정은 없습니다. 건강보험료율 7.19%와 지역가입자 점수당 211.5원도 동결됐고, 장기요양보험료율만 0.9994%(13.90%)로 인상됩니다. 다만 일용근로소득 보험료 반영, 피부양자 소득 기준 물가 연동 등은 국회·건정심에서 논의 중인 미확정 사안이라 시행 전 공단 안내를 확인하는 것이 좋습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과가 실제 고지서와 다를 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "이 계산기는 공단 고시와 시행령·시행규칙을 바탕으로 한 참고용 예상치입니다. 직장가입자 보험료는 2026년 12월 21일 기준 요율·상하한을 적용했고, 2027년 보수월액보험료 상·하한 고시는 아직 공표되지 않아 2026년 값을 그대로 적용했습니다. 실제 보험료는 정산(보수총액 신고), 소득·재산 자료 반영 시기(매년 11월), 세대 합산, 주택금융부채 공제, 경감·지원 여부에 따라 달라질 수 있습니다. 정확한 금액은 국민건강보험공단(1577-1000)에서 확인하세요." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Aidenblog 생활금융 홈">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Aidenblog 생활금융<small>환급금·절세·숨은돈 도구함</small></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../../index.html">홈</a>
+      <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+      <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+      <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+      <a href="../../guides/kpass/index.html">교통비 환급</a>
+      <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+      <a href="../../guides/wolse-tax-credit/index.html">월세 공제</a>
+      <a href="../../guides/pension-irp-tax-credit/index.html">연금·IRP</a>
+      <a href="../salary-calculator/index.html">실수령액 계산기</a>
+      <a href="../yearend-settlement-calculator/index.html">연말정산 계산기</a>
+      <a class="nav-cta" href="./index.html" aria-current="page">건보료 계산기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="tool-hero">
+    <div class="wrap">
+      <p class="breadcrumb" style="padding-top:0"><a href="../../index.html">홈</a><span>›</span>도구<span>›</span>건강보험료·피부양자 진단 계산기</p>
+      <h1>2026~2027 건강보험료 &amp; 피부양자 탈락 진단 계산기</h1>
+      <p>건강보험료율 <strong>7.19%</strong>(근로자 3.595%)와 장기요양보험료율 <strong>2026년 0.9448%(13.14%) · 2027년 0.9994%(13.90%)</strong>로 직장가입자 <strong>본인·회사 부담 보험료·연간 합계·보수외소득 추가 보험료</strong>를 계산하고, 소득 <strong>2,000만 원</strong>·재산세 과세표준 <strong>5.4억·9억 원</strong> 기준으로 <strong>피부양자 자격 유지/탈락</strong>과 탈락 시 <strong>지역가입자 전환 예상 월 보험료</strong>를 바로 진단합니다. 입력한 금액은 서버로 전송되지 않고 이 브라우저에서만 계산됩니다.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="mode-toggle wrap" role="group" aria-label="적용 연도" style="margin:0 0 10px">
+      <button type="button" class="mode-btn nhis-year-btn active" data-year="2026" aria-pressed="true">2026년 기준</button>
+      <button type="button" class="mode-btn nhis-year-btn" data-year="2027" aria-pressed="false">2027년 기준 (장기요양 13.90%)</button>
+    </div>
+    <p class="hint" id="yearHint" style="margin:0 0 14px;font-size:12px;color:var(--muted)">2026년 기준: 건강보험료율 7.19% · 장기요양보험료율 0.9448%(건강보험료의 13.14%) · 지역가입자 재산 점수당 211.5원.</p>
+
+    <div class="tool-tabs" role="tablist" aria-label="계산기 기능 선택">
+      <button type="button" class="tool-tab active" id="tabBtnPay" role="tab" aria-selected="true" aria-controls="panelPay" data-tab="pay">① 직장가입자 건강보험료 계산</button>
+      <button type="button" class="tool-tab" id="tabBtnDep" role="tab" aria-selected="false" aria-controls="panelDep" data-tab="dep">② 피부양자 자격 유지·탈락 진단</button>
+    </div>
+
+    <!-- ===================== 탭 1: 직장가입자 건강보험료 ===================== -->
+    <div class="tool-panel" id="panelPay" role="tabpanel" aria-labelledby="tabBtnPay">
+      <div class="calc-layout">
+        <form class="calc-form" id="payForm" novalidate>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+            <button type="button" class="link-btn" id="payExampleBtn">예시값으로 채워보기</button>
+            <span style="color:#cbd5e1">·</span>
+            <button type="button" class="link-btn" id="payResetBtn">입력 초기화</button>
+          </div>
+
+          <fieldset class="fieldset">
+            <legend>1. 월 급여 (비과세 제외 과세급여)</legend>
+            <p class="fs-note">식대 20만 원 같은 <strong>비과세액을 뺀 과세급여 = 보수월액</strong>을 입력하세요. 이 금액에 건강보험료율 7.19%를 적용합니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <label for="pay">월 급여 (비과세 제외 과세급여)</label>
+                <div class="input-wrap">
+                  <input type="number" id="pay" name="pay" inputmode="decimal" min="0" step="1" placeholder="예: 500">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn pay-preset" data-target="pay" data-val="250">250만</button>
+                  <button type="button" class="preset-btn pay-preset" data-target="pay" data-val="300">300만</button>
+                  <button type="button" class="preset-btn pay-preset" data-target="pay" data-val="400">400만</button>
+                  <button type="button" class="preset-btn pay-preset" data-target="pay" data-val="500">500만</button>
+                  <button type="button" class="preset-btn pay-preset" data-target="pay" data-val="700">700만</button>
+                  <button type="button" class="preset-btn pay-preset" data-target="pay" data-val="1000">1,000만</button>
+                </div>
+                <span class="hint">예: 월 500만 원이면 500을 입력하세요. 2026·2027년 보수월액보험료 상한은 월 총 9,183,480원(본인 4,591,740원), 하한은 월 총 20,160원(본인 10,080원)입니다.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>2. 보수외소득 (급여 외 연간 소득)</legend>
+            <p class="fs-note">이자·배당·사업·임대·기타소득은 <strong>100%</strong>, 근로·연금소득은 <strong>50%</strong>만 평가해 연 <strong>2,000만 원을 초과하는 부분</strong>에만 추가 보험료가 붙습니다. 보수외소득 보험료는 본인이 전액 부담합니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <label for="extraIncome">보수외소득 (연간 합계)</label>
+                <div class="input-wrap">
+                  <input type="number" id="extraIncome" name="extraIncome" inputmode="numeric" min="0" step="1" placeholder="예: 3000">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn pay-preset" data-target="extraIncome" data-val="0">없음</button>
+                  <button type="button" class="preset-btn pay-preset" data-target="extraIncome" data-val="1000">1,000만</button>
+                  <button type="button" class="preset-btn pay-preset" data-target="extraIncome" data-val="2000">2,000만</button>
+                  <button type="button" class="preset-btn pay-preset" data-target="extraIncome" data-val="3000">3,000만</button>
+                  <button type="button" class="preset-btn pay-preset" data-target="extraIncome" data-val="5000">5,000만</button>
+                </div>
+              </div>
+              <div class="field full">
+                <span class="field-label">보수외소득 종류 (소득평가율)</span>
+                <div class="mode-toggle wrap" role="group" aria-label="보수외소득 소득평가율">
+                  <button type="button" class="mode-btn extra-mode-btn active" data-emode="full" aria-pressed="true">이자·배당·사업·기타 (100%)</button>
+                  <button type="button" class="mode-btn extra-mode-btn" data-emode="half" aria-pressed="false">근로·연금 (50%)</button>
+                </div>
+                <span class="hint">임대소득은 사업소득(100%)으로 봅니다. 근로·연금소득이 섞여 있으면 실제 추가 보험료는 100%로 본 금액보다 적을 수 있습니다.</span>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+
+        <section class="calc-result" aria-label="직장가입자 건강보험료 계산 결과">
+          <div class="result-main" aria-live="polite">
+            <div class="label">본인 부담 월 건강보험료 (보수월액 + 보수외소득)</div>
+            <div class="amount" id="payAmount">0원</div>
+            <span class="res-badge cap" id="payBadge" style="display:none"></span>
+            <div class="sub" id="paySub" style="margin-top:6px">월 급여(비과세 제외 과세급여)와 보수외소득을 입력하면 본인·회사 부담 보험료가 바로 계산됩니다.</div>
+            <div class="result-refund" id="payRefund" style="display:none"></div>
+          </div>
+
+          <div class="result-stats">
+            <div class="stat"><div class="k">장기요양보험료 (본인, 월)</div><div class="v" id="payStat1">0원</div></div>
+            <div class="stat"><div class="k">회사 부담분 (월, 건강+장기)</div><div class="v" id="payStat2">0원</div></div>
+            <div class="stat"><div class="k">본인 연간 부담 합계</div><div class="v" id="payStat3">0원</div></div>
+          </div>
+
+          <div class="warnings" id="payWarnings" aria-live="polite"></div>
+
+          <div class="breakdown">
+            <h3>계산 상세 내역</h3>
+            <table>
+              <tbody id="payBreakdownBody"></tbody>
+            </table>
+          </div>
+
+          <div class="calc-notes">
+            <strong>이 계산기의 가정 (2026-12-21 기준)</strong>
+            <ul>
+              <li><strong>건강보험료율</strong> 7.19% — 직장가입자 본인 3.595% · 사용자 3.595% (2026·2027년 동일, 건정심 2026.9.8. 2027년 동결).</li>
+              <li><strong>장기요양보험료</strong> = 건강보험료 × 장기요양보험료율 ÷ 7.19% → 2026년 0.9448%(13.14%), 2027년 0.9994%(13.90%, 장기요양위원회 2026.10.30. 의결).</li>
+              <li><strong>보수월액보험료 상·하한</strong> — 2026년 고시(보건복지부고시 제2025-222호) 월 총 9,183,480원(본인 4,591,740원) / 월 총 20,160원(본인 10,080원). 2027년 고시는 2026년 12월 말 고시 예정이라 2026년 값을 적용했습니다.</li>
+              <li><strong>보수외소득 월액보험료</strong> = {(연간 보수외소득 − 2,000만 원) ÷ 12} × 소득평가율(이자·배당·사업·기타 100%, 근로·연금 50%) × 7.19%. 본인 전액 부담, 월 상한 4,591,740원.</li>
+              <li><strong>원 단위</strong> — 보험료는 10원 미만 절사입니다.</li>
+              <li>보수외소득은 부과 연도 1~10월에는 전전년도, 11~12월에는 전년도 소득 자료가 반영됩니다(연금소득은 전년도). 실제 고지액은 정산·자료 반영 시점에 따라 달라질 수 있습니다.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ===================== 탭 2: 피부양자 자격 진단 ===================== -->
+    <div class="tool-panel" id="panelDep" role="tabpanel" aria-labelledby="tabBtnDep" hidden>
+      <div class="calc-layout">
+        <form class="calc-form" id="depForm" novalidate>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+            <button type="button" class="link-btn" id="depExampleBtn">예시값으로 채워보기</button>
+            <span style="color:#cbd5e1">·</span>
+            <button type="button" class="link-btn" id="depResetBtn">입력 초기화</button>
+          </div>
+
+          <fieldset class="fieldset">
+            <legend>1. 관계와 소득</legend>
+            <p class="fs-note">직장가입자에게 생계를 의존하는 가족이 <strong>피부양자</strong>입니다. 모든 소득을 합한 <strong>연 2,000만 원 이하</strong>, 사업소득은 <strong>사업자등록 시 0원 · 미등록 시 연 500만 원 이하</strong>여야 합니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <label for="relation">직장가입자와의 관계</label>
+                <select id="relation" name="relation">
+                  <option value="spouse" selected>배우자</option>
+                  <option value="linealElder">직계존속 (부모·배우자 부모 등)</option>
+                  <option value="linealDescendant">직계비속 (자녀) 및 그 배우자</option>
+                  <option value="sibling">형제·자매</option>
+                  <option value="other">기타 (피부양자 대상 아님)</option>
+                </select>
+              </div>
+              <div class="field full" id="siblingField" hidden>
+                <label class="check-row" for="siblingCare"><input type="checkbox" id="siblingCare" name="siblingCare"> 형제·자매 부양요건 충족 (미혼이며 만 65세 이상·만 30세 미만·장애인·국가유공자 상이자)</label>
+                <span class="hint">형제·자매는 이 요건과 재산세 과세표준 1억 8,000만 원 이하를 모두 충족해야 합니다.</span>
+              </div>
+              <div class="field full">
+                <label for="annualIncome">연간 합산소득 (이자·배당·사업·근로·연금·기타 합계)</label>
+                <div class="input-wrap">
+                  <input type="number" id="annualIncome" name="annualIncome" inputmode="numeric" min="0" step="1" placeholder="예: 2400">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn dep-preset" data-target="annualIncome" data-val="500">500만</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="annualIncome" data-val="1000">1,000만</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="annualIncome" data-val="1500">1,500만</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="annualIncome" data-val="2000">2,000만</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="annualIncome" data-val="2400">2,400만</button>
+                </div>
+                <span class="hint">공적연금(국민연금 등)은 연금소득공제 없이 <strong>받은 금액 전액</strong>이 합산됩니다. 비과세 소득과 양도·퇴직소득은 제외합니다.</span>
+              </div>
+              <div class="field">
+                <label for="empPension">그중 근로·연금소득 (선택)</label>
+                <div class="input-wrap">
+                  <input type="number" id="empPension" name="empPension" inputmode="numeric" min="0" step="1" placeholder="예: 0">
+                  <span class="unit">만원</span>
+                </div>
+                <span class="hint">탈락 시 지역가입자 모의계산에서만 50%로 평가합니다(자격 판정은 100% 합산).</span>
+              </div>
+              <div class="field">
+                <label class="check-row" for="rentalIncome"><input type="checkbox" id="rentalIncome" name="rentalIncome"> 주택임대소득 있음</label>
+                <span class="hint">주택임대소득이 있으면 사업자등록 여부와 관계없이 피부양자에서 제외됩니다.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>2. 사업자등록과 사업소득</legend>
+            <p class="fs-note"><strong>사업자등록이 있으면 사업소득은 0원</strong>이어야 하고, <strong>사업자등록이 없으면 사업소득 연 500만 원 이하</strong>까지는 사업소득이 없는 것으로 봅니다(장애인·국가유공자 상이자는 등록과 관계없이 500만 원 이하).</p>
+            <div class="field-grid">
+              <div class="field full">
+                <span class="field-label">사업자등록 여부</span>
+                <div class="mode-toggle wrap" role="group" aria-label="사업자등록 여부">
+                  <button type="button" class="mode-btn biz-mode-btn active" data-bmode="none" aria-pressed="true">사업자등록 없음</button>
+                  <button type="button" class="mode-btn biz-mode-btn" data-bmode="registered" aria-pressed="false">사업자등록 있음</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="businessIncome">사업소득 (연간 소득금액)</label>
+                <div class="input-wrap">
+                  <input type="number" id="businessIncome" name="businessIncome" inputmode="numeric" min="0" step="1" placeholder="예: 0">
+                  <span class="unit">만원</span>
+                </div>
+                <span class="hint">필요경비를 뺀 사업소득금액 기준입니다.</span>
+              </div>
+              <div class="field">
+                <label class="check-row" for="disabledVeteran"><input type="checkbox" id="disabledVeteran" name="disabledVeteran"> 장애인·국가유공자(보훈보상대상자) 상이자</label>
+                <span class="hint">이 경우 사업자등록 여부와 관계없이 사업소득 연 500만 원 이하를 인정합니다.</span>
+              </div>
+              <div class="field full">
+                <label class="check-row" for="marriedOk"><input type="checkbox" id="marriedOk" name="marriedOk" checked> 기혼인 경우 배우자도 소득·재산요건 충족</label>
+                <span class="hint">기혼 피부양자는 부부 모두 소득·재산요건을 충족해야 합니다. 배우자가 기준을 넘으면 부부 모두 자격을 잃습니다.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>3. 재산 (재산세 과세표준)</legend>
+            <p class="fs-note">시세·공시가격이 아니라 재산세 고지서의 <strong>과세표준</strong>(토지·건축물·주택·선박·항공기)을 합산합니다. <strong>5.4억 원 이하</strong>면 충족, <strong>5.4억 초과~9억 원 이하</strong>는 연 소득 <strong>1,000만 원 이하</strong>일 때만 인정, <strong>9억 원 초과</strong>는 탈락입니다.</p>
+            <div class="field-grid">
+              <div class="field">
+                <label for="propHouse">주택 재산세 과세표준</label>
+                <div class="input-wrap">
+                  <input type="number" id="propHouse" name="propHouse" inputmode="numeric" min="0" step="1" placeholder="예: 50000">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn dep-preset" data-target="propHouse" data-val="0">0</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="propHouse" data-val="20000">2억</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="propHouse" data-val="54000">5.4억</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="propHouse" data-val="60000">6억</button>
+                  <button type="button" class="preset-btn dep-preset" data-target="propHouse" data-val="90000">9억</button>
+                </div>
+                <span class="hint">예: 과세표준 5억 원이면 50000을 입력하세요. 공시가격 12억 원 1주택(공정시장가액비율 45%)의 과세표준은 약 5.4억 원입니다.</span>
+              </div>
+              <div class="field">
+                <label for="propOther">토지·건축물·기타 과세표준</label>
+                <div class="input-wrap">
+                  <input type="number" id="propOther" name="propOther" inputmode="numeric" min="0" step="1" placeholder="예: 0">
+                  <span class="unit">만원</span>
+                </div>
+                <span class="hint">주택 외 토지·건축물·선박·항공기의 재산세 과세표준 합계입니다.</span>
+              </div>
+              <div class="field">
+                <label for="jeonseDeposit">전세보증금 (무주택 임차 시, 선택)</label>
+                <div class="input-wrap">
+                  <input type="number" id="jeonseDeposit" name="jeonseDeposit" inputmode="numeric" min="0" step="1" placeholder="예: 0">
+                  <span class="unit">만원</span>
+                </div>
+                <span class="hint">지역가입자 전환 시 재산 평가에만 쓰입니다. 주택을 보유하면 반영되지 않습니다.</span>
+              </div>
+              <div class="field">
+                <label for="monthlyRent">월세 (무주택 임차 시, 월)</label>
+                <div class="input-wrap">
+                  <input type="number" id="monthlyRent" name="monthlyRent" inputmode="numeric" min="0" step="1" placeholder="예: 0">
+                  <span class="unit">만원</span>
+                </div>
+                <span class="hint">전월세 평가액 = {보증금 + (월세 × 40)} × 30%로 재산에 반영됩니다.</span>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+
+        <section class="calc-result" aria-label="피부양자 자격 진단 결과">
+          <div class="result-main" aria-live="polite">
+            <div class="label">피부양자 자격 판정</div>
+            <div class="amount" id="depAmount">—</div>
+            <span class="res-badge cap" id="depBadge" style="display:none"></span>
+            <div class="sub" id="depSub" style="margin-top:6px">관계와 소득·사업자등록·재산세 과세표준을 입력하면 피부양자 자격 유지/탈락 여부와 탈락 시 예상 지역가입자 보험료를 바로 판정해 드립니다.</div>
+            <div class="result-refund" id="depRefund" style="display:none"></div>
+          </div>
+
+          <div class="result-stats">
+            <div class="stat"><div class="k">연간 합산소득 (기준 2,000만 원)</div><div class="v" id="depStat1">0원</div></div>
+            <div class="stat"><div class="k">재산세 과세표준 합계 (5.4억·9억)</div><div class="v" id="depStat2">0원</div></div>
+            <div class="stat"><div class="k">탈락 시 예상 월 보험료 (건강+장기)</div><div class="v" id="depStat3">0원</div></div>
+          </div>
+
+          <div class="warnings" id="depWarnings" aria-live="polite"></div>
+
+          <div class="breakdown">
+            <h3>요건별 판정 및 지역가입자 전환 예상 보험료</h3>
+            <table>
+              <tbody id="depBreakdownBody"></tbody>
+            </table>
+          </div>
+
+          <div class="calc-notes">
+            <strong>이 계산기의 가정 (2026-12-21 기준)</strong>
+            <ul>
+              <li><strong>피부양자 소득·재산요건</strong> — 국민건강보험법 시행규칙 제2조·별표 1의2(2026.9.28. 시행). 합산소득 연 2,000만 원 이하, 사업소득 없음(사업자등록 없으면 연 500만 원 이하 예외·주택임대소득 제외), 재산세 과세표준 합계 5.4억 원 이하 또는 5.4억 초과~9억 이하이면서 연 소득 1,000만 원 이하, 형제·자매는 1.8억 원 이하.</li>
+              <li><strong>지역가입자 건강보험료</strong> = 소득월액 × 7.19%(소득월액 28만 원 이하이면 하한 20,160원) + 재산보험료(재산세 과세표준 + 무주택 임차 전월세 평가 − 기본공제 1억 원을 60등급 점수표로 환산한 점수 × 211.5원). 월 상한 4,591,740원.</li>
+              <li><strong>소득 평가</strong> — 지역가입자 보험료 계산 시 이자·배당·사업·기타소득은 100%, 근로·연금소득은 50%만 반영합니다(자격 판정은 전액 합산).</li>
+              <li><strong>자동차</strong> — 2024년 2월분부터 지역가입자 자동차 보험료 폐지(점수 미반영).</li>
+              <li><strong>간이 시뮬레이션</strong> — 1인 세대·본인 소득·재산만 반영했습니다. 세대 합산 소득·재산, 주택금융부채 공제(최대 5,000만 원), 경감·지원, 소득세법상 분리과세 금융소득 1,000만 원 이하 제외 규정 등은 반영하지 않았습니다.</li>
+              <li>소득 자료는 1~10월에는 전전년도, 11~12월에는 전년도(연금은 전년도) 자료가, 재산은 6월 1일 기준 재산세 과세표준이 그해 11월부터 반영됩니다. 실제 자격은 매년 11월 재판정에서 달라질 수 있습니다.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <aside class="ad-slot" aria-label="광고 영역">광고·제휴 링크 영역 (추후 애드센스 배치 예정)</aside>
+
+    <section class="section content-note">
+      <div class="section-head">
+        <h2>2026~2027 건강보험료와 피부양자 자격, 이것만 알면 됩니다</h2>
+        <p>건강보험료율 7.19% · 장기요양보험료율 0.9448%→0.9994% · 피부양자 소득 2,000만 원·재산 5.4억·9억 · 지역가입자 점수당 211.5원</p>
+      </div>
+      <div class="article-body">
+        <p>월급명세서에서 건강보험료가 얼마나 빠지는지, 부모님이나 배우자를 직장가입자 피부양자로 올릴 수 있는지, 혹시 탈락하면 얼마를 내야 하는지는 숫자 몇 개만 알면 직접 계산할 수 있다. 기준이 되는 숫자는 2026년 12월 21일 현재 공식 고시와 법령으로 확인한 값들이다.</p>
+        <p>이 계산기는 ① <strong>직장가입자 건강보험료 계산</strong>(본인 부담·장기요양·회사 부담분·연간 합계·보수외소득 추가 보험료)과 ② <strong>피부양자 자격 유지/탈락 진단</strong>(소득·사업소득·재산 요건 즉시 판정 + 탈락 시 지역가입자 전환 예상 월 보험료)을 탭 두 개로 나눠 계산한다. 입력값은 서버로 전송되지 않고 브라우저에서만 처리된다.</p>
+
+        <h2>1. 2026~2027 건강보험료율 — 건강보험은 동결, 장기요양만 인상</h2>
+        <p>2026년 건강보험료율은 7.19%다(2025년 7.09%에서 1.48% 인상). 2026년 9월 8일 건강보험정책심의위원회(건정심)는 <strong>2027년 건강보험료율도 7.19%로 동결</strong>하고 지역가입자 재산보험료 부과점수당 금액도 211.5원으로 유지하기로 했다. 반면 장기요양보험료율은 2026년 10월 30일 장기요양위원회에서 2027년 <strong>0.9994%</strong>로 의결됐다(건강보험료 대비 13.14% → 13.90%).</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>항목</th><th>2026년</th><th>2027년</th></tr></thead>
+            <tbody>
+              <tr><td>건강보험료율 (직장·지역)</td><td>7.19% (근로자 3.595% + 사용자 3.595%)</td><td><strong>7.19% 동결</strong></td></tr>
+              <tr><td>장기요양보험료율 (소득 대비)</td><td>0.9448%</td><td><strong>0.9994%</strong> (5.78% 인상)</td></tr>
+              <tr><td>장기요양보험료 (건강보험료 대비)</td><td>13.14%</td><td><strong>13.90%</strong></td></tr>
+              <tr><td>지역가입자 재산 점수당 금액</td><td>211.5원</td><td>211.5원 동결</td></tr>
+              <tr><td>보수월액보험료 상한 (본인)</td><td>월 9,183,480원 (본인 4,591,740원)</td><td>2026년 12월 말 고시 예정 (계산기는 2026년 값 적용)</td></tr>
+              <tr><td>보수월액보험료 하한 (본인)</td><td>월 20,160원 (본인 10,080원)</td><td>2026년 12월 말 고시 예정</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tip">장기요양보험료는 건강보험료 × 장기요양보험료율 ÷ 건강보험료율(7.19%)로 계산한다. 그래서 건강보험료가 그대로여도 2027년에는 장기요양보험료만 조금 오른다.</p>
+
+        <h2>2. 직장가입자 건강보험료 — 보수월액 7.19%, 절반은 회사가 낸다</h2>
+        <p>직장가입자의 보험료는 두 갈래다. 하나는 급여에 붙는 <strong>보수월액보험료</strong>, 다른 하나는 급여 외 소득에 붙는 <strong>보수외 소득월액보험료</strong>다. 보수월액은 식대 20만 원 같은 비과세액을 제외한 과세급여다. 여기에 7.19%를 곱해 10원 미만을 절사하고, 가입자와 사용자가 50%씩 나눠 각각 3.595%를 부담한다. 장기요양보험료는 건강보험료에 2026년 13.14%(2027년 13.90%)를 곱해 별도로 붙는다.</p>
+        <div class="info-box">
+          <h3>월 보수월액 500만 원 예시 (2026년)</h3>
+          <ul>
+            <li>건강보험료 총액 = 5,000,000 × 7.19% = 359,500원 → 본인 179,750원 · 회사 179,750원</li>
+            <li>장기요양보험료 = 179,750 × 0.9448% ÷ 7.19% = 23,620원 (본인) · 회사 23,620원</li>
+            <li>본인 월 부담 합계 = 179,750 + 23,620 = 203,370원, 회사도 같은 금액을 부담</li>
+            <li>연간 본인 부담 = 203,370 × 12 = 2,440,440원</li>
+          </ul>
+        </div>
+        <p>보험료에는 상·하한이 있다. 2026년 보수월액보험료는 <strong>상한 월 9,183,480원(본인 4,591,740원)</strong>, <strong>하한 월 20,160원(본인 10,080원)</strong>이다. 보수월액이 약 1억 2,773만 원을 넘어도 보험료는 상한에서 멈추고, 약 28만 원보다 적으면 하한이 적용된다.</p>
+        <p><strong>보수외소득</strong>(이자·배당·사업·임대·근로·연금·기타소득 합계)이 연 <strong>2,000만 원</strong>을 넘으면 초과분에 대해 보수외 소득월액보험료가 추가된다(2022년 9월부터 기준 금액 2,000만 원). 계산식은 <strong>{(연간 보수외소득 − 2,000만 원) ÷ 12} × 소득평가율 × 7.19%</strong>이고, 이자·배당·사업·기타소득(임대 포함)은 100%, 근로·연금소득은 50%만 반영한다. 보수외소득 보험료는 회사가 나눠 내지 않고 <strong>본인이 전액 부담</strong>하며, 월 상한은 건강보험료 4,591,740원이다.</p>
+        <p>예를 들어 월 급여 500만 원인 직장인이 이자·배당소득으로 연 3,000만 원을 더 받으면 초과분 1,000만 원 ÷ 12 = 833,333원의 7.19%인 <strong>월 59,910원</strong>의 건강보험료와 장기요양보험료 7,870원이 추가된다. 본인 월 부담은 271,150원으로 늘어난다. 다만 반영 시기는 1~10월은 전전년도, 11~12월은 전년도 소득 자료(연금은 전년도)라 실제 고지서와 시점 차이가 있을 수 있다.</p>
+
+        <h2>3. 피부양자 자격 — 부양·소득·재산 세 관문</h2>
+        <p>직장가입자 피부양자가 되려면 <strong>부양요건</strong>(관계), <strong>소득요건</strong>, <strong>재산요건</strong>을 모두 충족해야 한다(국민건강보험법 시행규칙 제2조·별표 1·별표 1의2). 하나라도 어긋나면 자격을 잃고 지역가입자로 전환된다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>요건</th><th>기준</th><th>비고</th></tr></thead>
+            <tbody>
+              <tr><td>부양요건 (관계)</td><td>배우자, 직계존속(배우자 부모 포함), 직계비속(그 배우자 포함), 형제·자매</td><td>형제·자매는 미혼이면서 만 65세 이상·만 30세 미만·장애인·국가유공자 상이자 중 하나</td></tr>
+              <tr><td>소득요건</td><td>이자·배당·사업·근로·연금·기타소득 합계 <strong>연 2,000만 원 이하</strong></td><td>공적연금은 받은 금액 전액 합산, 비과세·양도·퇴직소득 제외</td></tr>
+              <tr><td>사업소득</td><td>사업자등록 있으면 <strong>사업소득 0원</strong> / 사업자등록 없으면 <strong>연 500만 원 이하</strong></td><td>주택임대소득은 사업자등록 여부와 관계없이 제외. 장애인·국가유공자 상이자는 등록과 관계없이 500만 원 이하</td></tr>
+              <tr><td>재산요건</td><td>재산세 과세표준 합계 <strong>5.4억 원 이하</strong></td><td>5.4억 초과~<strong>9억 원 이하</strong>이면 연 소득 1,000만 원 이하일 때만 인정, 9억 원 초과는 탈락</td></tr>
+              <tr><td>형제·자매 재산</td><td>재산세 과세표준 합계 <strong>1.8억 원 이하</strong></td><td>부양요건과 함께 충족해야 함</td></tr>
+              <tr><td>기혼자</td><td>부부 모두 소득·재산요건 충족</td><td>한 명이라도 기준을 넘으면 부부 모두 자격 상실</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>재산은 시세나 공시가격이 아니라 <strong>재산세 과세표준</strong>(토지·건축물·주택·선박·항공기)의 합계로 본다. 예를 들어 공시가격 12억 원인 1세대 1주택(2026년 공정시장가액비율 45%)의 과세표준은 약 5억 4,000만 원으로, 재산요건이 딱 5.4억 원 기준선에 걸린다. 전월세 보증금은 피부양자 재산요건의 재산 항목에 들어가지 않는다(지역가입자 보험료 계산 때만 평가).</p>
+        <p>소득요건에서 가장 많이 틀리는 부분은 <strong>공적연금</strong>이다. 국민연금·공무원연금 등은 연금소득공제 없이 받은 금액 전액이 소득에 잡힌다. 국민연금을 월 167만 원 받으면 연 2,004만 원이 되어 다른 소득이 없어도 기준을 넘는다. 또 사업자등록이 되어 있으면 사업소득이 1원이라도 있을 때 탈락하며, 사업자등록이 없어도 사업소득이 연 500만 원을 넘으면 탈락한다. 주택임대소득은 사업자등록 여부와 관계없이 있으면 탈락이다.</p>
+
+        <h2>4. 피부양자 탈락 시 지역가입자 전환 — 보험료는 이렇게 나온다</h2>
+        <p>피부양자 자격을 잃으면 <strong>지역가입자</strong>가 되어 건강보험료 전액을 본인이 낸다. 지역가입자 건강보험료는 <strong>소득보험료 + 재산보험료</strong> 구조다. 소득보험료는 소득월액(연 소득 ÷ 12) × 7.19%이고, 소득월액이 28만 원 이하이면 하한보험료 20,160원이 적용된다. 소득월액을 낼 때 이자·배당·사업·기타소득은 100%, 근로·연금소득은 50%만 평가한다.</p>
+        <p>재산보험료는 재산세 과세표준(무주택 세대는 임차주택 보증금·월세 평가 포함)에서 <strong>기본공제 1억 원</strong>을 뺀 금액을 60개 등급 점수표로 환산한 점수 × <strong>211.5원</strong>이다. 2024년 2월부터는 <strong>자동차 보험료가 폐지</strong>되어 차량 보유만으로 보험료가 오르지 않는다. 무주택 세대의 전월세 평가액은 {보증금 + (월세 × 40)} × 30%로 계산한다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>재산세 과세표준 (기본공제 1억 후)</th><th>등급</th><th>점수</th><th>월 재산보험료 (×211.5원)</th></tr></thead>
+            <tbody>
+              <tr><td>0원</td><td>—</td><td>0점</td><td>0원</td></tr>
+              <tr><td>450만 원 이하</td><td>1등급</td><td>22점</td><td>4,653원</td></tr>
+              <tr><td>1억 원</td><td>18등급</td><td>439점</td><td>92,849원</td></tr>
+              <tr><td>2억 원</td><td>24등급</td><td>586점</td><td>123,939원</td></tr>
+              <tr><td>4억 원</td><td>31등급</td><td>757점</td><td>160,106원</td></tr>
+              <tr><td>7억 7,812만 원 초과</td><td>60등급</td><td>2,341점</td><td>495,122원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>예를 들어 소득월액 200만 원·재산세 과세표준 4억 원(기본공제 후 3억 원)이면 소득보험료는 143,800원, 재산보험료는 29등급 706점 × 211.5원 = 149,319원으로 건강보험료가 293,119원, 여기에 장기요양보험료가 붙는다. 다만 이 계산기의 지역가입자 예상 보험료는 <strong>1인 세대·본인 소득·재산만 반영한 간이 시뮬레이션</strong>이라 실제 세대 합산 소득·재산, 주택금융부채 공제, 경감·지원에 따라 달라질 수 있다.</p>
+
+        <h2>5. 탈락을 부르는 함정 — 반영 시점과 미확정 개편안</h2>
+        <p>건강보험 자격은 소득이 생긴 즉시 바뀌는 게 아니라 공단이 자료를 확인하는 시점에 재판정된다. 소득 자료는 매년 1~10월에는 전전년도, 11~12월에는 전년도 소득이 반영되고(연금은 전년도), 재산은 그해 6월 1일 기준 재산세 과세표준이 11월부터 다음 해 10월까지 반영된다. 그래서 소득·재산 변동은 주로 <strong>11월</strong> 고지서에서 드러난다.</p>
+        <p>2027년에도 피부양자 소득·재산 기준(소득 2,000만 원, 재산세 과세표준 5.4억·9억 원)은 그대로 유지된다는 것이 2026년 12월 21일 현재까지의 공식 입장이다. 다만 일용근로소득 중 연 2,000만 원 초과분의 50%를 보험료에 반영하는 방안, 피부양자 소득 기준을 물가에 연동하는 법안 등은 논의·국회 심사 중인 미확정 사안이다. 통과·시행이 확정되면 이 계산기의 기준도 함께 바뀔 수 있으니, 큰 금액이 걸린 결정 전에는 공단 안내를 확인하는 것이 안전하다.</p>
+
+        <h2>6. 계산기가 반영한 기준과 한계</h2>
+        <div class="info-box">
+          <h3>이 계산기의 가정 (2026-12-21 기준)</h3>
+          <ul>
+            <li><b>요율</b> — 건강보험료율 7.19%(본인·사용자 각 3.595%), 장기요양보험료율 2026년 0.9448%(건강보험료의 13.14%)·2027년 0.9994%(13.90%)</li>
+            <li><b>직장가입자</b> — 보수월액보험료 10원 미만 절사, 상한 월 9,183,480원(본인 4,591,740원)·하한 월 20,160원(본인 10,080원), 보수외소득 연 2,000만 원 초과분 × 소득평가율(100%/50%) × 7.19%, 소득월액보험료 상한 월 4,591,740원</li>
+            <li><b>피부양자</b> — 소득 합계 연 2,000만 원, 사업소득(등록 시 0원·미등록 시 500만 원), 재산세 과세표준 5.4억·9억 원, 형제·자매 1.8억 원, 기혼 부부 요건</li>
+            <li><b>지역가입자 전환</b> — 1인 세대 가정, 소득월액 × 7.19%(28만 원 이하 하한 20,160원) + 재산점수 × 211.5원(기본공제 1억 원, 무주택 전월세 평가 {보증금 + 월세×40}×30%), 월 상한 4,591,740원, 자동차 미반영</li>
+            <li><b>미반영</b> — 세대 합산 소득·재산, 주택금융부채 공제, 경감·지원, 보험료 정산, 2027년 보수월액보험료 상·하한 고시(아직 미공표)</li>
+          </ul>
+        </div>
+        <p>실제 보험료·자격은 국민건강보험공단(1577-1000)과 건강보험25시(모바일 앱·누리집)의 모의계산·자격 확인 서비스, 매달 받는 보험료 고지서로 확인하는 것이 가장 정확하다. 보험료를 잘못 냈거나 더 낸 금액이 있다면 <a href="../../guides/nhis-refund/index.html">건강보험 환급금 조회·신청 방법 총정리</a>도 함께 확인해 보자.</p>
+
+        <div class="info-box">
+          <h3>더 정확하게 확인하려면</h3>
+          <ul>
+            <li>보험료·자격 문의: 국민건강보험공단 1577-1000 · 건강보험25시 앱/누리집 · 피부양자 취득 가능 여부 모의계산</li>
+            <li>법령·고시: 국민건강보험법 제69조~제73조, 같은 법 시행령 제32조·제41조·제42조·별표 4, 시행규칙 제2조·제44조·별표 1·별표 1의2, 보건복지부고시 제2025-222호(월별 건강보험료액 상·하한)</li>
+            <li>함께 보면 좋은 도구·글: <a href="../salary-calculator/index.html">2026 월급 실수령액 &amp; 4대보험·소득세 계산기</a>, <a href="../deposit-calculator/index.html">2026 예·적금 이자 &amp; 세후 실수령액 계산기</a>(이자·배당 등 금융소득 연 2,000만 원 기준 확인), <a href="../../guides/nhis-refund/index.html">건강보험 환급금 조회·신청 방법 총정리</a></li>
+          </ul>
+        </div>
+
+        <h2>7. 자주 묻는 질문</h2>
+        <p class="faq-q">Q. 2026년과 2027년 건강보험료율은 각각 얼마인가요?</p>
+        <p class="faq-a">건강보험료율은 2026년과 2027년 모두 7.19%입니다. 직장가입자는 가입자와 사용자가 절반씩 나눠 각각 3.595%를 부담합니다. 2027년 건강보험료율은 2026년 9월 8일 건강보험정책심의위원회에서 7.19% 동결로 결정됐고, 지역가입자 재산보험료 부과점수당 금액도 211.5원으로 유지됩니다. 다만 장기요양보험료율은 2026년 0.9448%(건강보험료의 13.14%)에서 2027년 0.9994%(건강보험료의 13.90%)로 인상됩니다.</p>
+        <p class="faq-q">Q. 직장가입자 건강보험료는 어떻게 계산하나요?</p>
+        <p class="faq-a">보수월액(비과세 제외 과세급여) × 7.19%로 보험료를 산정하고 10원 미만을 절사한 뒤 가입자와 사용자가 50%씩 부담합니다. 예를 들어 월 보수월액 500만 원이면 건강보험료 총액은 359,500원, 근로자 본인 부담은 179,750원입니다. 여기에 건강보험료 × 0.9448%/7.19%(13.14%)로 계산한 장기요양보험료(본인 23,620원)가 함께 부과됩니다. 2026년 보수월액보험료는 상한 월 9,183,480원(본인 4,591,740원), 하한 월 20,160원(본인 10,080원)입니다.</p>
+        <p class="faq-q">Q. 보수외소득이 있으면 건강보험료가 얼마나 더 나오나요?</p>
+        <p class="faq-a">급여 외 이자·배당·사업·임대·근로·연금·기타소득 합계가 연 2,000만 원을 넘으면 초과분에 대해 보수외 소득월액보험료가 추가됩니다. 보수외 소득월액 = {(연간 보수외소득 − 2,000만 원) ÷ 12} × 소득평가율이고, 이자·배당·사업·기타소득은 100%, 근로·연금소득은 50%를 반영합니다. 여기에 건강보험료율 7.19%와 장기요양보험료를 곱하고, 보험료는 본인이 전액 부담합니다. 월 상한은 건강보험료 4,591,740원입니다.</p>
+        <p class="faq-q">Q. 피부양자 자격을 유지하려면 소득 기준은 얼마인가요?</p>
+        <p class="faq-a">배우자·직계존속·직계비속 등 피부양자는 사업·금융·연금·근로·기타소득을 모두 합한 연간 소득이 2,000만 원 이하여야 합니다. 사업소득은 따로 봅니다. 사업자등록이 있으면 사업소득이 0원이어야 하고, 사업자등록이 없으면 사업소득이 연 500만 원 이하일 때 사업소득이 없는 것으로 봅니다. 다만 주택임대소득이 있으면 사업자등록 여부와 관계없이 자격을 잃습니다. 장애인·국가유공자(보훈보상대상자) 상이자는 사업자등록과 관계없이 사업소득 연 500만 원까지 인정됩니다. 기혼자는 부부 모두 소득·재산요건을 충족해야 합니다.</p>
+        <p class="faq-q">Q. 피부양자 재산 기준(5.4억·9억)은 어떻게 보나요?</p>
+        <p class="faq-a">시세나 공시가격이 아니라 재산세 과세표준(토지·건축물·주택·선박·항공기)의 합계로 봅니다. 과세표준 합계가 5억 4,000만 원 이하이면 재산요건을 충족하고, 5억 4,000만 원을 초과해 9억 원 이하이면 연간 소득이 1,000만 원 이하여야 인정됩니다. 9억 원을 넘으면 소득과 관계없이 피부양자 자격을 잃습니다. 형제·자매는 재산세 과세표준 1억 8,000만 원 이하여야 하고, 미혼이면서 만 65세 이상·만 30세 미만·장애인·국가유공자 상이자 중 하나에 해당해야 합니다.</p>
+        <p class="faq-q">Q. 피부양자에서 탈락하면 보험료가 얼마나 되나요?</p>
+        <p class="faq-a">직장가입자의 피부양자 자격을 잃으면 지역가입자로 전환되어 본인이 건강보험료 전액을 냅니다. 지역가입자 건강보험료는 소득월액 × 7.19%(소득월액 28만 원 이하이면 하한 20,160원)에 재산세 과세표준(전월세 평가 포함)에서 1억 원을 공제한 금액을 60등급 점수표로 환산한 점수 × 211.5원을 더해 산정합니다. 자동차는 2024년 2월부터 보험료 부과 대상에서 빠졌습니다. 이 계산기의 지역가입자 전환 예상 보험료는 1인 세대·본인 소득·재산만 반영한 간이 시뮬레이션입니다.</p>
+        <p class="faq-q">Q. 2027년에 피부양자 기준이나 건강보험료율이 바뀌나요?</p>
+        <p class="faq-a">2026년 12월 21일 기준으로 2027년 피부양자 소득·재산 기준(소득 2,000만 원, 재산세 과세표준 5.4억·9억 원)을 바꾼다는 결정은 없습니다. 건강보험료율 7.19%와 지역가입자 점수당 211.5원도 동결됐고, 장기요양보험료율만 0.9994%(13.90%)로 인상됩니다. 다만 일용근로소득 보험료 반영, 피부양자 소득 기준 물가 연동 등은 국회·건정심에서 논의 중인 미확정 사안이라 시행 전 공단 안내를 확인하는 것이 좋습니다.</p>
+        <p class="faq-q">Q. 계산 결과가 실제 고지서와 다를 수 있나요?</p>
+        <p class="faq-a">이 계산기는 공단 고시와 시행령·시행규칙을 바탕으로 한 참고용 예상치입니다. 직장가입자 보험료는 2026년 12월 21일 기준 요율·상하한을 적용했고, 2027년 보수월액보험료 상·하한 고시는 아직 공표되지 않아 2026년 값을 그대로 적용했습니다. 실제 보험료는 정산(보수총액 신고), 소득·재산 자료 반영 시기(매년 11월), 세대 합산, 주택금융부채 공제, 경감·지원 여부에 따라 달라질 수 있습니다. 정확한 금액은 국민건강보험공단(1577-1000)에서 확인하세요.</p>
+      </div>
+
+      <div class="guide-grid" style="margin-top:18px">
+        <a class="card guide-card" href="../../guides/nhis-refund/index.html">
+          <div class="thumb"><img src="../../assets/img/nhis-refund-2026-summary-card.png?v=20261221c" alt="건강보험 환급금 조회·신청 방법 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">건강보험</span>
+            <h3>건강보험 환급금 조회·신청 방법 총정리 (2026)</h3>
+            <p>보험료 과오납·본인부담상한액 초과금·소멸시효 3년</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../salary-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026 월급 실수령액 &amp; 4대보험·소득세 계산기</h3>
+            <p>국민연금 4.75%·건강보험 3.595%·장기요양 0.9448%·고용보험 0.9%와 2026년 간이세액표로 월 실수령액 계산</p>
+            <span class="more">열어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../deposit-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026 예·적금 이자 &amp; 세후 실수령액 계산기</h3>
+            <p>이자·배당 등 금융소득 연 2,000만 원 기준 확인 · 단리·월복리·과세 4종 비교</p>
+            <span class="more">열어보기 →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong>Aidenblog 생활금융</strong>
+        <p>환급금·절세·숨은돈을 1분 만에 확인하는 생활 금융 도구함</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <a href="../../index.html">홈</a>
+        <a href="../../tools/yearend-settlement-calculator/index.html">연말정산 계산기</a>
+        <a href="../../tools/salary-calculator/index.html">실수령액 계산기</a>
+        <a href="../../tools/unemployment-calculator/index.html">실업급여 계산기</a>
+        <a href="../../tools/severance-calculator/index.html">퇴직금 계산기</a>
+        <a href="../../tools/deposit-calculator/index.html">예·적금 이자 계산기</a>
+        <a href="../../tools/loan-calculator/index.html">대출 이자 계산기</a>
+        <a href="../../tools/parental-leave-calculator/index.html">육아휴직 급여 계산기</a>
+        <a href="../../tools/jeonse-wolse-calculator/index.html">전월세 전환·비교 계산기</a>
+        <a href="../../tools/nhis-calculator/index.html">건강보험료·피부양자 계산기</a>
+        <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+        <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+        <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+        <a href="../../guides/kpass/index.html">교통비 환급</a>
+        <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+        <a href="../../guides/unemployment-benefit/index.html">실업급여 가이드</a>
+        <a href="../../guides/wolse-tax-credit/index.html">월세 세액공제 가이드</a>
+        <a href="../../guides/pension-irp-tax-credit/index.html">연금저축·IRP 가이드</a>
+        <a href="../../guides/cheongyak-tax-deduction/index.html">주택청약 소득공제 가이드</a>
+        <a href="../../guides/culture-fitness-deduction/index.html">문화비·헬스장 공제 가이드</a>
+        <a href="../../guides/hometown-donation/index.html">고향사랑기부제 가이드</a>
+        <a href="../../guides/earned-income-credit/index.html">근로·자녀장려금 가이드</a>
+        <a href="../../guides/jeonse-guarantee-fee/index.html">전세보증료 지원 가이드</a>
+        <a href="../../guides/parental-leave-benefit/index.html">육아휴직 급여 가이드</a>
+        <a href="../../guides/maternity-leave-benefit/index.html">출산전후휴가·육아기 단축 가이드</a>
+        <a href="../../guides/unclaimed-insurance/index.html">숨은 보험금·휴면예금 완벽 가이드</a>
+        <a href="../../guides/car-tax-prepay/index.html">자동차세 연납 가이드</a>
+      </nav>
+    </div>
+    <nav class="foot-legal" aria-label="사이트 정보">
+      <a href="../../about/index.html">소개</a>
+      <a href="../../privacy/index.html">개인정보처리방침</a>
+      <a href="../../terms/index.html">이용약관</a>
+      <a href="../../contact/index.html">문의</a>
+    </nav>
+    <p class="disclaimer">© 2026 Aidenblog. 이 사이트의 글과 계산기는 일반 정보 제공을 목적으로 하며 세무·법률·의료 자문이 아닙니다. 계산 결과는 2026년 12월 21일 기준 국민건강보험공단 고시·법령을 바탕으로 한 예상치이므로, 실제 보험료와 피부양자 자격은 국민건강보험공단(1577-1000) 고지서·안내와 다를 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/nhis-calculator.js?v=20261221a"></script>
+</body>
+</html>
