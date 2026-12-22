@@ -189,7 +189,7 @@
       }
       if (r.belowMin) {
         if (r.includedBelowMin) {
-          warn('included_below_min', '포괄시급 ' + fmtWon(r.hourly) + '은 최저임금 이상이지만, 주휴수당을 뺀 기본 시급이 ' + fmtWon(r.baseHourly) + '로 ' + r.year + '년 최저임금 ' + fmtWon(r.minWage) + ' 미만입니다. 주휴수당을 포함해도 기본 시급은 최저임금 이상이어야 합니다.');
+          warn('included_below_min', '포괄시급 ' + fmtWon(r.hourly) + '은 최저임금 이상이지만, 주휴수당을 뺀 기본 시급이 ' + fmtWon(r.baseHourly) + '으로 ' + r.year + '년 최저임금 ' + fmtWon(r.minWage) + ' 미만입니다. 주휴수당을 포함해도 기본 시급은 최저임금 이상이어야 합니다.');
         } else {
           warn('below_min', '입력한 시급 ' + fmtWon(r.baseHourly) + '이 ' + r.year + '년 최저임금 ' + fmtWon(r.minWage) + '보다 낮습니다. 최저임금 미달이므로 최저임금 이상으로 정산해야 합니다(최저임금법).');
         }
