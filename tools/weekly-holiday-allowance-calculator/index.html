@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026~2027 주휴수당 &amp; 연차수당 계산기 — 최저임금 10,320·10,700원·주 15시간·주휴 비례 계산·연차 15~25일·미사용 연차수당 | Aidenblog 생활금융</title>
+<meta name="description" content="2026년 최저임금 10,320원·2027년 10,700원 기준 주휴수당·연차수당 계산기. 시급과 1일 근로시간·주 근무일수(또는 주 소정근로시간)를 넣으면 4주 평균 15시간 이상·개근·7일째 근로관계 유지 요건을 판정해 주휴수당(주간·월 환산·연간), 주휴수당 포함 실질 시급, 월 예상 급여를 계산합니다. 월 통상임금과 계속근로기간(또는 미사용 잔여일수)을 넣으면 1일 통상임금(월 통상임금 ÷ 209 × 8)과 연차 15~25일·1년 미만 최대 11일 기준 예상 미사용 연차수당을 계산합니다. 5인 미만 경고·최저임금 미달 경고·월 통상임금별 비교표까지.">
+<meta name="keywords" content="주휴수당 계산기, 주휴수당 계산, 2026 주휴수당, 2027 주휴수당, 주휴수당 조건, 주휴수당 계산법, 2026 최저임금 10320, 2027 최저임금 10700, 최저임금 10320원, 최저임금 10700원, 알바 주휴수당, 주 15시간, 4주 평균 소정근로시간, 소정근로시간, 개근, 7일째 근로관계, 다음 주 근무 예정 폐지, 주휴수당 포함 실질 시급, 주휴수당 월 환산 4.345주, 월 예상 급여, 연간 주휴수당, 포괄시급, 시급에 주휴수당 포함, 주휴수당 최저임금 미달, 연차수당 계산기, 연차수당 계산, 연차수당 계산법, 연차유급휴가, 연차 15일, 연차 25일, 연차 11일, 1년 미만 연차, 계속근로기간 연차, 3년 이상 2년마다 1일, 통상임금, 209시간, 1일 통상임금, 월 통상임금 209, 미사용 연차수당, 잔여 연차, 연차수당 2026, 5인 미만 주휴수당, 5인 미만 연차, 5인 이상 사업장, 연차 사용촉진, 연차 소멸시효 3년, 퇴직 후 14일 금품청산, 임금체불 벌칙 강화 2026, 노동포털 임금체불 진정, 고용노동부 1350, 근로기준법 제55조, 근로기준법 제60조">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0e2a44">
+<link rel="canonical" href="https://aidenblog.github.io/tools/weekly-holiday-allowance-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aidenblog 생활금융">
+<meta property="og:title" content="2026~2027 주휴수당 &amp; 연차수당 계산기 — 최저임금 10,320·10,700원·주 15시간·주휴 비례 계산·연차 15~25일·미사용 연차수당">
+<meta property="og:description" content="시급·근무시간으로 주휴수당(주간·월 환산·연간)과 주휴수당 포함 실질 시급, 월 예상 급여를 계산하고, 월 통상임금·계속근로기간(또는 미사용 잔여일수)으로 1일 통상임금과 예상 미사용 연차수당을 계산합니다. 2026·2027 최저임금 기준·15시간 경계·5인 미만 경고까지.">
+<meta property="og:url" content="https://aidenblog.github.io/tools/weekly-holiday-allowance-calculator/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261221e">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026~2027 주휴수당 & 연차수당 계산기",
+  "url": "https://aidenblog.github.io/tools/weekly-holiday-allowance-calculator/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "2026년 최저임금 10,320원(월 2,156,880원)·2027년 최저임금 10,700원(월 2,236,300원) 기준으로 주휴수당과 미사용 연차수당을 계산하는 무료 웹 계산기. 시급·1일 근로시간·주 근무일수(또는 주 소정근로시간)를 넣으면 4주 평균 1주 소정근로시간 15시간 이상·소정근로일 개근·7일째 근로관계 유지 요건을 판정해 주휴수당(주간), 주휴수당 포함 실질 시급, 월 환산 주휴수당(×4.345주), 월 예상 급여(세전), 연간 주휴수당(×52주)을 계산하고 15·20·24·30·35·40시간별 비교표를 보여줍니다. 상시 5인 이상 여부, 월 통상임금(또는 시급×주 소정근로시간), 계속근로기간(또는 미사용 잔여일수)을 넣으면 시간급 통상임금(월 통상임금 ÷ 209), 1일 통상임금(월 통상임금 ÷ 209 × 8), 법정 예상 발생 연차(1년 미만 월 1일 최대 11일·1년 이상 15일·3년 이상 매 2년 +1일 최대 25일), 예상 미사용 연차수당을 계산하고 월 통상임금별 비교표를 보여줍니다.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "주휴수당은 어떤 조건일 때 받나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "근로기준법상 근로자로서 4주 동안을 평균하여 1주 소정근로시간이 15시간 이상이고, 1주간의 소정근로일을 개근하면 주휴수당이 발생합니다(근로기준법 제55조 제1항·제18조 제3항). 예전에 문제가 됐던 '다음 주 근무 예정' 요건은 고용노동부가 2021년 8월 4일 행정해석(임금근로시간과-1736)을 바꿔, 1주간 소정근로일을 개근했다면 8일째 근로가 예정되어 있지 않아도 발생한다고 안내합니다. 다만 1주간(연속된 7일) 근로관계는 유지되어야 하므로 7일째 되는 날까지 재직 중이어야 합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "알바 주 15시간 미만이면 주휴수당이 없나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네, 4주 동안을 평균하여 1주 소정근로시간이 15시간 미만이면 근로기준법 제55조(주휴일)·제60조(연차유급휴가)가 적용되지 않아 주휴수당과 연차가 발생하지 않습니다(제18조 제3항). 기준은 실제 근무시간이 아니라 근로계약에서 약속한 소정근로시간이며, 매주 시간이 달라지면 직전 4주를 역산해 평균으로 판단합니다. 딱 주 15시간이면 개근할 경우 주휴수당이 발생합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "주휴수당은 어떻게 계산하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "주 40시간 이상 근무하면 8시간 × 시급, 주 40시간 미만이면 (1주 소정근로시간 ÷ 40) × 8 × 시급입니다. 2026년 최저임금 10,320원 기준으로 주 15시간은 30,960원, 주 24시간은 49,536원, 주 40시간은 82,560원입니다. 2027년 최저임금 10,700원 기준으로는 주 15시간 32,100원, 주 24시간 51,360원, 주 40시간 85,600원입니다. 이 비례식은 대법원 2025년 8월 14일 선고 2022다291153 판결(1주 소정근로일이 5일 미만이면 5일로 나눠 산정)과 같은 값입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "5인 미만 사업장도 주휴수당·연차를 받을 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "주휴수당은 받을 수 있고 연차유급휴가는 법적으로 발생하지 않습니다. 근로기준법 시행령 별표 1(2026년 12월 8일 시행)에 5인 미만 사업장에도 제55조 제1항(주휴일)은 적용되지만 제60조(연차유급휴가)는 빠져 있습니다. 연차·연장·야간·휴일 가산수당(제56조)·주 52시간(제50조·제53조)·부당해고 구제신청(제28조)은 5인 이상 사업장에만 적용됩니다. 최저임금·퇴직금(1년 이상)·해고예고·4대보험은 5인 미만도 적용됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "연차는 며칠 발생하고 연차수당은 어떻게 계산하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "1년간 80% 이상 출근하면 15일, 1년 미만이거나 출근율 80% 미만이면 1개월 개근마다 1일(최대 11일)이 발생합니다. 3년 이상 계속 근로하면 최초 1년을 초과하는 매 2년마다 1일을 더해 최대 25일입니다(근로기준법 제60조). 연차수당은 1일 통상임금 × 미사용 일수이고, 1일 통상임금은 월 통상임금 ÷ 209 × 8입니다. 월 통상임금 300만 원이면 1일 114,833원으로 잔여 5일은 574,165원, 2026년 최저임금 기준(1일 82,560원) 11일은 908,160원입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "1년 미만 근로자와 퇴사자의 연차·주휴수당은 어떻게 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "1년 미만 근로자는 1개월 개근마다 1일의 연차가 생기고 최대 11일입니다. 연차는 근로를 마친 다음 날 발생하므로 입사 1년을 딱 채운 날 퇴사하면 15일은 생기지 않고 월차 최대 11일만 정산됩니다. 주휴수당은 7일째 되는 날까지 재직 중이어야 발생하므로, 월~금 개근 후 토요일 퇴직하면 그 주 주휴수당은 없고 일요일까지 재직하고 다음 주 월요일에 퇴직하면 발생합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "연차를 못 쓰고 회사를 그만두면 어떻게 받나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "연차는 발생일부터 1년간 쓰지 않으면 소멸하지만 사용자 귀책사유가 있으면 소멸하지 않습니다. 회사가 사전 촉구와 미사용 통보 등 연차 사용촉진(제61조)을 적법하게 하지 않았다면 미사용 연차수당을 청구할 수 있습니다. 퇴직자는 퇴직일부터 14일 이내에 임금·연차수당 등 모든 금품을 받아야 하며(제36조), 청구권 소멸시효는 3년입니다(제49조)." }
+    },
+    {
+      "@type": "Question",
+      "name": "시급에 주휴수당이 포함되어 있다고 하면 어떻게 확인하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "근로계약서·급여명세서에 주휴수당이 시급이나 월급에 포함되어 있는지 적혀 있는지 확인하고, 포함되어 있더라도 주휴수당을 뺀 기본 시급이 최저임금 이상이어야 합니다. 예를 들어 2026년 최저임금 10,320원을 주휴수당 포함 시급으로 주면 실제 기본 시급은 10,320원 ÷ 1.2 = 8,600원으로 최저임금 미달입니다. 주 40시간 기준 최저임금 이상이 되려면 포함 시급이 10,320원 × 1.2 = 12,384원(2027년 10,700원 × 1.2 = 12,840원) 이상이어야 합니다. 이 계산기의 '주휴수당 포함(포괄시급)' 체크로 기본 시급과 최저임금 미달 여부를 바로 확인할 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "임금체불 진정은 어디서 어떻게 하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "고용노동부 노동포털(labor.moel.go.kr) → 민원신청·조회 → 민원신청 → 근로기준 분야에서 '진정서(임금체불, 기타 근로기준 분야)'를 온라인으로 제출하거나, 사업장 소재지 관할 고용노동관서 고객지원실을 방문·우편·팩스로 접수합니다. 담당 노동감독관이 조사하며 처리기간은 토요일·공휴일을 제외한 25일이고 2회 연장될 수 있습니다. 법 위반이 확인되면 시정지시가 내려지고, 이행하지 않으면 형사입건·수사 후 검찰에 송치됩니다. 2026년 10월 8일부터 임금·수당 체불의 법정형은 5년 이하 징역 또는 5천만 원 이하 벌금(공소시효 7년)으로 강화됐습니다. 상담은 고용노동부 1350입니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Aidenblog 생활금융 홈">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Aidenblog 생활금융<small>환급금·절세·숨은돈 도구함</small></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../../index.html">홈</a>
+      <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+      <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+      <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+      <a href="../../guides/kpass/index.html">교통비 환급</a>
+      <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+      <a href="../../guides/wolse-tax-credit/index.html">월세 공제</a>
+      <a href="../../guides/pension-irp-tax-credit/index.html">연금·IRP</a>
+      <a href="../salary-calculator/index.html">실수령액 계산기</a>
+      <a href="../yearend-settlement-calculator/index.html">연말정산 계산기</a>
+      <a class="nav-cta" href="./index.html" aria-current="page">주휴·연차 계산기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="tool-hero">
+    <div class="wrap">
+      <p class="breadcrumb" style="padding-top:0"><a href="../../index.html">홈</a><span>›</span>도구<span>›</span>주휴수당 &amp; 연차수당 계산기</p>
+      <h1>2026~2027 주휴수당 &amp; 연차수당 계산기</h1>
+      <p>시급과 근무시간을 넣으면 <strong>2026년 최저임금 10,320원·2027년 10,700원</strong> 기준으로 <strong>4주 평균 1주 소정근로시간 15시간 이상·소정근로일 개근·7일째 근로관계 유지</strong> 요건을 판정해 <strong>주휴수당(주간·월 환산·연간)</strong>과 <strong>주휴수당 포함 실질 시급</strong>, <strong>월 예상 급여(세전)</strong>를 계산합니다. 월 통상임금과 계속근로기간(또는 미사용 잔여일수)을 넣으면 <strong>1일 통상임금(월 통상임금 ÷ 209 × 8)</strong>과 <strong>예상 미사용 연차수당</strong>을 계산합니다. 입력한 값은 서버로 전송되지 않고 이 브라우저에서만 계산됩니다.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="tool-tabs" role="tablist" aria-label="계산기 기능 선택">
+      <button type="button" class="tool-tab active" id="tabBtnWeekly" role="tab" aria-selected="true" aria-controls="panelWeekly" data-tab="weekly">① 알바·시급제 주휴수당 &amp; 월 예상 급여</button>
+      <button type="button" class="tool-tab" id="tabBtnAnnual" role="tab" aria-selected="false" aria-controls="panelAnnual" data-tab="annual">② 직장인 연차휴가 &amp; 미사용 연차수당</button>
+    </div>
+
+    <!-- ===================== 탭 1: 주휴수당 ===================== -->
+    <div class="tool-panel" id="panelWeekly" role="tabpanel" aria-labelledby="tabBtnWeekly">
+      <div class="calc-layout">
+        <!-- 입력 폼 -->
+        <form class="calc-form" id="weeklyForm" novalidate>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+            <button type="button" class="link-btn" id="exampleBtn">예시값으로 채워보기</button>
+            <span style="color:#cbd5e1">·</span>
+            <button type="button" class="link-btn" id="resetBtn">입력 초기화</button>
+          </div>
+
+          <fieldset class="fieldset">
+            <legend>1. 적용 연도와 시급</legend>
+            <p class="fs-note">주휴수당은 시급을 기준으로 계산하므로 <strong>적용 연도의 최저임금</strong>을 먼저 확인하세요. 최저임금은 업종 구분 없이 모든 사업장에 적용됩니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <span class="field-label">적용 연도 (최저임금 기준)</span>
+                <div class="mode-toggle wrap" role="group" aria-label="적용 연도">
+                  <button type="button" class="mode-btn year-btn active" data-year="2026" aria-pressed="true">2026년 (10,320원)</button>
+                  <button type="button" class="mode-btn year-btn" data-year="2027" aria-pressed="false">2027년 (10,700원)</button>
+                </div>
+                <span class="hint" id="yearHint">2026년 최저임금: 시간급 10,320원 · 일급(8시간) 82,560원 · 월 환산(209시간) 2,156,880원 (고용노동부고시 제2025-47호)</span>
+              </div>
+              <div class="field full">
+                <label for="hourly">시급</label>
+                <div class="input-wrap">
+                  <input type="number" id="hourly" name="hourly" inputmode="numeric" min="0" step="10" value="10320" placeholder="예: 10320">
+                  <span class="unit">원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn wage-preset" id="minWagePreset" data-wage="min">최저임금 10,320원</button>
+                  <button type="button" class="preset-btn wage-preset" data-wage="11000">11,000원</button>
+                  <button type="button" class="preset-btn wage-preset" data-wage="12000">12,000원</button>
+                  <button type="button" class="preset-btn wage-preset" data-wage="15000">15,000원</button>
+                </div>
+                <span class="hint">근로계약서에 적힌 시간급입니다. 2026년 최저임금은 10,320원, 2027년 최저임금은 10,700원(3.7% 인상)입니다.</span>
+              </div>
+              <div class="field full">
+                <label class="check-row" for="wageIncluded">
+                  <input type="checkbox" id="wageIncluded" name="wageIncluded">
+                  <span><strong>시급에 주휴수당이 포함되어 있음(포괄시급)</strong> — 회사가 "시급에 주휴수당을 포함해 지급한다"고 하면 체크하세요. 입력한 시급에서 주휴수당을 빼고 <strong>기본 시급</strong>을 환산하며, 기본 시급이 최저임금에 미달하면 경고를 표시합니다.</span>
+                </label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>2. 근로시간</legend>
+            <p class="fs-note">기준은 실제 근무시간이 아니라 근로계약에서 일하기로 약속한 <strong>소정근로시간</strong>입니다. 매주 시간이 달라지면 4주 평균으로 판단합니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <span class="field-label">근로시간 입력 방식</span>
+                <div class="mode-toggle wrap" role="group" aria-label="근로시간 입력 방식">
+                  <button type="button" class="mode-btn workmode-btn active" data-wmode="days" aria-pressed="true">1일 근로시간 × 주 근무일수</button>
+                  <button type="button" class="mode-btn workmode-btn" data-wmode="weekly" aria-pressed="false">주 소정근로시간 직접 입력</button>
+                </div>
+              </div>
+            </div>
+            <div class="field full" id="daysFields" style="margin-top:12px">
+              <div class="field-grid">
+                <div class="field">
+                  <label for="dailyHours">1일 근로시간</label>
+                  <div class="input-wrap">
+                    <input type="number" id="dailyHours" name="dailyHours" inputmode="decimal" min="0" max="24" step="0.5" placeholder="예: 8">
+                    <span class="unit">시간</span>
+                  </div>
+                  <div class="preset-row" style="margin-top:4px">
+                    <span class="preset-label">빠른 선택</span>
+                    <button type="button" class="preset-btn daily-preset" data-val="4">4시간</button>
+                    <button type="button" class="preset-btn daily-preset" data-val="5">5시간</button>
+                    <button type="button" class="preset-btn daily-preset" data-val="6">6시간</button>
+                    <button type="button" class="preset-btn daily-preset" data-val="8">8시간</button>
+                  </div>
+                  <span class="hint">하루 약속한 근로시간(휴게시간 제외).</span>
+                </div>
+                <div class="field">
+                  <label for="weeklyDays">주 근무일수</label>
+                  <div class="input-wrap">
+                    <input type="number" id="weeklyDays" name="weeklyDays" inputmode="numeric" min="0" max="7" step="1" placeholder="예: 5">
+                    <span class="unit">일</span>
+                  </div>
+                  <div class="preset-row" style="margin-top:4px">
+                    <span class="preset-label">빠른 선택</span>
+                    <button type="button" class="preset-btn days-preset" data-val="2">2일</button>
+                    <button type="button" class="preset-btn days-preset" data-val="3">3일</button>
+                    <button type="button" class="preset-btn days-preset" data-val="4">4일</button>
+                    <button type="button" class="preset-btn days-preset" data-val="5">5일</button>
+                  </div>
+                  <span class="hint">일주일에 일하기로 정한 날 수(최대 7일).</span>
+                </div>
+              </div>
+            </div>
+            <div class="field full" id="weeklyField" hidden>
+              <label for="weeklyHours">1주 소정근로시간</label>
+              <div class="input-wrap">
+                <input type="number" id="weeklyHours" name="weeklyHours" inputmode="decimal" min="0" max="168" step="0.5" placeholder="예: 24">
+                <span class="unit">시간</span>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn weekly-preset" data-val="15">15시간</button>
+                <button type="button" class="preset-btn weekly-preset" data-val="20">20시간</button>
+                <button type="button" class="preset-btn weekly-preset" data-val="24">24시간</button>
+                <button type="button" class="preset-btn weekly-preset" data-val="30">30시간</button>
+                <button type="button" class="preset-btn weekly-preset" data-val="40">40시간</button>
+              </div>
+              <span class="hint">1주 동안 일하기로 약속한 총 시간. 주 40시간을 넘으면 주휴수당은 8시간 기준으로 계산합니다.</span>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>3. 주휴수당 발생 요건</legend>
+            <p class="fs-note">근로기준법 제55조 제1항·제18조 제3항. <strong>상시 5인 미만 사업장에도 주휴수당은 적용</strong>됩니다(시행령 별표 1, 2026.12.8. 시행).</p>
+            <div class="field-grid">
+              <div class="field full">
+                <label class="check-row" for="attended">
+                  <input type="checkbox" id="attended" name="attended" checked>
+                  <span><strong>1주간 소정근로일 개근</strong> — 약속한 근무일에 결근하지 않았습니다. 지각·조퇴, 법정휴가·법정휴일·약정휴일은 결근으로 보지 않습니다.</span>
+                </label>
+              </div>
+              <div class="field full">
+                <label class="check-row" for="employed7">
+                  <input type="checkbox" id="employed7" name="employed7" checked>
+                  <span><strong>7일째 되는 날까지 근로관계 유지</strong> — 1주간(연속된 7일) 재직 중이어야 발생합니다. 월~금 개근 후 토요일 퇴직은 미발생, 일요일(주휴일)까지 재직 후 월요일 퇴직은 발생. <strong>다음 주 근무 예정</strong>은 2021.8.4. 행정해석으로 요건에서 빠졌습니다.</span>
+                </label>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+
+        <!-- 결과 -->
+        <section class="calc-result" aria-label="주휴수당 계산 결과">
+          <div class="result-main" aria-live="polite">
+            <div class="label">주휴수당 (주간)</div>
+            <div class="amount" id="resAmount">—</div>
+            <span class="res-badge cap" id="resBadge" style="display:none"></span>
+            <span class="res-badge floor" id="resBadge2" style="display:none"></span>
+            <div class="sub" id="resSub" style="margin-top:6px">시급과 1일 근무시간·주 근무일수(또는 주 소정근로시간)를 입력하면 주휴수당과 월 예상 급여를 바로 계산합니다.</div>
+            <div class="result-refund" id="refundBox" style="display:none"></div>
+          </div>
+
+          <div class="result-stats">
+            <div class="stat"><div class="k">주 소정근로시간</div><div class="v" id="statWeeklyHours">—</div></div>
+            <div class="stat"><div class="k">주휴시간</div><div class="v" id="statHolidayHours">—</div></div>
+            <div class="stat"><div class="k">주휴수당 (주간)</div><div class="v" id="statWeekly">—</div></div>
+            <div class="stat"><div class="k">주휴수당 포함 실질 시급</div><div class="v" id="statEffective">—</div></div>
+            <div class="stat"><div class="k">월 환산 주휴수당 (×4.345주)</div><div class="v" id="statMonthlyHoliday">—</div></div>
+            <div class="stat"><div class="k">월 기본급 (소정근로)</div><div class="v" id="statMonthlyBase">—</div></div>
+            <div class="stat"><div class="k">월 예상 급여 (세전, 기본급+주휴)</div><div class="v" id="statMonthlyTotal">—</div></div>
+            <div class="stat"><div class="k">연간 주휴수당 (×52주)</div><div class="v" id="statAnnual">—</div></div>
+          </div>
+
+          <div class="warnings" id="warnings" aria-live="polite"></div>
+
+          <div class="breakdown">
+            <h3>계산 상세 내역</h3>
+            <table>
+              <tbody id="breakdownBody"></tbody>
+            </table>
+          </div>
+
+          <div class="breakdown">
+            <h3>주 소정근로시간별 비교 — 15 · 20 · 24 · 30 · 35 · 40시간</h3>
+            <div class="compare-wrap">
+              <table class="compare-table loan-compare">
+                <thead>
+                  <tr><th>주 소정근로시간</th><th>주휴시간</th><th>주휴수당<br>(주간)</th><th>월 환산<br>(×4.345주)</th><th>주휴수당 포함<br>실질 시급</th></tr>
+                </thead>
+                <tbody id="scenarioBody"></tbody>
+              </table>
+            </div>
+            <p class="compare-note" id="scenarioNote"></p>
+          </div>
+
+          <div class="calc-notes">
+            <strong>이 계산기의 가정 (2026년 12월 22일 기준)</strong>
+            <ul>
+              <li><strong>최저임금</strong> — 2026년 시간급 10,320원(일급 82,560원·월 환산 2,156,880원, 고용노동부고시 제2025-47호) / 2027년 시간급 10,700원(일급 85,600원·월 환산 2,236,300원, 고용노동부고시 제2026-60호, 3.7% 인상). 월 환산은 주 40시간+주휴 8시간 기준 209시간입니다.</li>
+              <li><strong>주휴수당 요건(근로기준법 제55조 제1항·제18조 제3항)</strong> — 근로자, 4주 평균 1주 소정근로시간 15시간 이상, 1주간 소정근로일 개근, 7일째 되는 날까지 근로관계 유지. 고용노동부 행정해석(2021.8.4. 임금근로시간과-1736)으로 '다음 주 근무 예정' 요건은 폐지됐습니다. 5인 미만 사업장도 적용됩니다(시행령 별표 1, 2026.12.8. 시행).</li>
+              <li><strong>주휴수당·주휴시간</strong> — 주 40시간 이상은 8시간 × 시급, 주 40시간 미만은 (1주 소정근로시간 ÷ 40) × 8 × 시급. 주휴시간 = min(1주 소정근로시간, 40) ÷ 40 × 8. 대법원 2025.8.14. 선고 2022다291153(1주 소정근로일 5일 미만은 5일로 나눠 산정)과 같은 값입니다.</li>
+              <li><strong>월·연 환산</strong> — 월 환산 주휴수당 = 주휴수당 × 4.345주(10원 단위 반올림), 월 기본급 = 주 소정근로 임금 × 4.345주(10원 단위 반올림), 월 예상 급여(세전) = 월 기본급 + 월 환산 주휴수당, 연간 주휴수당 = 주휴수당 × 52주. 세금·4대보험 공제 전 금액입니다.</li>
+              <li><strong>주휴수당 포함 실질 시급</strong> — (주 소정근로 임금 + 주휴수당) ÷ 주 소정근로시간(원 미만 반올림). 주 40시간 이하에서는 시급 × 1.2와 같습니다.</li>
+              <li><strong>포괄시급</strong> — 시급에 주휴수당이 포함된 경우 기본 시급 = 포괄시급 × 주 소정근로시간 ÷ (주 소정근로시간 + 주휴시간)(원 미만 반올림). 기본 시급이 최저임금에 미달하면 경고합니다. 월급제 근로자는 월급에 주휴수당이 이미 포함되어 있으므로 별도 가산하지 않고, 월급이 연도별 최저임금 월 환산액(2,156,880원 / 2,236,300원) 이상인지 확인해야 합니다.</li>
+              <li><strong>주 40시간 초과</strong> — 주휴수당은 40시간 기준 8시간 × 시급으로 계산하며, 40시간 초과분은 연장근로 가산수당(50%, 제56조)이 별도로 붙습니다. 가산수당은 이 계산기에 반영하지 않았습니다.</li>
+              <li><strong>미반영</strong> — 취업규칙·근로계약의 별도 약정, 주휴일을 특정 요일이 아닌 경우의 일할 계산, 중간 입·퇴사 주의 일할 계산, 포괄임금제 약정의 적법성, 연장·야간·휴일 가산수당, 소득세·4대보험료 공제, 퇴직금 산정.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ===================== 탭 2: 연차수당 ===================== -->
+    <div class="tool-panel" id="panelAnnual" role="tabpanel" aria-labelledby="tabBtnAnnual" hidden>
+      <div class="calc-layout">
+        <!-- 입력 폼 -->
+        <form class="calc-form" id="annualForm" novalidate>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+            <button type="button" class="link-btn" id="leaveExampleBtn">예시값으로 채워보기</button>
+            <span style="color:#cbd5e1">·</span>
+            <button type="button" class="link-btn" id="leaveResetBtn">입력 초기화</button>
+          </div>
+
+          <fieldset class="fieldset">
+            <legend>1. 사업장 규모와 통상임금</legend>
+            <p class="fs-note">연차유급휴가(근로기준법 제60조)는 <strong>상시 5인 이상 사업장</strong>에만 적용됩니다. 통상임금은 월 통상임금 또는 시급·주 소정근로시간으로 입력할 수 있습니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <label class="check-row" for="fivePlus">
+                  <input type="checkbox" id="fivePlus" name="fivePlus" checked>
+                  <span><strong>상시근로자 5인 이상 사업장</strong> — 체크를 풀면 연차유급휴가 미적용(5인 미만)으로 계산해 경고를 표시합니다. 5인 미만도 주휴수당은 적용됩니다.</span>
+                </label>
+              </div>
+              <div class="field full">
+                <span class="field-label">통상임금 입력 방식</span>
+                <div class="mode-toggle wrap" role="group" aria-label="통상임금 입력 방식">
+                  <button type="button" class="mode-btn wagemode-btn active" data-wmode="monthly" aria-pressed="true">월 통상임금 입력</button>
+                  <button type="button" class="mode-btn wagemode-btn" data-wmode="hourly" aria-pressed="false">시급 + 주 소정근로시간</button>
+                </div>
+              </div>
+            </div>
+            <div class="field full" id="monthlyWageField" style="margin-top:12px">
+              <label for="monthlyWage">월 통상임금</label>
+              <div class="input-wrap">
+                <input type="number" id="monthlyWage" name="monthlyWage" inputmode="numeric" min="0" step="10000" placeholder="예: 3000000">
+                <span class="unit">원</span>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn monthly-preset" data-val="2156880">2026 최저 2,156,880원</button>
+                <button type="button" class="preset-btn monthly-preset" data-val="2236300">2027 최저 2,236,300원</button>
+                <button type="button" class="preset-btn monthly-preset" data-val="2500000">250만원</button>
+                <button type="button" class="preset-btn monthly-preset" data-val="3000000">300만원</button>
+                <button type="button" class="preset-btn monthly-preset" data-val="4000000">400만원</button>
+                <button type="button" class="preset-btn monthly-preset" data-val="5000000">500만원</button>
+              </div>
+              <span class="hint">기본급과 매월 고정적으로 지급하는 직무·직책·가족수당·식대 등이 포함된 통상임금입니다. 성과급·실비 변상·연장근로수당 등은 빠집니다.</span>
+            </div>
+            <div class="field full" id="hourlyFields" hidden style="margin-top:12px">
+              <div class="field-grid">
+                <div class="field">
+                  <label for="leaveHourly">시급</label>
+                  <div class="input-wrap">
+                    <input type="number" id="leaveHourly" name="leaveHourly" inputmode="numeric" min="0" step="10" placeholder="예: 10320">
+                    <span class="unit">원</span>
+                  </div>
+                  <span class="hint">2026년 최저임금 10,320원 · 2027년 10,700원.</span>
+                </div>
+                <div class="field">
+                  <label for="leaveWeeklyHours">주 소정근로시간</label>
+                  <div class="input-wrap">
+                    <input type="number" id="leaveWeeklyHours" name="leaveWeeklyHours" inputmode="decimal" min="0" max="52" step="1" placeholder="예: 40">
+                    <span class="unit">시간</span>
+                  </div>
+                  <span class="hint">주 40시간이면 월 소정근로 209시간입니다. 시급 모드는 월 통상임금 = 시급 × 209 × 주 소정근로시간 ÷ 40으로 환산합니다.</span>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>2. 계속근로기간 또는 미사용 잔여일수</legend>
+            <p class="fs-note">근속기간으로 <strong>법정 연차 발생 일수</strong>를 자동 계산하거나, 이미 알고 있는 <strong>미사용 잔여일수</strong>를 직접 입력할 수 있습니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <span class="field-label">계산 방식</span>
+                <div class="mode-toggle wrap" role="group" aria-label="연차 계산 방식">
+                  <button type="button" class="mode-btn leavemode-btn active" data-lmode="tenure" aria-pressed="true">계속근로기간으로 발생 연차 계산</button>
+                  <button type="button" class="mode-btn leavemode-btn" data-lmode="days" aria-pressed="false">미사용 잔여일수 직접 입력</button>
+                </div>
+              </div>
+            </div>
+            <div class="field full" id="tenureFields" style="margin-top:12px">
+              <div class="field-grid">
+                <div class="field">
+                  <label for="years">계속근로기간 — 년</label>
+                  <div class="input-wrap">
+                    <input type="number" id="years" name="years" inputmode="numeric" min="0" max="50" step="1" placeholder="예: 3">
+                    <span class="unit">년</span>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="months">계속근로기간 — 개월</label>
+                  <div class="input-wrap">
+                    <input type="number" id="months" name="months" inputmode="numeric" min="0" max="11" step="1" placeholder="예: 0">
+                    <span class="unit">개월</span>
+                  </div>
+                </div>
+              </div>
+              <span class="hint">1년 미만은 1개월 개근마다 1일(최대 11일), 1년 이상은 15일, 3년 이상은 최초 1년을 초과하는 매 2년마다 1일 가산(최대 25일)입니다. 1년간 출근율 80% 이상을 가정하고, 발생 연차 전액을 미사용한 것으로 계산합니다.</span>
+            </div>
+            <div class="field full" id="directDaysField" hidden style="margin-top:12px">
+              <label for="remainingDays">미사용 잔여일수</label>
+              <div class="input-wrap">
+                <input type="number" id="remainingDays" name="remainingDays" inputmode="decimal" min="0" step="0.5" placeholder="예: 5">
+                <span class="unit">일</span>
+              </div>
+              <span class="hint">회사에서 통보받은 미사용 연차일수(반차 0.5일 포함)를 그대로 입력하세요. 최대 25일까지가 법정 연차 상한입니다.</span>
+            </div>
+          </fieldset>
+        </form>
+
+        <!-- 결과 -->
+        <section class="calc-result" aria-label="연차수당 계산 결과">
+          <div class="result-main" aria-live="polite">
+            <div class="label">예상 미사용 연차수당</div>
+            <div class="amount" id="leaveAmount">—</div>
+            <span class="res-badge cap" id="leaveBadge" style="display:none"></span>
+            <span class="res-badge floor" id="leaveBadge2" style="display:none"></span>
+            <div class="sub" id="leaveSub" style="margin-top:6px">통상임금과 계속근로기간(또는 미사용 잔여일수)을 입력하면 1일 통상임금과 예상 미사용 연차수당을 바로 계산합니다.</div>
+            <div class="result-refund" id="leaveBox" style="display:none"></div>
+          </div>
+
+          <div class="result-stats">
+            <div class="stat"><div class="k">1일 통상임금</div><div class="v" id="lStatDaily">—</div></div>
+            <div class="stat"><div class="k">시간급 통상임금 (÷209)</div><div class="v" id="lStatHourly">—</div></div>
+            <div class="stat"><div class="k">적용 월 통상임금</div><div class="v" id="lStatMonthly">—</div></div>
+            <div class="stat"><div class="k">계속근로기간</div><div class="v" id="lStatTenure">—</div></div>
+            <div class="stat"><div class="k">법정 예상 발생 연차 (참고)</div><div class="v" id="lStatAccrued">—</div></div>
+            <div class="stat"><div class="k">미사용 잔여일수</div><div class="v" id="lStatRemaining">—</div></div>
+            <div class="stat"><div class="k">예상 미사용 연차수당</div><div class="v" id="lStatPay">—</div></div>
+            <div class="stat"><div class="k">연차 적용 여부</div><div class="v" id="lStatApplied">—</div></div>
+          </div>
+
+          <div class="warnings" id="leaveWarnings" aria-live="polite"></div>
+
+          <div class="breakdown">
+            <h3>계산 상세 내역</h3>
+            <table>
+              <tbody id="leaveBreakdownBody"></tbody>
+            </table>
+          </div>
+
+          <div class="breakdown">
+            <h3>월 통상임금별 비교 — 2026·2027 최저임금 · 250만 · 300만 · 400만 · 500만</h3>
+            <div class="compare-wrap">
+              <table class="compare-table loan-compare">
+                <thead>
+                  <tr><th>월 통상임금</th><th>시간급<br>(÷209)</th><th>1일 통상임금<br>(×8)</th><th>잔여 5일</th><th>잔여 11일</th><th>잔여 15일</th></tr>
+                </thead>
+                <tbody id="leaveScenarioBody"></tbody>
+              </table>
+            </div>
+            <p class="compare-note" id="leaveScenarioNote"></p>
+          </div>
+
+          <div class="calc-notes">
+            <strong>이 계산기의 가정 (2026년 12월 22일 기준)</strong>
+            <ul>
+              <li><strong>적용 대상(근로기준법 제60조·제11조·시행령 별표 1)</strong> — 상시 5인 이상 사업장, 4주 평균 1주 소정근로시간 15시간 이상 근로자. 5인 미만 사업장은 연차유급휴가가 법적으로 적용되지 않으며(취업규칙·근로계약 약정은 약정에 따름), 주휴수당은 5인 미만도 적용됩니다.</li>
+              <li><strong>법정 연차 발생 일수</strong> — 1년 미만: 1개월 개근마다 1일(최대 11일) / 1년 이상: 1년간 출근율 80% 이상 가정 시 15일 / 3년 이상: 최초 1년을 초과하는 계속근로연수 매 2년마다 1일 가산, 21년 이상 25일 상한. 1년 이상은 80% 출근율을 충족하는 것으로 가정했습니다.</li>
+              <li><strong>통상임금 환산</strong> — 시간급 통상임금 = 월 통상임금 ÷ 209(원 미만 반올림), 1일 통상임금 = 월 통상임금 ÷ 209 × 8(원 미만 반올림). 209시간은 주 40시간+유급 주휴 8시간을 합한 48시간 × 1년 평균 주 수(365÷7) ÷ 12를 반올림한 월 평균 소정근로시간입니다(시행령 제6조).</li>
+              <li><strong>시급 모드</strong> — 월 통상임금 = 시급 × 209시간 × 주 소정근로시간 ÷ 40(원 미만 반올림). 예: 시급 10,320원·주 24시간 → 월 1,294,128원, 1일 통상임금 49,536원.</li>
+              <li><strong>예상 미사용 연차수당</strong> — 1일 통상임금 × 미사용 잔여일수(원 미만 반올림). 근속기간 모드는 발생 연차 전액을 미사용한 것으로 가정합니다.</li>
+              <li><strong>권리 구제</strong> — 연차수당 청구권 소멸시효 3년(근로기준법 제49조), 퇴직자는 퇴직일부터 14일 이내 금품청산(제36조), 임금·수당 체불 벌칙은 2026.10.8.부터 5년 이하 징역 또는 5천만 원 이하 벌금(제107조 제1항, 공소시효 7년), 퇴직금 체불은 2026.9.18.부터 같은 수준(근로자퇴직급여 보장법 제43조).</li>
+              <li><strong>미반영</strong> — 회계연도 기준 연차 부여·정산, 연차 사용촉진(제61조) 적법 여부, 출근율 80% 미달, 육아기·임신기 근로시간 단축 등 출근으로 보는 기간(제60조 제6항), 통상임금 범위 다툼(정기상여금 등), 소득세·4대보험료 공제, 퇴직금·연차수당의 평균임금 포함 여부.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <aside class="ad-slot" aria-label="광고 영역">광고·제휴 링크 영역 (추후 애드센스 배치 예정)</aside>
+
+    <section class="section content-note">
+      <div class="section-head">
+        <h2>주휴수당·연차수당, 얼마 받아야 할까</h2>
+        <p>2026 최저임금 10,320원 · 2027년 10,700원 · 주 15시간 이상 · 개근 · 7일째 근로관계 · 5인 미만 차이 · 연차 15~25일 · 통상임금 209시간 · 임금체불 진정</p>
+      </div>
+      <div class="article-body">
+        <p>아르바이트를 하거나 직장에 다니면서 급여명세서를 받아 보면 <strong>주휴수당</strong>과 <strong>연차수당</strong>이라는 항목이 보인다. 이름은 익숙한데 내가 받을 수 있는지, 얼마인지, 회사가 안 주면 어떻게 해야 하는지 헷갈리는 사람이 많다. 주휴수당은 근로기준법 제55조 제1항이 정한 유급 주휴일을 돈으로 받는 것이고, 연차수당은 쓰지 못한 연차유급휴가를 돈으로 정산받는 것이다.</p>
+        <p>2026년 최저임금은 시간급 <strong>10,320원</strong>(일급 82,560원·월 환산 2,156,880원)이고, 2027년 최저임금은 시간급 <strong>10,700원</strong>(일급 85,600원·월 환산 2,236,300원, 3.7% 인상)으로 확정 고시됐다. 시급이 오르면 주휴수당과 연차수당 계산 기준도 함께 오른다. 이 계산기에서는 시급과 근무시간을 넣어 <strong>주휴수당(주간·월 환산·연간)</strong>과 <strong>주휴수당 포함 실질 시급</strong>, <strong>월 예상 급여</strong>를 바로 확인하고, 월 통상임금과 계속근로기간(또는 미사용 잔여일수)을 넣어 <strong>1일 통상임금</strong>과 <strong>예상 미사용 연차수당</strong>을 계산할 수 있다.</p>
+
+        <h2>1. 2026~2027 주휴수당·연차수당 핵심 요약</h2>
+        <div class="info-box">
+          <h3>주휴수당 계산 4단계</h3>
+          <ul>
+            <li><b>① 요건 확인</b> — 4주 평균 1주 소정근로시간 <b>15시간 이상</b> · 1주간 소정근로일 <b>개근</b> · <b>7일째</b>까지 근로관계 유지 (5인 미만도 적용)</li>
+            <li><b>② 주휴시간</b> — 주 40시간 이상 <b>8시간</b> / 주 40시간 미만 <b>(1주 소정근로시간 ÷ 40) × 8</b></li>
+            <li><b>③ 주휴수당</b> — 주휴시간 × 시급 (예: 2026년 주 24시간 → 4.8시간 × 10,320원 = <b>49,536원</b>)</li>
+            <li><b>④ 월·연 환산</b> — 월 <b>× 4.345주</b>, 연 <b>× 52주</b>, 실질 시급 = (주 소정근로 임금 + 주휴수당) ÷ 주 소정근로시간</li>
+          </ul>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>구분</th><th>2026년</th><th>2027년</th><th>차이</th></tr></thead>
+            <tbody>
+              <tr><td>시간급 최저임금</td><td><strong>10,320원</strong></td><td><strong>10,700원</strong></td><td>+380원(3.7%)</td></tr>
+              <tr><td>일급(8시간)</td><td>82,560원</td><td>85,600원</td><td>+3,040원</td></tr>
+              <tr><td>월 환산(209시간)</td><td>2,156,880원</td><td>2,236,300원</td><td>+79,420원</td></tr>
+              <tr><td>주휴수당 포함 실질 시급(40시간 이하)</td><td>12,384원(×1.2)</td><td>12,840원(×1.2)</td><td>+456원</td></tr>
+              <tr><td>고시·적용 기간</td><td>고용노동부고시 제2025-47호<br>2026.1.1.~12.31.</td><td>고용노동부고시 제2026-60호<br>2027.1.1.~12.31.</td><td>업종 구분 없이 모든 사업장</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tip">2027년 최저임금 10,700원은 최저임금위원회가 2026년 7월 14일 의결하고 고용노동부가 2026년 8월 5일 고시했다. 월 환산액 2,236,300원은 주 40시간 근무자의 월 소정근로시간 209시간(주 40시간 + 유급 주휴 8시간)을 기준으로 한 금액이다.</p>
+
+        <h2>2. 주휴수당 발생 조건 — 15시간·개근·7일째 근로관계 유지</h2>
+        <p>주휴수당은 사용자가 1주에 평균 1회 이상의 유급휴일을 주도록 한 근로기준법 제55조 제1항에서 나온다. 실제로 돈을 받으려면 세 가지를 확인해야 한다. 첫째, 근로기준법상 근로자여야 한다(아르바이트·계약직·단시간 근로자 모두 포함). 둘째, 4주 동안을 평균하여 1주 동안의 소정근로시간이 <strong>15시간 이상</strong>이어야 한다(근로기준법 제18조 제3항). 셋째, 1주간의 소정근로일을 <strong>개근</strong>해야 한다.</p>
+        <p>여기서 소정근로시간은 실제로 일한 시간이 아니라 근로계약에서 일하기로 약속한 시간이다. 편의점 계약이 주 2일·하루 7시간(14시간)인데 대타로 하루 더 들어가 15시간을 넘겼다면, 4주 평균 소정근로시간은 여전히 14시간이라 주휴수당이 아니라 연장근로수당으로 계산한다. 근무시간이 매주 달라지는 경우에는 직전 4주간의 소정근로시간을 평균한다.</p>
+        <p>개근은 소정근로일에 결근하지 않은 것을 말한다. 지각이나 조퇴는 결근이 아니고, 법정휴가·법정휴일·약정휴일도 결근으로 보지 않는다. 다만 근로제공 의무가 있는 날 임의로 쉬었다면 결근이다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>요건</th><th>내용</th><th>근거·해석</th></tr></thead>
+            <tbody>
+              <tr><td>1. 근로자</td><td>아르바이트·계약직·단시간 근로자 포함</td><td>근로기준법 제2조</td></tr>
+              <tr><td>2. 4주 평균 1주 소정근로시간 15시간 이상</td><td>근로계약상 약속한 시간 기준, 불규칙하면 4주 평균</td><td>근로기준법 제18조 제3항</td></tr>
+              <tr><td>3. 1주간 소정근로일 개근</td><td>지각·조퇴·법정휴가·휴일은 결근 아님</td><td>제55조 제1항, 시행령 제30조 제1항</td></tr>
+              <tr><td>4. 1주간 근로관계 유지</td><td>7일째 되는 날 재직 중이면 발생</td><td>고용노동부 행정해석(2021.8.4.)</td></tr>
+              <tr><td>사업장 규모</td><td>상시 5인 미만도 적용</td><td>시행령 별표 1(제55조 제1항 포함)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>예전에는 "다음 주에도 근무할 예정이어야 주휴수당이 나온다"는 해석이 널리 알려져 있었지만, 고용노동부는 2021년 8월 4일 행정해석을 바꿔 "1주간 소정근로일을 개근했다면 1주를 초과한 날(8일째)의 근로가 예정되어 있지 않더라도 주휴수당이 발생한다"고 안내하고 있다. 다만 1주간(연속된 7일) 근로관계는 유지되어야 한다. 월~금 개근하고 토요일에 퇴직하면 그 주 주휴수당은 발생하지 않지만, 일요일(주휴일)까지 재직하고 다음 주 월요일에 퇴직하면 발생한다. 입사 첫 주에도 마찬가지로 7일째 되는 날까지 재직하면 주휴수당이 발생한다.</p>
+
+        <h2>3. 주휴수당 계산 공식 — 주 40시간 미만은 비례 계산</h2>
+        <p>주휴수당은 주 40시간 이상 근무하면 <strong>8시간 × 시급</strong>이다. 주 40시간 미만 근무자는 <strong>(1주 소정근로시간 ÷ 40) × 8 × 시급</strong>으로 계산한다. 예를 들어 주 24시간(주 3일·하루 8시간) 근무하고 시급이 10,320원이면 (24 ÷ 40) × 8 = 4.8시간, 4.8 × 10,320원 = <strong>49,536원</strong>이 한 주 주휴수당이다.</p>
+        <p>이 공식은 "주 소정근로일이 5일 미만인 근로자는 1주간 소정근로일 수를 5일로 보고, 1주 소정근로시간을 5일로 나눠 1일 소정근로시간을 산정한다"는 대법원 2025년 8월 14일 선고 2022다291153 판결과도 같은 값이다. 24 ÷ 5 = 4.8시간, 15 ÷ 5 = 3시간, 40 ÷ 5 = 8시간이다. 근무 요일이나 하루 근무시간이 달라도 주 총 소정근로시간이 같으면 주휴수당이 같다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>1주 소정근로시간</th><th>주휴시간</th><th>계산식</th><th>2026년 주휴수당</th><th>2027년 주휴수당</th></tr></thead>
+            <tbody>
+              <tr><td>15시간</td><td>3.0시간</td><td>(15 ÷ 40) × 8</td><td>30,960원</td><td>32,100원</td></tr>
+              <tr><td>20시간</td><td>4.0시간</td><td>(20 ÷ 40) × 8</td><td>41,280원</td><td>42,800원</td></tr>
+              <tr><td>24시간</td><td>4.8시간</td><td>(24 ÷ 40) × 8</td><td>49,536원</td><td>51,360원</td></tr>
+              <tr><td>30시간</td><td>6.0시간</td><td>(30 ÷ 40) × 8</td><td>61,920원</td><td>64,200원</td></tr>
+              <tr><td>35시간</td><td>7.0시간</td><td>(35 ÷ 40) × 8</td><td>72,240원</td><td>74,900원</td></tr>
+              <tr><td>40시간</td><td>8.0시간</td><td>8시간</td><td>82,560원</td><td>85,600원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>월 단위로 보면 한 달 평균 4.345주를 곱한다. 주 15시간이면 30,960원 × 4.345 ≈ 한 달 134,520원, 주 24시간이면 49,536원 × 4.345 ≈ 215,230원, 주 40시간이면 82,560원 × 4.345 ≈ 358,720원이다. 2027년에는 주 15시간 32,100원 × 4.345 ≈ 139,470원, 주 24시간 51,360원 × 4.345 ≈ 223,160원, 주 40시간 85,600원 × 4.345 ≈ 371,930원이 된다. 이 계산기는 금액을 10원 단위로 반올림해 표시한다.</p>
+        <p>월급제 근로자는 월급 안에 주휴수당이 이미 포함되어 있다(월 209시간 = 주 40시간 × 4.345 + 주휴 8시간 × 4.345). 그래서 월급제라면 별도로 주휴수당을 더 받는 것이 아니라, 월급이 2026년 최저임금 월 환산액 2,156,880원(2027년 2,236,300원) 이상인지 확인해야 한다. 시급제·일급제라면 주휴수당을 별도로 받는다. 회사가 "시급에 주휴수당이 포함되어 있다"고 주장하면 근로계약서에 그 내용이 적혀 있는지, 포함해도 기본 시급이 최저임금 이상인지 확인해야 한다. 2026년 최저임금 기준으로 주휴수당까지 포함해 월 최저임금 이상이 되려면 포함 시급이 10,320원 × 1.2 = <strong>12,384원</strong>(2027년 10,700원 × 1.2 = <strong>12,840원</strong>) 이상이어야 한다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>주휴수당 계산 사례</th><th>주휴시간</th><th>주휴수당(2026)</th><th>월 환산(×4.345)</th></tr></thead>
+            <tbody>
+              <tr><td>편의점 주 5일 × 3시간 = 15시간, 시급 10,320원</td><td>3.0시간</td><td>30,960원</td><td>약 134,520원</td></tr>
+              <tr><td>주말 아르바이트 주 2일 × 8시간 = 16시간, 시급 10,320원</td><td>3.2시간</td><td>33,024원</td><td>약 143,490원</td></tr>
+              <tr><td>카페 주 3일 × 8시간 = 24시간, 시급 10,320원</td><td>4.8시간</td><td>49,536원</td><td>약 215,230원</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>4. 5인 미만과 5인 이상 사업장 — 무엇이 적용되고 무엇이 빠지나</h2>
+        <p>근로기준법은 상시 5명 이상 근로자를 쓰는 사업장에 전면 적용되고, 상시 4명 이하 사업장에는 시행령 별표 1에 적힌 일부 조항만 적용된다(근로기준법 제11조). 2026년 12월 7일 개정된 시행령 별표 1(2026년 12월 8일 시행)에서도 주휴일을 정한 제55조 제1항은 5인 미만 사업장에 적용되는 조항에 그대로 남아 있다. 반면 연차유급휴가를 정한 제60조는 없다.</p>
+        <p>따라서 "5인 미만은 주휴수당도 연차도 없다"는 말은 틀렸다. 5인 미만에서도 주휴수당은 받을 수 있고, 연차유급휴가·연차수당은 법적으로 발생하지 않는다(취업규칙이나 근로계약으로 연차를 주기로 약정했다면 그 약정에 따른다). 이 계산기의 연차수당 탭에서 '상시근로자 5인 이상' 체크를 풀면 5인 미만으로 계산해 이런 차이를 안내한다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>항목</th><th>5인 미만(상시 4명 이하)</th><th>5인 이상</th><th>근거</th></tr></thead>
+            <tbody>
+              <tr><td>주휴일·주휴수당</td><td>적용</td><td>적용</td><td>근로기준법 제55조 제1항, 시행령 별표 1</td></tr>
+              <tr><td>연차유급휴가·연차수당</td><td>미적용(약정 있으면 따름)</td><td>적용</td><td>제60조, 시행령 별표 1</td></tr>
+              <tr><td>관공서 공휴일 유급휴일</td><td>미적용</td><td>적용</td><td>제55조 제2항</td></tr>
+              <tr><td>연장·야간·휴일 가산수당 50%</td><td>미적용</td><td>적용</td><td>제56조</td></tr>
+              <tr><td>주 52시간 근로시간 한도</td><td>미적용</td><td>적용</td><td>제50조·제53조</td></tr>
+              <tr><td>부당해고 구제신청</td><td>미적용</td><td>적용</td><td>제23조 제1항·제28조</td></tr>
+              <tr><td>해고예고·해고예고수당</td><td>적용(3개월 이상 계속근로)</td><td>적용</td><td>제26조</td></tr>
+              <tr><td>최저임금</td><td>적용</td><td>적용</td><td>최저임금법</td></tr>
+              <tr><td>퇴직금</td><td>적용(1년 이상·주 15시간 이상)</td><td>적용</td><td>근로자퇴직급여 보장법 제4조·제8조</td></tr>
+              <tr><td>4대보험</td><td>적용</td><td>적용</td><td>국민연금법·국민건강보험법·고용보험법</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>상시 근로자 수는 법 적용 사유가 발생한 날 전 1개월 동안 사용한 근로자의 연인원을 같은 기간의 가동일수로 나눠 산정한다(시행령 제7조의2). 아르바이트·기간제·단시간 근로자도 모두 포함하고 파견근로자와 대표자는 제외한다. 계산 결과가 5명 미만이어도 가동일의 2분의 1 이상 5명 이상이 일했다면 5인 이상 사업장으로 본다.</p>
+
+        <h2>5. 연차유급휴가 발생 일수 — 1년 미만 11일, 1년 이상 15~25일</h2>
+        <p>연차유급휴가는 상시 5인 이상 사업장에서 4주 평균 1주 소정근로시간이 15시간 이상인 근로자에게 발생한다(근로기준법 제60조). 1년간 80% 이상 출근한 근로자에게 15일이 발생하고, 계속 근로기간이 1년 미만이거나 1년간 출근율이 80%에 못 미치면 1개월 개근마다 1일이 발생한다. 3년 이상 계속 근로하면 최초 1년을 초과하는 계속 근로연수 매 2년마다 1일을 더해 주며, 총 25일이 한도다(21년 이상).</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>계속근로기간</th><th>법정 연차</th><th>비고</th></tr></thead>
+            <tbody>
+              <tr><td>1년 미만</td><td>1개월 개근 시 1일(최대 11일)</td><td>제60조 제2항</td></tr>
+              <tr><td>1년 이상 ~ 3년 미만</td><td>15일</td><td>1년간 출근율 80% 이상</td></tr>
+              <tr><td>3년 이상 ~ 5년 미만</td><td>16일</td><td>최초 1년 초과 매 2년 +1일</td></tr>
+              <tr><td>5년 이상 ~ 7년 미만</td><td>17일</td><td></td></tr>
+              <tr><td>7년 이상 ~ 9년 미만</td><td>18일</td><td></td></tr>
+              <tr><td>9년 이상 ~ 11년 미만</td><td>19일</td><td></td></tr>
+              <tr><td>11년 이상 ~ 13년 미만</td><td>20일</td><td></td></tr>
+              <tr><td>13년 이상 ~ 15년 미만</td><td>21일</td><td></td></tr>
+              <tr><td>15년 이상 ~ 17년 미만</td><td>22일</td><td></td></tr>
+              <tr><td>17년 이상 ~ 19년 미만</td><td>23일</td><td></td></tr>
+              <tr><td>19년 이상 ~ 21년 미만</td><td>24일</td><td></td></tr>
+              <tr><td>21년 이상</td><td>25일(한도)</td><td>제60조 제4항</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>출근율 80%를 따질 때 실제로 출근하지 않았어도 출근한 것으로 보는 기간이 있다(제60조 제6항). 업무상 부상·질병으로 휴업한 기간, 출산전후휴가 기간, 육아휴직 기간, 육아기·임신기 근로시간 단축으로 줄어든 근로시간이 여기에 해당한다. 육아기·임신기 단축은 2025년 10월 23일 이후 시작한 단축부터 적용된다. 반대로 개인 사유 결근, 무급휴가, 쟁의행위 기간은 출근으로 보지 않는다.</p>
+        <p>연차는 근로를 마친 다음 날 발생한다. 입사 1년 미만의 월차는 1개월이 지난 다음 날(1월 15일 입사 → 2월 15일)에 생기고, 1년 이상 근로자의 연차는 입사 기념일에 생긴다. 그날에도 근로관계가 이어져 있어야 발생한다. 입사 1년을 딱 채운 날 퇴사하면 15일은 발생하지 않고 그때까지의 월차 최대 11일만 수당으로 받는다. 1년이 되는 날에도 재직 중이면 15일이 추가로 생긴다.</p>
+        <p>연차는 발생일부터 1년간 쓰지 않으면 소멸한다(제60조 제7항). 다만 사용자의 귀책사유로 쓰지 못했다면 소멸하지 않는다. 회사가 법정 절차대로 연차 사용촉진(제61조)을 했다면 미사용 연차수당을 지급할 의무가 면제된다. 1년 이상 근로자는 사용기한 6개월 전까지 1차 촉구, 근로자가 시기를 정하지 않으면 사용자가 지정해 2개월 전까지 통보하는 절차를 밟아야 하고, 1년 미만 근로자는 3개월 전·1개월 전 절차를 밟아야 한다.</p>
+
+        <h2>6. 연차수당 계산 — 통상임금 × 잔여일수</h2>
+        <p>연차수당(연차유급휴가 미사용수당)은 <strong>1일 통상임금 × 미사용 연차일수</strong>로 계산한다. 주 40시간(1일 8시간) 근무자의 1일 통상임금은 <strong>월 통상임금 ÷ 209시간 × 8시간</strong>이다. 209시간은 1주 소정근로 40시간과 유급 주휴 8시간을 합한 48시간에 1년 평균 주 수(365 ÷ 7)를 곱해 12로 나눈 월 평균 소정근로시간 약 208.57시간을 반올림한 값이다(시행령 제6조). 시간급 통상임금은 월 통상임금 ÷ 209로 구한다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>월 통상임금</th><th>시간급 통상임금(÷209)</th><th>1일 통상임금(×8)</th><th>잔여 5일</th><th>잔여 11일</th></tr></thead>
+            <tbody>
+              <tr><td>2,156,880원(2026 최저임금)</td><td>10,320원</td><td>82,560원</td><td>412,800원</td><td>908,160원</td></tr>
+              <tr><td>2,236,300원(2027 최저임금)</td><td>10,700원</td><td>85,600원</td><td>428,000원</td><td>941,600원</td></tr>
+              <tr><td>2,500,000원</td><td>11,962원</td><td>95,694원</td><td>478,470원</td><td>1,052,634원</td></tr>
+              <tr><td>3,000,000원</td><td>14,354원</td><td>114,833원</td><td>574,165원</td><td>1,263,163원</td></tr>
+              <tr><td>4,000,000원</td><td>19,139원</td><td>153,110원</td><td>765,550원</td><td>1,684,210원</td></tr>
+              <tr><td>5,000,000원</td><td>23,923원</td><td>191,388원</td><td>956,940원</td><td>2,105,268원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>시급제 단시간 근로자는 시급 × 1일 소정근로시간으로 1일 통상임금을 계산한다. 예를 들어 시급 10,320원·하루 5시간 일하면 1일 통상임금은 51,600원이다. 이 계산기의 '시급 + 주 소정근로시간' 모드는 주 40시간 기준 월 소정근로 209시간을 주 소정근로시간에 비례해 환산한다. 시급 10,320원·주 24시간이면 월 통상임금 1,294,128원, 1일 통상임금 49,536원이 된다.</p>
+        <p>통상임금에 무엇이 들어가는지도 중요하다. 기본급과 매월 고정적으로 지급하는 직무수당·직책수당·가족수당·식대 등은 통상임금에 들어간다. 2024년 12월 19일 대법원 전원합의체 판결(2020다247190)은 통상임금의 고정성 요건을 폐지해, 재직 조건이나 소정근로일수 조건이 붙은 정기상여금도 소정근로의 대가로 정기적·일률적으로 지급하기로 정했다면 통상임금에 포함한다고 판단했다. 반면 실적에 따라 달라지는 성과급, 실비 변상, 연장·야간·휴일근로수당처럼 실제 근로시간에 따라 변동하는 임금은 빠진다.</p>
+        <p>연차수당 청구권도 임금채권이므로 소멸시효는 3년이다(근로기준법 제49조). 회사를 그만둔 뒤에도 3년 안에 청구할 수 있다. 퇴직자는 회사가 퇴직일부터 14일 안에 임금·연차수당 등 모든 금품을 지급해야 하며(제36조), 특별한 사정이 있으면 당사자 합의로 기한을 늘릴 수 있다.</p>
+
+        <h2>7. 알바·퇴사자에게 자주 생기는 계산 사례</h2>
+        <p><strong>첫째, 주 15시간 경계다.</strong> 4주 평균 소정근로시간이 15시간이면 주휴수당이 발생하고 14시간 59분이면 발생하지 않는다. 딱 15시간이어도 개근하면 받을 수 있다. 근무시간이 매주 바뀌는 경우에는 4주를 역산해 평균이 15시간 이상이면 발생한다.</p>
+        <p><strong>둘째, 중간 입사·퇴사다.</strong> 1주간 근로관계가 유지되어야 하므로 입사 첫 주나 퇴사 마지막 주는 입사일부터 연속된 7일(7일째 되는 날)까지 재직했는지로 판단한다. 예를 들어 수요일에 입사해 그 주 소정근로일을 개근하고 다음 주 화요일(입사일부터 7일째)까지 재직하면 입사한 주의 주휴수당이 발생하고, 그 전에 그만두면 발생하지 않는다.</p>
+        <p><strong>셋째, 연차를 못 쓰고 퇴사했다면</strong> 마지막 급여일에 받지 못했더라도 퇴직일부터 14일 안에 정산되어야 한다. 회사가 연차 사용촉진을 적법하게 하지 않았다면 미사용 연차수당을 청구할 수 있다. 반대로 회사가 6개월 전·2개월 전 서면 촉구와 통보를 모두 갖췄다면 수당 지급의무가 면제될 수 있으니, 회사의 촉구 문서가 있었는지 확인해야 한다.</p>
+        <p><strong>넷째, 회계연도 기준으로 연차를 주는 회사라면</strong> 퇴사 시 입사일 기준 연차 총일수보다 회계연도 기준 총일수가 적으면 그 차이를 연차수당으로 정산해야 한다. 회계연도 기준이 입사일 기준보다 유리하면 그 기준을 그대로 인정한다.</p>
+        <p><strong>다섯째, 세금과 4대보험을 빼고 본다.</strong> 연차수당과 주휴수당은 근로의 대가로 받는 임금이어서 소득세와 4대보험료 공제 대상이 될 수 있다. 이 계산기의 월 예상 급여는 세전 금액이므로, 실제 입금액은 <a href="../salary-calculator/index.html">월급 실수령액 계산기</a>에서 4대보험·소득세를 빼고 확인하면 된다. 퇴직금 산정에서 퇴직 전년도에 받은 연차수당은 3/12을 평균임금에 더한다.</p>
+
+        <h2>8. 미지급 임금·수당 — 노동포털 임금체불 진정 절차</h2>
+        <p>회사가 주휴수당이나 연차수당을 주지 않으면 먼저 미지급 항목·기간·금액을 표로 정리하고, 회사에 서면(문자·이메일)으로 계산 근거와 지급일을 요청해 답변을 남겨 두는 것이 좋다. 회사의 답변을 기다려야만 진정을 낼 수 있는 것은 아니다. 정기 지급일이 지난 재직 중 임금, 퇴직일부터 14일이 지난 임금·수당·퇴직금이 있으면 고용노동부 노동포털에서 진정을 낼 수 있다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>단계</th><th>내용</th><th>기간·비고</th></tr></thead>
+            <tbody>
+              <tr><td>1. 준비</td><td>근로계약서·급여명세서·통장 입금내역·출퇴근기록·근무표·연차 발생·사용내역·미지급 내역 표 정리</td><td>회사에 서면 요청 후 답변 보관</td></tr>
+              <tr><td>2. 진정 접수</td><td>노동포털 → 민원신청·조회 → 민원신청 → 근로기준 분야 → 진정서(임금체불, 기타 근로기준 분야)</td><td>회원 또는 비회원 로그인, 온라인 제출</td></tr>
+              <tr><td>2-1. 방문 접수</td><td>사업장 소재지 관할 고용노동관서 고객지원실 방문 또는 우편·팩스</td><td>사전 상담 후 진정·고소</td></tr>
+              <tr><td>3. 조사</td><td>담당 노동감독관이 진정인과 사업주에게 출석을 요구해 사실관계 조사</td><td>처리기간 25일(토·공휴일 제외), 2회 연장 가능</td></tr>
+              <tr><td>4. 시정지시</td><td>법 위반이 확인되면 사업주에게 지급 지시, 시정되면 사건 종결</td><td>2회 이상 불출석 시 신고의사 없는 것으로 간주</td></tr>
+              <tr><td>5. 형사절차</td><td>시정지시 미이행 시 형사입건·수사 후 검찰 송치</td><td>임금·수당 2026.10.8.부터 5년 이하 징역·5천만 원 이하 벌금</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>진정은 체불 임금을 지급받기 위해 요구하는 절차이고, 고소는 사용자를 처벌해 달라는 요구다. 2026년 10월 8일부터는 근로기준법 제107조 제1항으로 임금·수당 체불의 법정형이 5년 이하의 징역 또는 5천만 원 이하의 벌금으로 올랐고, 공소시효도 7년으로 늘었다. 퇴직금 체불은 2026년 9월 18일부터 같은 수준으로 강화됐다. 다만 근로자의 명시적 의사에 반해 공소를 제기할 수 없는 반의사불벌 구조라서, 지급이 끝나고 처벌을 원하지 않으면 사건이 종결되는 경우가 많다.</p>
+        <p>진정이 어려운 사안(예: 약정 연차수당, 사실관계 다툼이 큰 건)은 민사소송·지급명령·소액심판을 이용하거나 대한법률구조공단(132)의 무료 법률구조를 받을 수 있다. 만 15세부터 34세까지는 청소년 근로권익센터에서 공인노무사의 무료 상담과 진정 대리를 지원한다. 상담은 고용노동부 고객상담센터 1350에서 받을 수 있다.</p>
+
+        <h2>9. 자주 묻는 질문</h2>
+        <p class="faq-q">Q. 주휴수당은 어떤 조건일 때 받나요?</p>
+        <p class="faq-a">근로기준법상 근로자로서 4주 동안을 평균하여 1주 소정근로시간이 15시간 이상이고, 1주간의 소정근로일을 개근하면 주휴수당이 발생합니다(근로기준법 제55조 제1항·제18조 제3항). 예전에 문제가 됐던 '다음 주 근무 예정' 요건은 고용노동부가 2021년 8월 4일 행정해석(임금근로시간과-1736)을 바꿔, 1주간 소정근로일을 개근했다면 8일째 근로가 예정되어 있지 않아도 발생한다고 안내합니다. 다만 1주간(연속된 7일) 근로관계는 유지되어야 하므로 7일째 되는 날까지 재직 중이어야 합니다.</p>
+        <p class="faq-q">Q. 알바 주 15시간 미만이면 주휴수당이 없나요?</p>
+        <p class="faq-a">네, 4주 동안을 평균하여 1주 소정근로시간이 15시간 미만이면 근로기준법 제55조(주휴일)·제60조(연차유급휴가)가 적용되지 않아 주휴수당과 연차가 발생하지 않습니다(제18조 제3항). 기준은 실제 근무시간이 아니라 근로계약에서 약속한 소정근로시간이며, 매주 시간이 달라지면 직전 4주를 역산해 평균으로 판단합니다. 딱 주 15시간이면 개근할 경우 주휴수당이 발생합니다.</p>
+        <p class="faq-q">Q. 주휴수당은 어떻게 계산하나요?</p>
+        <p class="faq-a">주 40시간 이상 근무하면 8시간 × 시급, 주 40시간 미만이면 (1주 소정근로시간 ÷ 40) × 8 × 시급입니다. 2026년 최저임금 10,320원 기준으로 주 15시간은 30,960원, 주 24시간은 49,536원, 주 40시간은 82,560원입니다. 2027년 최저임금 10,700원 기준으로는 주 15시간 32,100원, 주 24시간 51,360원, 주 40시간 85,600원입니다. 이 비례식은 대법원 2025년 8월 14일 선고 2022다291153 판결(1주 소정근로일이 5일 미만이면 5일로 나눠 산정)과 같은 값입니다.</p>
+        <p class="faq-q">Q. 5인 미만 사업장도 주휴수당·연차를 받을 수 있나요?</p>
+        <p class="faq-a">주휴수당은 받을 수 있고 연차유급휴가는 법적으로 발생하지 않습니다. 근로기준법 시행령 별표 1(2026년 12월 8일 시행)에 5인 미만 사업장에도 제55조 제1항(주휴일)은 적용되지만 제60조(연차유급휴가)는 빠져 있습니다. 연차·연장·야간·휴일 가산수당(제56조)·주 52시간(제50조·제53조)·부당해고 구제신청(제28조)은 5인 이상 사업장에만 적용됩니다. 최저임금·퇴직금(1년 이상)·해고예고·4대보험은 5인 미만도 적용됩니다.</p>
+        <p class="faq-q">Q. 연차는 며칠 발생하고 연차수당은 어떻게 계산하나요?</p>
+        <p class="faq-a">1년간 80% 이상 출근하면 15일, 1년 미만이거나 출근율 80% 미만이면 1개월 개근마다 1일(최대 11일)이 발생합니다. 3년 이상 계속 근로하면 최초 1년을 초과하는 매 2년마다 1일을 더해 최대 25일입니다(근로기준법 제60조). 연차수당은 1일 통상임금 × 미사용 일수이고, 1일 통상임금은 월 통상임금 ÷ 209 × 8입니다. 월 통상임금 300만 원이면 1일 114,833원으로 잔여 5일은 574,165원, 2026년 최저임금 기준(1일 82,560원) 11일은 908,160원입니다.</p>
+        <p class="faq-q">Q. 1년 미만 근로자와 퇴사자의 연차·주휴수당은 어떻게 되나요?</p>
+        <p class="faq-a">1년 미만 근로자는 1개월 개근마다 1일의 연차가 생기고 최대 11일입니다. 연차는 근로를 마친 다음 날 발생하므로 입사 1년을 딱 채운 날 퇴사하면 15일은 생기지 않고 월차 최대 11일만 정산됩니다. 주휴수당은 7일째 되는 날까지 재직 중이어야 발생하므로, 월~금 개근 후 토요일 퇴직하면 그 주 주휴수당은 없고 일요일까지 재직하고 다음 주 월요일에 퇴직하면 발생합니다.</p>
+        <p class="faq-q">Q. 연차를 못 쓰고 회사를 그만두면 어떻게 받나요?</p>
+        <p class="faq-a">연차는 발생일부터 1년간 쓰지 않으면 소멸하지만 사용자 귀책사유가 있으면 소멸하지 않습니다. 회사가 사전 촉구와 미사용 통보 등 연차 사용촉진(제61조)을 적법하게 하지 않았다면 미사용 연차수당을 청구할 수 있습니다. 퇴직자는 퇴직일부터 14일 이내에 임금·연차수당 등 모든 금품을 받아야 하며(제36조), 청구권 소멸시효는 3년입니다(제49조).</p>
+        <p class="faq-q">Q. 시급에 주휴수당이 포함되어 있다고 하면 어떻게 확인하나요?</p>
+        <p class="faq-a">근로계약서·급여명세서에 주휴수당이 시급이나 월급에 포함되어 있는지 적혀 있는지 확인하고, 포함되어 있더라도 주휴수당을 뺀 기본 시급이 최저임금 이상이어야 합니다. 예를 들어 2026년 최저임금 10,320원을 주휴수당 포함 시급으로 주면 실제 기본 시급은 10,320원 ÷ 1.2 = 8,600원으로 최저임금 미달입니다. 주 40시간 기준 최저임금 이상이 되려면 포함 시급이 10,320원 × 1.2 = 12,384원(2027년 10,700원 × 1.2 = 12,840원) 이상이어야 합니다. 이 계산기의 '주휴수당 포함(포괄시급)' 체크로 기본 시급과 최저임금 미달 여부를 바로 확인할 수 있습니다.</p>
+        <p class="faq-q">Q. 임금체불 진정은 어디서 어떻게 하나요?</p>
+        <p class="faq-a">고용노동부 노동포털(labor.moel.go.kr) → 민원신청·조회 → 민원신청 → 근로기준 분야에서 '진정서(임금체불, 기타 근로기준 분야)'를 온라인으로 제출하거나, 사업장 소재지 관할 고용노동관서 고객지원실을 방문·우편·팩스로 접수합니다. 담당 노동감독관이 조사하며 처리기간은 토요일·공휴일을 제외한 25일이고 2회 연장될 수 있습니다. 법 위반이 확인되면 시정지시가 내려지고, 이행하지 않으면 형사입건·수사 후 검찰에 송치됩니다. 2026년 10월 8일부터 임금·수당 체불의 법정형은 5년 이하 징역 또는 5천만 원 이하 벌금(공소시효 7년)으로 강화됐습니다. 상담은 고용노동부 1350입니다.</p>
+
+        <div class="info-box">
+          <h3>더 정확하게 확인하려면</h3>
+          <ul>
+            <li>상담: 고용노동부 고객상담센터 1350(평일 09:00~18:00), 관할 고용노동관서 고객지원실, 청소년 근로권익센터(만 15~34세), 대한법률구조공단 132</li>
+            <li>온라인: 고용노동부 노동포털(labor.moel.go.kr) 임금체불 진정, 최저임금위원회(최저임금 고시), 근로기준법 제18조·제36조·제49조·제55조·제60조·제61조·제107조, 시행령 제6조·제7조의2·제30조·별표 1</li>
+            <li>함께 보면 좋은 도구·글: <a href="../salary-calculator/index.html">2026 월급 실수령액 &amp; 4대보험·소득세 계산기</a>, <a href="../severance-calculator/index.html">2026 퇴직금 &amp; 퇴직소득세 실수령 계산기</a>, <a href="../unemployment-calculator/index.html">2026 실업급여(구직급여) 계산기</a>, <a href="../../guides/weekly-holiday-allowance-guide/index.html">2026~2027 알바·직장인 주휴수당 &amp; 연차수당 계산법·미지급 신고 완벽 가이드</a>, <a href="../../guides/salary-deduction-guide/index.html">2026~2027 4대보험 요율 &amp; 직장인 월급 실수령액 공제 완벽 가이드</a>, <a href="../../guides/severance-tax-guide/index.html">2026~2027 퇴직금 계산법·퇴직소득세 &amp; IRP 과세이연 완벽 가이드</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="guide-grid" style="margin-top:18px">
+        <a class="card guide-card" href="../../guides/weekly-holiday-allowance-guide/index.html">
+          <div class="thumb"><img src="../../assets/img/weekly-holiday-allowance-2026-2027-summary-card.png?v=20261222a" alt="2026~2027 알바·직장인 주휴수당 &amp; 연차수당 계산법·미지급 신고 완벽 가이드 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">근로·알바</span>
+            <h3>2026~2027 알바·직장인 주휴수당 &amp; 연차수당 계산법·미지급 신고 완벽 가이드</h3>
+            <p>2026 최저임금 10,320원·2027년 10,700원, 주휴 15시간·연차 15~25일·통상임금 209시간, 5인 미만 차이, 노동포털 임금체불 진정</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../salary-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026 월급 실수령액 &amp; 4대보험·소득세 계산기</h3>
+            <p>월 예상 급여(세전)에서 국민연금·건강보험·장기요양·고용보험과 근로소득세를 빼고 실수령액 확인</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../severance-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026 퇴직금 &amp; 퇴직소득세 실수령 계산기</h3>
+            <p>연차수당이 평균임금에 들어가는 퇴직금, 세후 퇴직금과 IRP 과세이연</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../unemployment-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026 실업급여(구직급여) 계산기</h3>
+            <p>퇴직 후 받을 실업급여 1일 상한 68,100원·하한 66,048원·수급기간</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/salary-deduction-guide/index.html">
+          <div class="thumb"><img src="../../assets/img/salary-deduction-2026-2027-summary-card.png?v=20261222a" alt="2026~2027 4대보험 요율 &amp; 직장인 월급 실수령액 공제 완벽 가이드 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">월급·4대보험</span>
+            <h3>2026~2027 4대보험 요율 &amp; 직장인 월급 실수령액 공제 완벽 가이드</h3>
+            <p>국민연금 9.5%·건강보험 7.19%·장기요양 0.9448%→0.9994%·고용보험 1.8%·비과세 식대 20만 원</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/severance-tax-guide/index.html">
+          <div class="thumb"><img src="../../assets/img/severance-tax-2026-2027-summary-card.png?v=20261222a" alt="2026~2027 퇴직금 계산법·퇴직소득세 &amp; IRP 과세이연 완벽 가이드 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">퇴직·세금</span>
+            <h3>2026~2027 퇴직금 계산법·퇴직소득세 &amp; IRP 과세이연 완벽 가이드</h3>
+            <p>1일 평균임금 × 30일 × 재직일수 ÷ 365·근속연수공제·환산급여공제·IRP 30~50% 감면</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong>Aidenblog 생활금융</strong>
+        <p>환급금·절세·숨은돈을 1분 만에 확인하는 생활 금융 도구함</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <a href="../../index.html">홈</a>
+        <a href="../../tools/yearend-settlement-calculator/index.html">연말정산 계산기</a>
+        <a href="../../tools/salary-calculator/index.html">실수령액 계산기</a>
+        <a href="../../tools/unemployment-calculator/index.html">실업급여 계산기</a>
+        <a href="../../tools/severance-calculator/index.html">퇴직금 계산기</a>
+        <a href="../../tools/deposit-calculator/index.html">예·적금 이자 계산기</a>
+        <a href="../../tools/loan-calculator/index.html">대출 이자 계산기</a>
+        <a href="../../tools/parental-leave-calculator/index.html">육아휴직 급여 계산기</a>
+        <a href="../../tools/jeonse-wolse-calculator/index.html">전월세 전환·비교 계산기</a>
+        <a href="../../tools/nhis-calculator/index.html">건강보험료·피부양자 계산기</a>
+        <a href="../../tools/year-end-tax-calculator/index.html">연말정산 환급·카드 공제 계산기</a>
+        <a href="../../tools/refinance-calculator/index.html">대출 갈아타기 계산기</a>
+        <a href="../../tools/national-pension-calculator/index.html">국민연금 예상 수령액 계산기</a>
+        <a href="../../tools/gift-tax-calculator/index.html">증여세·혼인출산 공제 계산기</a>
+        <a href="../../tools/weekly-holiday-allowance-calculator/index.html">주휴수당·연차수당 계산기</a>
+        <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+        <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+        <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+        <a href="../../guides/kpass/index.html">교통비 환급</a>
+        <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+        <a href="../../guides/unemployment-benefit/index.html">실업급여 가이드</a>
+        <a href="../../guides/wolse-tax-credit/index.html">월세 세액공제 가이드</a>
+        <a href="../../guides/pension-irp-tax-credit/index.html">연금저축·IRP 가이드</a>
+        <a href="../../guides/cheongyak-tax-deduction/index.html">주택청약 소득공제 가이드</a>
+        <a href="../../guides/culture-fitness-deduction/index.html">문화비·헬스장 공제 가이드</a>
+        <a href="../../guides/hometown-donation/index.html">고향사랑기부제 가이드</a>
+        <a href="../../guides/earned-income-credit/index.html">근로·자녀장려금 가이드</a>
+        <a href="../../guides/jeonse-guarantee-fee/index.html">전세보증료 지원 가이드</a>
+        <a href="../../guides/parental-leave-benefit/index.html">육아휴직 급여 가이드</a>
+        <a href="../../guides/maternity-leave-benefit/index.html">출산전후휴가·육아기 단축 가이드</a>
+        <a href="../../guides/unclaimed-insurance/index.html">숨은 보험금·휴면예금 완벽 가이드</a>
+        <a href="../../guides/car-tax-prepay/index.html">자동차세 연납 가이드</a>
+        <a href="../../guides/youth-savings-comparison/index.html">청년도약·청년미래적금 비교 가이드</a>
+        <a href="../../guides/mortgage-refinance/index.html">주담대·전세대출 갈아타기 가이드</a>
+        <a href="../../guides/energy-utility-discount/index.html">에너지바우처·공과금 감면 가이드</a>
+        <a href="../../guides/national-pension-guide/index.html">국민연금 수령액·연기 가이드</a>
+        <a href="../../guides/salary-deduction-guide/index.html">4대보험·실수령액 공제 가이드</a>
+        <a href="../../guides/severance-tax-guide/index.html">퇴직금·퇴직소득세 가이드</a>
+        <a href="../../guides/gift-tax-guide/index.html">증여세·혼인출산 공제 가이드</a>
+        <a href="../../guides/weekly-holiday-allowance-guide/index.html">주휴수당·연차수당 가이드</a>
+      </nav>
+    </div>
+    <nav class="foot-legal" aria-label="사이트 정보">
+      <a href="../../about/index.html">소개</a>
+      <a href="../../privacy/index.html">개인정보처리방침</a>
+      <a href="../../terms/index.html">이용약관</a>
+      <a href="../../contact/index.html">문의</a>
+    </nav>
+    <p class="disclaimer">© 2026 Aidenblog. 이 사이트의 글과 계산기는 일반 정보 제공을 목적으로 하며 노무·세무·법률 자문이 아닙니다. 계산 결과는 입력값과 2026년 12월 기준 근로기준법·고용노동부 최저임금 고시(고용노동부고시 제2025-47호·제2026-60호)·대법원 판례를 바탕으로 한 예상치이므로, 실제 주휴수당·연차수당은 근로계약·취업규칙·회사 정산 방식에 따라 달라질 수 있습니다. 고용노동부 고객상담센터(1350)·관할 고용노동관서·노동포털에서 확인하세요.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/weekly-holiday-allowance-calculator.js?v=20261222a"></script>
+</body>
+</html>
