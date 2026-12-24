@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026~2027 고향사랑기부제 세액공제 &amp; 답례품 혜택 계산기 — 10만 100%·44%·16.5%·2027 권역별 55%·27.5% | Aidenblog 생활금융</title>
+<meta name="description" content="기부 금액과 적용 연도, 2027년 기부 지역 권역, 답례품 비율(기본 30%)을 넣으면 2026~2027년 고향사랑기부제 세액공제(2026년 10만 원 이하 100%·10~20만 원 44%·20만 원 초과 16.5%, 2027년 1·2권역 44%·16.5%, 3권역 55%·16.5%, 4권역 55%·27.5%, 지방소득세 포함)와 답례품 환산 가치, 총 혜택, 실질 부담액을 계산합니다. 결정세액 한도(직접 입력·연봉 간편 추정)와 연간 2,000만 원 한도, 12월 31일 23시 30분 고향사랑e음 마감, 주민등록지 기부 불가, 간소화 90,909원 표시 원리까지.">
+<meta name="keywords" content="고향사랑기부제 계산기, 고향사랑기부 계산기, 고향사랑기부금 세액공제 계산기, 2026 고향사랑기부제, 2027 고향사랑기부제, 고향사랑기부 세액공제, 10만원 100%, 20만원 44%, 44% 세액공제, 16.5% 세액공제, 2027 지방우대권역, 지방우대지수, 1권역 2권역 3권역 4권역, 55% 27.5%, 3권역 55%, 4권역 27.5%, 조세특례제한법 제58조, 법률 제22152호, 조세특례제한법 개정 2027, 지방세특례제한법 제167조의2, 지방소득세 10%, 지방소득세 특례 일몰, 특별재난지역 33%, 고향사랑e음, 12월 31일 23시 30분, 연말정산 고향사랑기부금, 간소화 90,909원, 90,909원, 답례품 30%, 답례품 포인트, 연간 한도 2,000만원, 주민등록지 기부 불가, 결정세액 한도, 결정세액 0원, 이월공제, 세액공제 환급, 고향사랑기부제 답례품, 행정안전부 고시 제2026-66호, 고향사랑기부금법, 10만원 기부, 20만원 기부, 50만원 기부, 100만원 기부, 지방소득세 포함 공제율, 소득세 기준 공제율, 고향사랑기부 연말정산, 고향사랑기부제 혜택, 고향사랑기부제 한도, 고향사랑기부제 2027년 시행령">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0e2a44">
+<link rel="canonical" href="https://aidenblog.github.io/tools/hometown-donation-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aidenblog 생활금융">
+<meta property="og:title" content="2026~2027 고향사랑기부제 세액공제 &amp; 답례품 혜택 계산기 — 10만 100%·44%·16.5%·2027 권역별 55%·27.5%">
+<meta property="og:description" content="기부 금액만 넣으면 2026년 세액공제(100%·44%·16.5%)와 답례품 30%를 합친 총 혜택, 실질 부담액을 계산합니다. 2027년 1월 1일부터는 지방우대권역(1~4권역)별 44%·55%·16.5%·27.5% 비교, 결정세액 한도, 12월 31일 23시 30분 마감까지.">
+<meta property="og:url" content="https://aidenblog.github.io/tools/hometown-donation-calculator/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261221e">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026~2027 고향사랑기부제 세액공제 & 답례품 혜택 계산기",
+  "url": "https://aidenblog.github.io/tools/hometown-donation-calculator/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "고향사랑기부제(조세특례제한법 제58조, 고향사랑기부금에 관한 법률 제8조·제9조) 기준으로 기부 금액별 세액공제(2026년: 10만 원 이하 100%, 10~20만 원 44%, 20만 원 초과 16.5%, 특별재난지역 20만 원 초과분 33% — 개인지방소득세 10% 감면 포함)와 답례품 30% 환산 가치, 총 혜택, 실질 부담액을 계산하는 무료 웹 계산기. 2027년 1월 1일부터 시행되는 조세특례제한법 개정(법률 제22152호, 2026.12.22. 공포)의 지방우대권역별 공제율(1·2권역 44%·16.5%, 3권역 55%·16.5%, 4권역 55%·27.5%)을 권역 비교표로 보여주고, 결정세액 한도(직접 입력·연봉 간편 추정) 초과 시 실제 공제액 캡을 경고합니다. 연간 한도 2,000만 원, 12월 31일 23시 30분 고향사랑e음 마감, 주민등록지 기부 불가, 연말정산 간소화 90,909원 표시 원리를 안내합니다.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2026년 고향사랑기부금은 얼마까지 돌려받나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2026년 기부분은 10만 원 이하 100%(소득세 90,909원 + 개인지방소득세 9,090원), 10만 원 초과 20만 원 이하 44%, 20만 원 초과 2,000만 원 이하 16.5%(개인지방소득세 포함)입니다. 특별재난지역으로 선포된 지자체에 선포일부터 3개월 이내 기부하면 20만 원 초과분에 33%가 적용됩니다. 20만 원을 기부하면 세액공제 143,999원(원 단위 절사, 안내상 14만 4,000원)과 답례품 6만 원을 합쳐 203,999원, 낸 돈보다 3,999원 더 돌려받습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년부터 고향사랑기부제 공제율은 어떻게 바뀌나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2026년 12월 22일 공포된 조세특례제한법 일부개정법률(법률 제22152호, 2027년 1월 1일 시행)로 10만 원을 넘는 기부금의 공제율이 기부 지역(지방우대권역)에 따라 갈립니다. 10만 원 이하는 어느 권역이든 100% 그대로이고, 10만 원 초과 20만 원 이하는 1·2권역 44%(소득세 40%), 3·4권역 55%(소득세 50%), 20만 원 초과분은 1~3권역 16.5%(소득세 15%), 4권역 27.5%(소득세 25%)입니다(지방소득세 포함, 1·2권역은 2026년과 동일). 4권역에 50만 원을 기부하면 세액공제가 193,499원에서 237,499원으로 44,000원 늘어납니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "내가 사는 지역이 몇 권역인지 어떻게 확인하나요? 권역 명단은 확정됐나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "행정안전부는 2026년 11월 3일 고시 제2026-66호(지방우대지수 운영 및 관리 규정) 별표로 전국 229개 시·군·구를 1권역 58곳(서울 25개 구, 경기 24개 시, 인천 9개 구 등), 2권역 55곳, 3권역 55곳(목포·여수·순천·제주, 동두천·연천·가평, 강화·옹진, 창원·김해·진주 등), 4권역 61곳(전남 16개 군, 경북 14개 시군, 경남 12개 시군, 강원 태백·삼척·정선·고성·양양 등)으로 나눴습니다. 다만 세액공제에 실제 적용할 권역 명단과 여러 지자체에 기부할 때의 적용순서는 조세특례제한법 시행령에서 따로 정하며, 2026년 12월 24일 기준 아직 나오지 않았습니다. 기부 전 고향사랑e음과 해당 지자체 공지에서 최종 권역을 확인하세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년 55%·27.5%는 확정인가요? 지방소득세 10% 감면은 계속되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "표의 55%·27.5%에는 소득세 공제액의 10%를 개인지방소득세에서 깎아 주는 지방세특례제한법 제167조의2 제1항이 2027년에도 계속된다는 전제가 들어 있습니다. 이 조항은 2026년 12월 31일까지 적용되는 한시 특례이고, 2029년까지 연장하는 개정안(의안 2221925)은 2026년 12월 24일 기준 국회 심사 중이며 12월 2일 통과한 세법 개정안에는 포함되지 않았습니다. 연장되지 않으면 2027년에는 소득세 기준 공제율(10만 원 이하 90.91%, 1·2권역 40%·15%, 3권역 50%·15%, 4권역 50%·25%)만 적용되어 지방소득세 공제가 0원이 됩니다. 계산기의 '지방소득세 10% 특례 유지' 체크를 해제하면 이 경우를 계산할 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "결정세액이 적으면 세액공제를 다 못 받나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "그렇습니다. 조세특례제한법 제58조 제2항은 고향사랑기부금 세액공제액을 해당 과세기간의 종합소득산출세액 한도로 정하고, 한도를 넘은 금액은 이월공제되지 않습니다. 다른 세액공제를 뺀 뒤 남은 결정세액이 공제액보다 적으면 그만큼만 돌려받습니다. 계산기에서 '결정세액 직접 입력'이나 '연봉으로 간편 추정'을 고르면 한도 초과분을 잘라내고 경고합니다. 예를 들어 연봉 6,000만 원(간이 추정 결정세액 3,937,934원)은 2,000만 원 기부(소득세 공제 3,100,909원)까지 한도 안이지만, 결정세액이 0원이면 공제받을 세금이 없습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "연말정산 간소화 서비스에 왜 10만 원이 아니라 90,909원으로 나오나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "국세청 연말정산 간소화 서비스에는 소득세 공제분만 표시되기 때문입니다. 10만 원 이하 구간은 기부금 × 110분의 100으로 계산해 100,000 × 100/110 = 90,909원이 표시되고, 나머지 9,090원은 개인지방소득세에서 빠져 합계 99,999원이 됩니다. 20만 원이면 130,909원(지방소득세 13,090원)이 표시됩니다. 오류가 아니며, 기부금은 간소화 서비스에 자동으로 올라오므로 따로 신청할 필요가 없습니다. 마이페이지의 기부증서는 기념용이라 세액공제 서류로 쓸 수 없습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2026년 귀속으로 인정받으려면 언제까지 결제해야 하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2026년 12월 31일(목) 23시 30분까지 고향사랑e음(ilovegohyang.go.kr)에서 결제를 마쳐야 합니다. 고향사랑e음 결제는 매일 01시부터 23시 30분까지 열리고, 귀속 연도는 신청일이 아니라 결제 완료일이 정합니다. 23시 30분을 넘기면 결제가 되지 않고 2027년 1월 1일 이후 결제분은 2027년 과세연도 몫이 됩니다. 결제 후에는 원칙적으로 취소·환불이나 기부 지자체 변경이 되지 않으므로, 31일 당일 접속 폭주를 피해 미리 결제하고 마이페이지 기부내역에서 완료 상태를 확인하세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "주소지에 기부할 수 있나요? 가족 명의나 여러 지자체는 어떻게 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "주민등록상 주소지가 속한 광역자치단체와 기초자치단체에는 기부할 수 없습니다(예: 경기도 광주시민은 경기도와 광주시 제외). 기부는 개인만 할 수 있고 법인은 불가능하며, 1인 연간 2,000만 원까지입니다. 세액공제는 기부한 명의자 본인에게만 적용되어 가족 명의를 합산할 수 없고, 한 해에 여러 지자체에 나눠 기부해도 합계액을 기준으로 구간을 계산합니다(2027년부터 권역이 다른 지자체의 적용순서는 시행령으로 정함). 답례품은 기부금의 30% 이내 포인트로 지급되고 유효기간은 5년이며, 기부한 지자체의 답례품만 살 수 있습니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Aidenblog 생활금융 홈">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Aidenblog 생활금융<small>환급금·절세·숨은돈 도구함</small></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../../index.html">홈</a>
+      <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+      <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+      <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+      <a href="../../guides/kpass/index.html">교통비 환급</a>
+      <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+      <a href="../../guides/wolse-tax-credit/index.html">월세 공제</a>
+      <a href="../../guides/pension-irp-tax-credit/index.html">연금·IRP</a>
+      <a href="../salary-calculator/index.html">실수령액 계산기</a>
+      <a href="../yearend-settlement-calculator/index.html">연말정산 계산기</a>
+      <a class="nav-cta" href="./index.html" aria-current="page">고향사랑 계산기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="tool-hero">
+    <div class="wrap">
+      <p class="breadcrumb" style="padding-top:0"><a href="../../index.html">홈</a><span>›</span>도구<span>›</span>고향사랑기부제 세액공제 &amp; 답례품 혜택 계산기</p>
+      <h1>2026~2027 고향사랑기부제 세액공제 &amp; 답례품 혜택 계산기</h1>
+      <p>기부 금액을 넣으면 <strong>2026년 세액공제(10만 원 이하 100% · 10~20만 원 44% · 20만 원 초과 16.5%)</strong>와 <strong>답례품 30%</strong>를 합친 <strong>총 혜택</strong>, <strong>실질 부담액</strong>을 계산합니다. <strong>2027년 1월 1일</strong>부터 시행되는 <strong>지방우대권역(1~4권역)별 공제율(44%·55%·16.5%·27.5%)</strong>도 권역 비교표로 보여주고, <strong>결정세액 한도</strong>·연간 <strong>2,000만 원 한도</strong>·<strong>12월 31일 23시 30분</strong> 고향사랑e음 마감을 반영합니다. 입력한 값은 서버로 전송되지 않고 이 브라우저에서만 계산됩니다.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="calc-layout">
+      <!-- 입력 폼 -->
+      <form class="calc-form" id="hometownForm" novalidate>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+          <button type="button" class="link-btn" id="exampleBtn">예시값으로 채워보기</button>
+          <span style="color:#cbd5e1">·</span>
+          <button type="button" class="link-btn" id="resetBtn">입력 초기화</button>
+        </div>
+
+        <fieldset class="fieldset">
+          <legend>1. 기부 금액</legend>
+          <p class="fs-note">주민등록상 주소지(광역·기초)를 제외한 지방자치단체에 <strong>개인</strong>이 <strong>연 2,000만 원</strong>까지 기부할 수 있습니다. 2026년 귀속은 <strong>2026년 12월 31일(목) 23시 30분</strong> 고향사랑e음 결제 완료분까지입니다.</p>
+          <div class="field-grid">
+            <div class="field full">
+              <label for="amount">기부 금액</label>
+              <div class="input-wrap">
+                <input type="number" id="amount" name="amount" inputmode="numeric" min="0" max="99000000" step="1000" placeholder="예: 200000">
+                <span class="unit">원</span>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn amount-preset" data-val="100000">10만 원</button>
+                <button type="button" class="preset-btn amount-preset" data-val="200000">20만 원</button>
+                <button type="button" class="preset-btn amount-preset" data-val="300000">30만 원</button>
+                <button type="button" class="preset-btn amount-preset" data-val="500000">50만 원</button>
+                <button type="button" class="preset-btn amount-preset" data-val="1000000">100만 원</button>
+                <button type="button" class="preset-btn amount-preset" data-val="2000000">200만 원</button>
+              </div>
+              <span class="hint">연간 한도 2,000만 원을 넘으면 한도 이내 금액만 계산하고 초과분을 경고합니다. 한 해에 여러 지자체에 나눠 기부해도 <strong>합계액</strong> 기준으로 구간을 계산합니다.</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>2. 적용 연도와 기부 지역 (2027년 권역)</legend>
+          <p class="fs-note"><strong>2026년</strong>은 어디에 기부하든 공제율이 같고, <strong>2027년 1월 1일</strong> 이후 기부분부터는 <strong>지방우대권역</strong>에 따라 10만 원을 넘는 금액의 공제율이 달라집니다(조세특례제한법 제58조, 법률 제22152호, 2026.12.22. 공포).</p>
+          <div class="field-grid">
+            <div class="field full">
+              <span class="field-label">적용 연도</span>
+              <div class="mode-toggle wrap" role="group" aria-label="적용 연도">
+                <button type="button" class="mode-btn year-btn active" data-year="2026" aria-pressed="true">2026년 (현행 · 12/31 마감)</button>
+                <button type="button" class="mode-btn year-btn" data-year="2027" aria-pressed="false">2027년 (권역별 차등)</button>
+              </div>
+              <span class="hint">귀속 연도는 <strong>결제 완료일</strong>이 정합니다. 2026년 12월 31일 23:30 이전 결제분은 종전 공제율(2026년), 2027년 1월 1일 00시 이후 결제분은 새 권역별 공제율(2027년)이 적용됩니다(부칙 제51조).</span>
+            </div>
+            <div class="field full" id="regionField" hidden>
+              <span class="field-label">2027년 기부 지역 권역 (지방우대권역)</span>
+              <div class="mode-toggle wrap" role="group" aria-label="2027년 기부 지역 권역">
+                <button type="button" class="mode-btn region-btn active" data-region="1" aria-pressed="true">1권역 (수도권)</button>
+                <button type="button" class="mode-btn region-btn" data-region="2" aria-pressed="false">2권역 (비수도권 광역시 등)</button>
+                <button type="button" class="mode-btn region-btn" data-region="3" aria-pressed="false">3권역 (기타 비수도권)</button>
+                <button type="button" class="mode-btn region-btn" data-region="4" aria-pressed="false">4권역 (비수도권 우대지역)</button>
+              </div>
+              <span class="hint"><strong>시행령 미확정(2026-12-24)</strong> — 행정안전부 고시 제2026-66호 별표(229개 시·군·구) 기준 잠정 구분입니다. 1권역: 서울 25개 구·경기 24개 시(광주시 포함)·인천 9개 구 / 3권역: 목포·여수·순천·나주·광양·무안, 제주, 동두천·연천·가평, 강화·옹진, 강원 8개 시군, 충남·충북 12개 시군, 전북 완주, 경북 7개 시·군, 경남 창원·김해·진주·거제·양산·사천 / 4권역: 전남 16개 군, 경북 14개 시·군, 경남 12개 시·군, 전북 10개 시·군, 강원 태백·삼척·정선·고성·양양, 충남 금산·서천, 충북 영동, 대구 군위. 세액공제용 권역 명단은 조세특례제한법 시행령에서 따로 정합니다.</span>
+            </div>
+            <div class="field full" id="specialField" hidden>
+              <label for="specialChk" style="display:flex;align-items:center;gap:8px;font-weight:700">
+                <input type="checkbox" id="specialChk" style="width:18px;height:18px"> 특별재난지역 지자체 (선포일부터 3개월 이내 기부)
+              </label>
+              <span class="hint">특별재난지역으로 선포된 지자체에 선포일부터 3개월 이내(조세특례제한법 시행령 제53조의2) 기부하면 20만 원 초과분에 <strong>30%(지방소득세 포함 33%)</strong>가 적용됩니다(권역 공제율 대신).</span>
+            </div>
+            <div class="field full" id="localField" hidden>
+              <label for="localChk" style="display:flex;align-items:center;gap:8px;font-weight:700">
+                <input type="checkbox" id="localChk" checked style="width:18px;height:18px"> 지방소득세 10% 특례 유지(가정) — 끄면 일몰 반영
+              </label>
+              <span class="hint">지방세특례제한법 제167조의2(소득세 세액공제액의 10% 개인지방소득세 감면)는 <strong>2026년 12월 31일 일몰</strong> 예정입니다. 2029년까지 연장안(의안 2221925)은 국회 심사 중이며 12/2 통과 세법 개정안에는 없었습니다. 체크하면 지방세 포함(44%·55%·16.5%·27.5%), 해제하면 소득세만(40%·50%·15%·25%, 10만 원 이하 90.91%)으로 계산합니다.</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>3. 답례품 비율</legend>
+          <p class="fs-note">지자체는 기부금의 <strong>30% 이내</strong>에서 답례품 포인트를 제공합니다(고향사랑기부금에 관한 법률 제9조·시행령 제5조). 30%를 꽉 채우는 지자체가 많지만 비율은 지자체마다 다릅니다.</p>
+          <div class="field-grid">
+            <div class="field full">
+              <label for="giftPct">답례품 비율</label>
+              <div class="input-wrap">
+                <input type="number" id="giftPct" name="giftPct" inputmode="decimal" min="0" max="100" step="1" value="30">
+                <span class="unit">%</span>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn gift-preset" data-val="30">30% (최대)</button>
+                <button type="button" class="preset-btn gift-preset" data-val="20">20%</button>
+                <button type="button" class="preset-btn gift-preset" data-val="10">10%</button>
+                <button type="button" class="preset-btn gift-preset" data-val="0">0% (답례품 없음)</button>
+              </div>
+              <span class="hint">30%를 넘겨 입력하면 30%로 계산하고 경고합니다. 포인트 유효기간은 5년이고 기부한 지자체의 답례품만 구매할 수 있습니다.</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>4. 결정세액 한도 (선택)</legend>
+          <p class="fs-note">세액공제는 <strong>해당 과세기간의 종합소득산출세액</strong>을 한도로 하며 한도를 넘은 금액은 <strong>이월공제되지 않습니다</strong>(조세특례제한법 제58조 제2항). 다른 세액공제를 뺀 뒤 남은 결정세액이 공제액보다 적으면 실제 공제액이 줄어듭니다.</p>
+          <div class="field-grid">
+            <div class="field full">
+              <span class="field-label">한도 확인 방법</span>
+              <div class="mode-toggle wrap" role="group" aria-label="결정세액 한도 확인 방법">
+                <button type="button" class="mode-btn capmode-btn active" data-capmode="none" aria-pressed="true">한도 미적용 (충분 가정)</button>
+                <button type="button" class="mode-btn capmode-btn" data-capmode="direct" aria-pressed="false">결정세액 직접 입력</button>
+                <button type="button" class="mode-btn capmode-btn" data-capmode="salary" aria-pressed="false">연봉으로 간편 추정</button>
+              </div>
+            </div>
+            <div class="field full" id="directField" hidden>
+              <label for="decisionTax">결정세액 (기부금 공제 전, 소득세 기준)</label>
+              <div class="input-wrap">
+                <input type="number" id="decisionTax" name="decisionTax" inputmode="numeric" min="0" step="10" placeholder="예: 150">
+                <span class="unit">만원</span>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn decision-preset" data-val="50">50만 원</button>
+                <button type="button" class="preset-btn decision-preset" data-val="100">100만 원</button>
+                <button type="button" class="preset-btn decision-preset" data-val="150">150만 원</button>
+                <button type="button" class="preset-btn decision-preset" data-val="200">200만 원</button>
+                <button type="button" class="preset-btn decision-preset" data-val="300">300만 원</button>
+              </div>
+              <span class="hint">근로소득 연말정산 <strong>결정세액</strong>에서 <strong>지방소득세를 뺀 소득세</strong> 금액을 넣으세요(급여명세서·홈택스 연말정산 미리보기·근로소득 원천징수영수증의 '결정세액' 항목). 0을 넣으면 공제받을 세금이 없다는 뜻입니다.</span>
+            </div>
+            <div class="field full" id="salaryField" hidden>
+              <label for="salary">연봉 (세전 총급여)</label>
+              <div class="input-wrap">
+                <input type="number" id="salary" name="salary" inputmode="numeric" min="0" step="100" placeholder="예: 5000">
+                <span class="unit">만원</span>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn salary-preset" data-val="3000">3,000만 원</button>
+                <button type="button" class="preset-btn salary-preset" data-val="4000">4,000만 원</button>
+                <button type="button" class="preset-btn salary-preset" data-val="5000">5,000만 원</button>
+                <button type="button" class="preset-btn salary-preset" data-val="6000">6,000만 원</button>
+                <button type="button" class="preset-btn salary-preset" data-val="8000">8,000만 원</button>
+              </div>
+              <span class="hint">2026년 귀속 근로소득공제·4대보험 근로자 부담(국민연금 4.75%·건강보험 3.595%·장기요양 0.9448%·고용보험 0.9%)·기본공제 본인 1명 150만 원·근로소득세액공제·표준세액공제 13만 원만 반영한 <strong>간이 추정</strong>입니다. 연금저축·IRP·월세·신용카드·자녀 공제는 반영하지 않아 실제 결정세액보다 클 수 있습니다.</span>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+
+      <!-- 결과 -->
+      <section class="calc-result" aria-label="고향사랑기부제 세액공제·답례품 계산 결과">
+        <div class="result-main" aria-live="polite">
+          <div class="label" id="resLabel">총 혜택 (세액공제 + 답례품)</div>
+          <div class="amount" id="resAmount">—</div>
+          <span class="res-badge cap" id="resBadge" style="display:none"></span>
+          <span class="res-badge mid" id="resBadge2" style="display:none"></span>
+          <div class="sub" id="resSub" style="margin-top:6px">기부 금액을 입력하면 세액공제(2026년 100%·44%·16.5%, 2027년 권역별)와 답례품 30%를 합친 총 혜택, 실질 부담액을 바로 계산합니다.</div>
+          <div class="result-refund" id="resBox" style="display:none"></div>
+        </div>
+
+        <div class="result-stats">
+          <div class="stat"><div class="k">예상 세액공제 합계 (소득세 + 지방소득세)</div><div class="v" id="statCredit">—</div></div>
+          <div class="stat"><div class="k">소득세 공제 (국세)</div><div class="v" id="statIncome">—</div></div>
+          <div class="stat"><div class="k">개인지방소득세 공제 (10%)</div><div class="v" id="statLocal">—</div></div>
+          <div class="stat"><div class="k">답례품 환산 가치</div><div class="v" id="statGift">—</div></div>
+          <div class="stat"><div class="k">총 혜택 (세액공제 + 답례품)</div><div class="v" id="statTotal">—</div></div>
+          <div class="stat"><div class="k">실질 부담액 (기부금 − 총 혜택)</div><div class="v" id="statBurden">—</div></div>
+          <div class="stat"><div class="k">기부금 대비 회수율</div><div class="v" id="statRecovery">—</div></div>
+          <div class="stat"><div class="k">2026년 대비 혜택 차이</div><div class="v" id="statDiff">—</div></div>
+        </div>
+
+        <div class="warnings" id="warnings" aria-live="polite"></div>
+
+        <div class="breakdown">
+          <h3>계산 상세 내역</h3>
+          <table>
+            <tbody id="breakdownBody"></tbody>
+          </table>
+        </div>
+
+        <div class="breakdown">
+          <h3>기부 구간별 세액공제 명세 — 10만 원 이하 / 10~20만 원 / 20만 원 초과</h3>
+          <div class="compare-wrap">
+            <table class="compare-table leave-table">
+              <thead>
+                <tr><th>기부 구간</th><th>구간 금액</th><th>공제율<br>(소득세 / 지방세 포함)</th><th>소득세 공제</th><th>지방소득세<br>공제 (10%)</th><th>구간 합계</th></tr>
+              </thead>
+              <tbody id="bracketBody"></tbody>
+            </table>
+          </div>
+          <p class="compare-note" id="bracketNote"></p>
+        </div>
+
+        <div class="breakdown">
+          <h3>주요 기부금액별 비교 — 10만 · 15만 · 20만 · 30만 · 50만 · 100만 · 200만 · 500만 원</h3>
+          <div class="compare-wrap">
+            <table class="compare-table leave-table">
+              <thead>
+                <tr><th>기부액</th><th>소득세<br>공제</th><th>지방소득세<br>공제</th><th>세액공제<br>합계</th><th>답례품</th><th>총 혜택</th><th>실질<br>부담액</th><th>회수율</th></tr>
+              </thead>
+              <tbody id="amountTableBody"></tbody>
+            </table>
+          </div>
+          <p class="compare-note" id="amountTableNote"></p>
+        </div>
+
+        <div class="breakdown">
+          <h3>2026년 현행 vs 2027년 지방우대권역별 혜택 비교</h3>
+          <div class="compare-wrap">
+            <table class="compare-table leave-table">
+              <thead>
+                <tr><th>적용 연도·권역</th><th>소득세 공제</th><th>지방소득세<br>공제</th><th>답례품</th><th>총 혜택</th><th>2026년 대비</th></tr>
+              </thead>
+              <tbody id="yearTableBody"></tbody>
+            </table>
+          </div>
+          <p class="compare-note" id="yearTableNote"></p>
+        </div>
+
+        <div class="calc-notes">
+          <strong>이 계산기의 가정 (2026년 12월 24일 기준)</strong>
+          <ul>
+            <li><strong>2026년 기부분(조세특례제한법 제58조 제1항, 법률 제21467호 시행 2026.9.18.)</strong> — 10만 원 이하: 기부금 × 110분의 100 / 10만 원 초과 20만 원 이하: 10만 원 × 110분의 100 + (기부금 − 10만 원) × 40% / 20만 원 초과 2,000만 원 이하: 10만 원 × 110분의 100 + 10만 원 × 40% + (기부금 − 20만 원) × 15%. 10~20만 원 40% 구간은 2026년 1월 1일 이후 기부분부터 신설(법률 제21223호, 2025.12.23. 공포)되었습니다.</li>
+            <li><strong>2027년 기부분(법률 제22152호, 2026.12.22. 공포·2027.1.1. 시행, 제58조 제1항)</strong> — 10만 원 이하 110분의 100은 모든 권역 동일. 10만 원 초과 20만 원 이하: 1·2권역 40% / 3·4권역 50%. 20만 원 초과: 1·2권역 15% / 3권역 15% / 4권역 25%. 둘 이상 지자체에 기부하면 합계액 기준이며 적용순서는 대통령령(같은 조 제4항 신설). 2027년 1월 1일 전 기부분은 종전 규정(부칙 제51조).</li>
+            <li><strong>개인지방소득세 10% 감면(지방세특례제한법 제167조의2 제1항)</strong> — 소득세 세액공제액의 10%를 개인지방소득세에서 공제합니다. 이 특례가 더해져 공제율이 100%·44%·16.5%(2026년), 1·2권역 44%·16.5%, 3권역 55%·16.5%, 4권역 55%·27.5%가 됩니다. 조항은 2026년 12월 31일까지 적용되는 한시 특례이며, 2027년은 '지방소득세 10% 특례 유지' 체크로 지방세 포함/소득세만(일몰)을 전환합니다.</li>
+            <li><strong>특별재난지역(제58조 제1항 제3호, 시행령 제53조의2)</strong> — 선포일부터 3개월 이내 기부한 20만 원 초과분에 30%(소득세 기준). 지방소득세 포함 33%. 4권역 25%보다 우선 적용됩니다.</li>
+            <li><strong>원 단위 절사</strong> — 소득세 공제액은 계산식 합계(10만 × 100/110 + …)를 원 미만 절사하고, 개인지방소득세 공제액은 적용 소득세 공제액의 10%에서 원 미만을 절사합니다. 그래서 10만 원 기부는 90,909원 + 9,090원 = 99,999원(공식 안내 10만 원과 1원 차이), 20만 원은 143,999원(안내 14만 4,000원)으로 표시됩니다.</li>
+            <li><strong>결정세액 한도(제58조 제2항)</strong> — 세액공제액은 종합소득산출세액 한도이며 초과분은 이월공제되지 않습니다. 계산기는 기부금 공제 전 결정세액(소득세)을 한도로 실제 적용액을 자릅니다. '연봉 간편 추정'은 근로소득공제·4대보험료·기본공제(본인 1명)·근로소득세액공제·표준세액공제 13만 원만 반영한 간이 추정치입니다.</li>
+            <li><strong>연간 한도·답례품</strong> — 1인 연 2,000만 원(고향사랑기부금에 관한 법률 제8조, 2025.1.1. 상향), 답례품은 기부금의 30% 이내 포인트(같은 법 제9조·시행령 제5조, 유효기간 5년). 한도 초과 기부금과 30%를 넘는 답례품 비율은 잘라서 계산합니다.</li>
+            <li><strong>2027년 권역(잠정)</strong> — 세액공제에 적용할 권역 명단과 복수 지자체 적용순서는 조세특례제한법 시행령에서 정하며 2026년 12월 24일 기준 미확정입니다. 계산기는 행정안전부 고시 제2026-66호(2026.11.3. 시행) 별표의 지방우대지수 1~4권역(229개 시·군·구)을 사용했습니다.</li>
+            <li><strong>미반영</strong> — 지자체별 답례품 비율 차이와 품목, 사업자의 필요경비 산입(10만 원 초과분, 이월결손금 차감 후 소득금액 한도), 5월 종합소득세 신고자의 지방소득세 정산 방식, 지자체 추가 기부 이벤트·포인트 소멸 조건, 2027년 이후 추가 세법 개정.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <aside class="ad-slot" aria-label="광고 영역">광고·제휴 링크 영역 (추후 애드센스 배치 예정)</aside>
+
+    <section class="section content-note">
+      <div class="section-head">
+        <h2>2026~2027 고향사랑기부제, 얼마 내면 얼마 돌려받을까</h2>
+        <p>10만 원 이하 100% · 10~20만 원 44% · 20만 원 초과 16.5% · 2027년 지방우대권역 55%·27.5% · 답례품 30% · 12월 31일 23시 30분 마감 · 연간 2,000만 원</p>
+      </div>
+      <div class="article-body">
+        <p>연말이 다가오면 가장 계산이 단순한 절세 수단으로 <strong>고향사랑기부제</strong>가 꼽힌다. 내가 사는 곳이 아닌 지방자치단체에 기부하면 낸 돈의 상당 부분이 세금에서 빠지고, 기부금의 30% 안팎을 해당 지역 특산품(답례품)으로 돌려받는다. 2026년에는 <strong>10만 원 초과 20만 원 이하 구간의 공제율이 44%로 새로 생겨</strong>, 20만 원을 기부하면 낸 돈보다 3,999원(안내상 4,000원)을 더 돌려받는다.</p>
+        <p>여기에 2027년 1월 1일부터는 <strong>기부한 지역의 지방우대권역에 따라 공제율이 달라진다</strong>. 2026년 12월 2일 국회를 통과하고 12월 22일 공포된 조세특례제한법 개정안(법률 제22152호)이 10만 원을 넘는 기부금의 공제율을 수도권·광역시(1·2권역), 기타 비수도권(3권역), 비수도권 우대지역(4권역)으로 나눴다. 그래서 지금은 "2026년 안에 20만 원을 넣을까, 2027년 1월에 3·4권역에 넣을까", "낼 세금(결정세액)보다 공제액이 커지지 않을까"를 함께 따져야 한다.</p>
+        <p>이 계산기는 기부 금액과 적용 연도(2026년 현행 / 2027년 권역별), 2027년 기부 지역 권역, 답례품 비율(기본 30%), 선택적으로 결정세액(직접 입력 또는 연봉 간편 추정)을 받아 <strong>예상 세액공제(소득세·지방소득세 분리), 답례품 환산 가치, 총 혜택, 실질 부담액</strong>을 계산한다. 아래 해설에서 공제식·권역 구분·결정세액 한도·마감 시각·간소화 90,909원 표시 원리를 순서대로 정리했다.</p>
+
+        <h2>1. 2026년 세액공제 공식 — 10만 원 100% · 10~20만 원 44% · 20만 원 초과 16.5%</h2>
+        <p>고향사랑기부금 세액공제의 근거는 <strong>조세특례제한법 제58조 제1항</strong>이다. 법 조문은 기부금을 세 구간으로 나눠 <strong>소득세</strong> 공제액을 정하고, 여기에 <strong>지방세특례제한법 제167조의2 제1항</strong>이 소득세 공제액의 10%를 개인지방소득세에서 함께 빼준다. 그래서 안내에 쓰는 100%·44%·16.5%는 지방소득세를 포함한 숫자이고, 법 조문의 소득세율은 <strong>110분의 100(약 90.91%)·40%·15%</strong>다.</p>
+        <div class="info-box"><h3>2026년 기부분 구간별 세액공제율 (지방소득세 포함)</h3></div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>기부금 구간 (1인 연간 합계)</th><th>소득세 공제 (법 조문)</th><th>지방소득세 포함</th><th>10만 원 기부 시 계산 예</th></tr></thead>
+            <tbody>
+              <tr><td>10만 원 이하</td><td>110분의 100</td><td><strong>100%</strong></td><td>소득세 90,909원 + 지방소득세 9,090원 = 99,999원</td></tr>
+              <tr><td>10만 원 초과 ~ 20만 원 이하</td><td>40%</td><td><strong>44%</strong> (2026년 신설)</td><td>10만 원 + 10만 원 × 44% = 144,000원 → 143,999원</td></tr>
+              <tr><td>20만 원 초과 ~ 2,000만 원 이하</td><td>15%</td><td><strong>16.5%</strong></td><td>20만 원까지 143,999원 + 초과분 × 16.5%</td></tr>
+              <tr><td>특별재난지역 20만 원 초과분</td><td>30%</td><td><strong>33%</strong></td><td>선포일부터 3개월 이내 기부분에 한정</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>10만 원 초과 20만 원 이하 구간의 40%는 <strong>2026년 1월 1일 이후 기부분부터</strong> 적용된다(법률 제21223호, 2025.12.23. 공포, 부칙 제13조). 2025년까지는 10만 원을 넘는 금액 전체가 15%였다. 그래서 20만 원을 기부했을 때 세액공제가 2025년 116,499원(소득세 105,909원 + 지방소득세 10,590원)에서 2026년 143,999원으로 <strong>27,500원 늘었다</strong>.</p>
+        <div class="info-box">
+          <h3>계산식은 세 구간을 순서대로 더한다</h3>
+          <ul>
+            <li><b>① 10만 원 이하</b> — 기부금 × 100/110 (예: 100,000 × 100/110 = 90,909.09원)</li>
+            <li><b>② 10만 원 초과 ~ 20만 원</b> — 10만 원 × 100/110 + (기부금 − 10만 원) × 40%</li>
+            <li><b>③ 20만 원 초과 ~ 2,000만 원</b> — ① + 10만 원 × 40% + (기부금 − 20만 원) × 15%</li>
+            <li><b>④ 원 단위 절사</b> — 소득세 공제액 합계를 원 미만 절사하고, 지방소득세는 그 금액의 10%에서 원 미만 절사</li>
+          </ul>
+        </div>
+        <p>예를 들어 50만 원을 기부하면 90,909원 + 40,000원 + 300,000원 × 15%(45,000원) = 소득세 175,909원, 지방소득세 17,590원으로 <strong>세액공제 합계 193,499원</strong>이다. 안내문에 나오는 19만 3,500원과 1원 차이는 원 미만 절사 때문이다. 100만 원이면 소득세 250,909원 + 지방소득세 25,090원 = <strong>275,999원</strong>(안내 27만 6,000원), 2,000만 원 한도를 꽉 채우면 소득세 3,100,909원 + 지방소득세 310,090원 = <strong>3,410,999원</strong>(안내 341만 1,000원)이다.</p>
+
+        <h2>2. 2027년 1월 1일부터 달라지는 것 — 지방우대권역별 55%·27.5%</h2>
+        <p>2026년 12월 22일 공포된 <strong>조세특례제한법 일부개정법률(법률 제22152호, 2027년 1월 1일 시행)</strong>은 제58조 제1항 제2호·제3호를 기부 대상 지방자치단체가 속한 <strong>지방우대권역</strong>에 따라 나눴다. 부칙 제51조는 시행 전(2026년 12월 31일까지) 기부한 금액에 대해 종전 규정을 적용하도록 했다.</p>
+        <div class="info-box"><h3>2027년 1월 1일 이후 기부분 공제율 — 소득세 기준(괄호는 지방소득세 포함)</h3></div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>기부금 구간</th><th>1·2권역 (수도권·비수도권 광역시 등)</th><th>3권역 (기타 비수도권)</th><th>4권역 (비수도권 우대지역)</th></tr></thead>
+            <tbody>
+              <tr><td>10만 원 이하</td><td>110분의 100 (100%)</td><td>110분의 100 (100%)</td><td>110분의 100 (100%)</td></tr>
+              <tr><td>10만 원 초과 ~ 20만 원 이하</td><td>40% (44%)</td><td><strong>50% (55%)</strong></td><td><strong>50% (55%)</strong></td></tr>
+              <tr><td>20만 원 초과 ~ 2,000만 원 이하</td><td>15% (16.5%)</td><td>15% (16.5%)</td><td><strong>25% (27.5%)</strong></td></tr>
+              <tr><td>특별재난지역 20만 원 초과분</td><td>30% (33%)</td><td>30% (33%)</td><td>30% (33%)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>바뀌는 곳은 <strong>3·4권역의 10~20만 원 구간(44%→55%)</strong>과 <strong>4권역의 20만 원 초과분(16.5%→27.5%)</strong>뿐이다. 10만 원 이하 전액 공제와 1·2권역 공제율은 2026년과 같다. 20만 원까지 전액 공제하는 방안(의안 2223802, 2026.12.9. 발의)은 발의만 됐을 뿐 통과되지 않았다. 개정법은 또 제58조 제4항을 신설해 <strong>한 해에 둘 이상의 지자체에 기부하면 합계액을 기준</strong>으로 구간을 나누고, 어느 지자체 기부금을 높은 구간에 먼저 넣는지는 대통령령으로 정하도록 했다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>기부액</th><th>2026년 현행</th><th>2027년 3권역</th><th>2027년 4권역</th><th>4권역 2026년 대비</th></tr></thead>
+            <tbody>
+              <tr><td>20만 원</td><td>143,999원</td><td>154,999원</td><td>154,999원</td><td>+11,000원</td></tr>
+              <tr><td>30만 원</td><td>160,499원</td><td>171,499원</td><td>182,499원</td><td>+22,000원</td></tr>
+              <tr><td>50만 원</td><td>193,499원</td><td>204,499원</td><td><strong>237,499원</strong></td><td>+44,000원</td></tr>
+              <tr><td>100만 원</td><td>275,999원</td><td>286,999원</td><td><strong>374,999원</strong></td><td>+99,000원</td></tr>
+              <tr><td>2,000만 원</td><td>3,410,999원</td><td>3,410,999원</td><td><strong>5,599,999원</strong></td><td>+2,189,000원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>4권역(비수도권 우대지역)에 50만 원을 기부하면 세액공제가 193,499원에서 237,499원으로 <strong>44,000원</strong>, 100만 원이면 <strong>99,000원</strong> 늘어난다. 다만 이 숫자에는 아직 확정되지 않은 전제가 둘 있다.</p>
+        <div class="info-box">
+          <h3>아직 확정되지 않은 것① — 세액공제용 권역 명단(시행령)</h3>
+          <p>법 조문은 "지방우대권역 중 1권역 및 2권역 등 <strong>대통령령으로 정하는 지역</strong>"이라고만 적고 있다. 행정안전부는 2026년 11월 3일 고시 제2026-66호(지방우대지수 운영 및 관리 규정) 별표로 전국 229개 시·군·구를 네 권역으로 나눴지만, 이는 정책 전반의 기준이다. <strong>세액공제에 실제로 적용할 권역 명단과 복수 지자체 적용순서는 조세특례제한법 시행령</strong>에서 정하며, 2026년 12월 24일 기준 아직 나오지 않았다(2027년 2월 개정 예정으로 보도). 계산기는 고시 별표를 잠정 기준으로 쓰고 있으므로, 1월에 기부할 때는 고향사랑e음이나 해당 지자체 공지에서 최종 권역을 확인해야 한다.</p>
+        </div>
+        <div class="info-box">
+          <h3>아직 확정되지 않은 것② — 지방소득세 10% 감면 일몰(2026.12.31.)</h3>
+          <p>55%·27.5%라는 숫자는 소득세 공제율(50%·25%)에 <strong>지방세특례제한법 제167조의2 제1항</strong>(소득세 세액공제액의 10% 개인지방소득세 감면)이 2027년에도 이어진다는 전제가 붙어 있다. 이 조항은 법률 제12955호 부칙 제2조에 따라 <strong>2026년 12월 31일까지</strong> 적용되는 한시 특례다. 2029년까지 늘리는 개정안(의안 2221925)은 10월 16일 국회에 제출돼 행정안전위원회 심사 중이지만, 12월 2일 통과한 세법 개정안 11건에는 들어가지 않았다. <strong>연장되지 않으면 2027년에는 소득세 기준 공제율(10만 원 이하 90.91%, 1·2권역 40%·15%, 3권역 50%·15%, 4권역 50%·25%)만 적용</strong>되어 지방소득세 공제가 0원이 된다. 계산기 2번 항목의 '지방소득세 10% 특례 유지' 체크를 끄면 이 경우를 바로 계산할 수 있다. 연장 여부는 2027년 초 국세청·위택스·연말정산 안내로 다시 확인하는 게 안전하다.</p>
+        </div>
+        <div class="info-box"><h3>지방우대권역 1~4권역 잠정 구분 (행정안전부 고시 제2026-66호 별표, 229개 시·군·구)</h3></div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>권역</th><th>단체 수</th><th>성격</th><th>주요 예시</th></tr></thead>
+            <tbody>
+              <tr><td>1권역</td><td>58곳</td><td>수도권</td><td>서울 25개 구 전 지역, 경기 24개 시(수원·성남·고양·용인·화성·광주시 등), 인천 9개 구</td></tr>
+              <tr><td>2권역</td><td>55곳</td><td>비수도권 광역시 등</td><td>부산 11개 구, 대구 5개 구, 대전·세종 전 지역, 광주 5개 구, 경기 안성·포천·여주·양평, 전북 전주·군산·익산, 경북 구미</td></tr>
+              <tr><td>3권역</td><td>55곳</td><td>기타 비수도권</td><td>부산 서·동·영도·금정구·기장군, 대구 서·남구·달성군, 인천 강화·옹진, 경기 동두천·연천·가평, 강원 8개 시군, 충남 7개·충북 5개 시군, 전북 완주, 전남 목포·여수·순천·나주·광양·무안, 경북 7개 시·군, 경남 창원·김해·진주·거제·양산·사천, 제주</td></tr>
+              <tr><td>4권역</td><td>61곳</td><td>비수도권 우대지역</td><td>대구 군위, 강원 태백·삼척·정선·고성·양양, 충북 영동, 충남 금산·서천, 전북 정읍·남원·김제 등 10곳, 전남 16개 군, 경북 안동·영천·상주 등 14개 시·군, 경남 통영·밀양·하동 등 12개 시·군</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tip">인구감소지역이라고 자동으로 4권역이 되는 것은 아니고, 같은 도 안에서도 갈린다. 예를 들어 경북에 50만 원을 기부하면 구미시(2권역)는 193,499원, 포항시(3권역)는 204,499원, 안동시(4권역)는 237,499원이다. 수도권이라도 인천 강화·옹진, 경기 동두천·연천·가평은 3권역이다.</p>
+
+        <h2>3. 기부액별 실제 혜택 — 세액공제 + 답례품 30%</h2>
+        <p>답례품은 기부금의 <strong>30% 이내</strong>에서 고향사랑e음포인트로 적립된다(고향사랑기부금에 관한 법률 제9조·시행령 제5조). 30%를 꽉 채우는 지자체가 많다고 보고 계산기에서는 기본 30%로 환산했다. 2026년 기준 기부액별 혜택은 다음과 같다(원 단위 절사, 결정세액 충분 가정).</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>기부액</th><th>세액공제 (소득세 + 지방소득세)</th><th>답례품 30%</th><th>총 혜택</th><th>실질 부담액</th><th>회수율</th></tr></thead>
+            <tbody>
+              <tr><td>10만 원</td><td>99,999원 (90,909 + 9,090)</td><td>30,000원</td><td><strong>129,999원</strong></td><td>순이익 29,999원</td><td>130.0%</td></tr>
+              <tr><td>15만 원</td><td>121,999원 (110,909 + 11,090)</td><td>45,000원</td><td><strong>166,999원</strong></td><td>순이익 16,999원</td><td>111.3%</td></tr>
+              <tr><td>20만 원</td><td>143,999원 (130,909 + 13,090)</td><td>60,000원</td><td><strong>203,999원</strong></td><td>순이익 3,999원</td><td>102.0%</td></tr>
+              <tr><td>30만 원</td><td>160,499원 (145,909 + 14,590)</td><td>90,000원</td><td><strong>250,499원</strong></td><td>49,501원</td><td>83.5%</td></tr>
+              <tr><td>50만 원</td><td>193,499원 (175,909 + 17,590)</td><td>150,000원</td><td><strong>343,499원</strong></td><td>156,501원</td><td>68.7%</td></tr>
+              <tr><td>100만 원</td><td>275,999원 (250,909 + 25,090)</td><td>300,000원</td><td><strong>575,999원</strong></td><td>424,001원</td><td>57.6%</td></tr>
+              <tr><td>200만 원</td><td>440,999원 (400,909 + 40,090)</td><td>600,000원</td><td><strong>1,040,999원</strong></td><td>959,001원</td><td>52.0%</td></tr>
+              <tr><td>500만 원</td><td>935,999원 (850,909 + 85,090)</td><td>1,500,000원</td><td><strong>2,435,999원</strong></td><td>2,564,001원</td><td>48.7%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>회수율만 보면 10만 원(130.0%)이 가장 높고, 20만 원(102.0%)이 <strong>낸 돈보다 더 돌려받는 마지막 지점</strong>이다. 30만 원부터는 회수율이 83.5%로 내려가지만 돌려받는 절대 금액은 커진다. 20만 원 구간까지 전액 공제하라는 요구가 국회에서 나왔지만, 재정경제부 반대로 이번 개정안에서는 빠졌다. "10만 원은 무조건 채우고, 여윳돈이 있으면 20만 원까지 채운다"가 가장 흔한 선택이다.</p>
+        <p class="tip">해마다 10만 원 전액 공제 구간과 2,000만 원 한도는 새로 채워진다. 2026년 몫은 12월 31일 23시 30분까지 결제하고, 2027년 몫은 1월 1일 이후 따로 채우면 두 해 모두 전액 공제를 받을 수 있다.</p>
+
+        <h2>4. 결정세액 한도 — 낼 세금보다 공제가 크면 잘려 나간다</h2>
+        <p>세액공제는 "돌려받는 현금"이 아니라 "낼 세금에서 빼주는 금액"이다. 조세특례제한법 제58조 제2항은 공제액을 <strong>해당 과세기간의 종합소득산출세액 한도</strong>로 정하고, 한도를 넘은 금액은 <strong>이월공제되지 않는다</strong>. 연말정산에서는 다른 세액공제(근로소득세액공제·연금저축·월세·자녀 등)를 빼고 남은 <strong>결정세액</strong>이 실질 한도가 된다. 결정세액이 0원이면 공제받을 세금이 없다.</p>
+        <div class="info-box"><h3>연봉별 간이 추정 결정세액 (2026년 귀속, 본인 1명·다른 공제 미반영)</h3></div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>연봉 (총급여)</th><th>근로소득공제</th><th>4대보험료 (근로자)</th><th>과세표준</th><th>산출세액</th><th>근로소득세액공제</th><th>표준세액공제</th><th>추정 결정세액</th></tr></thead>
+            <tbody>
+              <tr><td>3,000만 원</td><td>9,750,000원</td><td>2,915,040원</td><td>15,834,960원</td><td>1,115,244원</td><td>613,384원</td><td>130,000원</td><td><strong>371,860원</strong></td></tr>
+              <tr><td>4,000만 원</td><td>11,250,000원</td><td>3,886,560원</td><td>23,363,440원</td><td>2,244,516원</td><td>684,000원</td><td>130,000원</td><td><strong>1,430,516원</strong></td></tr>
+              <tr><td>5,000만 원</td><td>12,250,000원</td><td>4,858,200원</td><td>31,391,800원</td><td>3,448,770원</td><td>660,000원</td><td>130,000원</td><td><strong>2,658,770원</strong></td></tr>
+              <tr><td>6,000만 원</td><td>12,750,000원</td><td>5,830,440원</td><td>39,919,560원</td><td>4,727,934원</td><td>660,000원</td><td>130,000원</td><td><strong>3,937,934원</strong></td></tr>
+              <tr><td>8,000만 원</td><td>13,750,000원</td><td>7,730,040원</td><td>57,019,960원</td><td>7,924,790원</td><td>500,000원</td><td>130,000원</td><td><strong>7,294,790원</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>연봉 3,000만 원(간이 추정 결정세액 371,860원)이면 20만 원 기부(소득세 공제 130,909원)는 한도 안이지만, 200만 원 기부(소득세 공제 400,909원)는 <strong>29,049원이 잘려</strong> 실제 공제가 소득세 371,860원(지방소득세 37,186원 포함 409,046원)에서 멈춘다. 연봉 6,000만 원이면 2,000만 원 한도를 꽉 채우는 3,100,909원도 한도(3,937,934원) 안에 들어온다. 위 표는 근로소득공제·4대보험·기본공제(본인 1명)·근로소득세액공제·표준세액공제 13만 원만 반영한 간이 추정이라, 연금저축·IRP·월세·신용카드·자녀 공제가 있으면 실제 결정세액은 더 줄어든다. 정확한 값은 홈택스 연말정산 미리보기나 급여명세서·원천징수영수증의 '결정세액'으로 확인하자.</p>
+
+        <h2>5. 12월 31일 23시 30분 마감 — 어디서, 어떻게 넣나</h2>
+        <p>2026년 귀속으로 세액공제를 받으려면 <strong>2026년 12월 31일(목) 23시 30분</strong>까지 결제를 마쳐야 한다. 고향사랑e음(ilovegohyang.go.kr) 결제는 매일 01시부터 23시 30분까지 열리고, 귀속 연도는 신청일이 아니라 <strong>결제 완료일</strong>이 정한다. 31일 23시 30분을 넘기면 결제 자체가 되지 않고, 2027년 1월 1일 00시 이후 결제분은 2027년 과세연도 몫이 된다. 지난해 12월에는 하루 기부액이 20억 원을 넘는 날이 있을 만큼 접속이 몰렸으니, 지자체·금액·답례품을 미리 정하고 며칠 앞두고 결제하는 게 안전하다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>항목</th><th>내용</th><th>근거·유의점</th></tr></thead>
+            <tbody>
+              <tr><td>기부 주체</td><td>개인만 가능(개인사업자 포함, 법인 불가)</td><td>고향사랑기부금에 관한 법률</td></tr>
+              <tr><td>기부 가능 지역</td><td>주민등록상 주소지를 뺀 전국 모든 광역·기초 지자체</td><td>거주 광역·기초 모두 불가 (예: 경기 광주시민 → 경기도·광주시 제외)</td></tr>
+              <tr><td>연간 한도</td><td>1인 연 2,000만 원 (2025.1.1. 상향, 종전 500만 원)</td><td>여러 지자체 합계 기준, 횟수 제한 없음</td></tr>
+              <tr><td>세액공제</td><td>기부자 본인에게만 적용, 이월공제 없음</td><td>가족 명의 합산 불가</td></tr>
+              <tr><td>답례품</td><td>기부금의 30% 이내 포인트, 유효기간 5년</td><td>기부한 지자체 답례품만 구매, 현금·귀금속·유가증권 제외</td></tr>
+              <tr><td>마감</td><td>2026년 12월 31일(목) 23시 30분 결제 완료분</td><td>결제 후 원칙적으로 취소·환불·지자체 변경 불가</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="info-box">
+          <h3>온라인·은행 앱·오프라인</h3>
+          <ul>
+            <li><b>고향사랑e음</b> — 회원가입(본인 명의 휴대폰) → 기부하기 → 지자체 선택 → 주민등록번호 뒷자리로 거주지·잔여 한도 확인 → 금액 입력 → 납부(위택스·이택스) → 포인트 적립 → 답례품 선택</li>
+            <li><b>은행 앱·민간 플랫폼</b> — KB국민·신한·IBK기업·하나·NH농협·광주은행 앱, 고향드림·웰로·공감만세·삼쩜삼 고향사랑기부 같은 앱도 같은 방식으로 반영</li>
+            <li><b>오프라인</b> — 전국 농협은행·농축협 영업점에 신분증과 기부금을 들고 가서 기탁서를 쓰면 된다. 답례품은 이후 온라인에서 고른다.</li>
+            <li><b>결제가 끊겼다면</b> — 고향사랑e음 마이페이지 → 기부내역 → '다시 기부하기'로 이어간다.</li>
+          </ul>
+        </div>
+
+        <h2>6. 답례품 30% — 포인트로 5년, 지역 상품만</h2>
+        <p>답례품은 현금이 아니라 그 지자체의 <strong>기부포인트</strong>로 쌓인다. 적립률은 기부금의 30% 이내에서 지자체가 정하고(30%를 꽉 채우는 곳이 많다), 유효기간은 5년이며 같은 지자체 포인트는 누적해서 쓸 수 있다. 다른 지역 상품으로 바꾸거나 현금으로 돌려받을 수는 없다. 납부 후 포인트 반영까지 최대 3일 걸릴 수 있고, 포인트가 모자랄 때 카드로 차액을 보태는 방식은 지원되지 않는다.</p>
+        <p class="tip">순서를 뒤집어 보자. "얼마를 기부할까"보다 <strong>받고 싶은 답례품을 먼저 고르고 기부액을 역산</strong>하는 편이 빠르다. 3만 원짜리 답례품은 10만 원, 5만 원짜리는 약 16만 7,000원(5만 ÷ 0.3)을 그 지자체에 기부하면 된다. 답례품 비율을 30%보다 낮게 운영하는 지자체도 있으니 기부 전에 답례품몰에서 적립률을 확인하자.</p>
+
+        <h2>7. 연말정산 간소화에 90,909원으로 뜨는 이유</h2>
+        <p>10만 원을 기부했는데 국세청 연말정산 간소화 서비스에 <strong>90,909원</strong>으로만 보여 당황하는 사람이 많다. 오류가 아니다. 간소화 서비스에는 <strong>소득세 공제분</strong>만 올라오기 때문이다. 10만 원 이하 구간은 기부금 × 110분의 100이라 100,000 × 100/110 = 90,909원이 표시되고, 나머지 <strong>9,090원은 개인지방소득세</strong>에서 빠져 합계 99,999원이 된다. 20만 원이면 간소화에는 130,909원(지방소득세 13,090원 별도)이 표시된다.</p>
+        <div class="info-box">
+          <h3>연말정산 반영과 서류</h3>
+          <ul>
+            <li>기부금은 간소화 서비스에 자동으로 올라온다. 따로 신청할 것이 없다.</li>
+            <li>간소화에 안 보이면 홈택스에서 <strong>전자기부금영수증</strong>을 발급받아 첨부한다.</li>
+            <li>마이페이지의 <strong>기부증서는 기념용</strong>이라 세액공제 서류로 쓸 수 없다.</li>
+            <li>직장을 다니지 않거나 사업소득이 있으면 5월 종합소득세 신고 때 같은 영수증으로 공제받는다.</li>
+            <li>사업자는 10만 원 초과분을 세액공제 대신 <strong>필요경비</strong>에 산입한다(이월결손금을 뺀 소득금액 한도).</li>
+          </ul>
+        </div>
+
+        <h2>8. 12월에 낼까, 1월로 미룰까 — 주의사항</h2>
+        <p>귀속 연도는 결제일이 정한다. 1·2권역은 2026년과 2027년 공제율이 같아 시기에 따른 차이가 없다. 3·4권역(2027년 기준)은 1월에 내는 쪽이 유리하지만, 해마다 10만 원 전액 구간과 2,000만 원 한도가 새로 채워지므로 <strong>2026년 몫은 12월 31일 23시 30분까지 결제하고, 2027년 몫을 1월에 다시 채우는 쪽</strong>이 낫다. 2027년 1월에 기부하려면 시행령이 나오기 전이므로 고향사랑e음·지자체 공지에서 권역을 확인하고, 지방소득세 10% 특례 연장 여부도 함께 봐야 한다.</p>
+        <div class="info-box">
+          <h3>놓치기 쉬운 주의사항</h3>
+          <ul>
+            <li><b>취소·환불 불가</b> — 결제가 끝난 기부금은 원칙적으로 취소·반환이 안 되고 기부 지자체를 바꿀 수도 없다.</li>
+            <li><b>주민등록지 기부 불가</b> — 거주하는 광역자치단체와 기초자치단체 양쪽 모두 낼 수 없다. 온라인에서 주민등록번호 뒷자리를 넣으면 자동으로 걸러낸다.</li>
+            <li><b>본인 명의만</b> — 세액공제는 기부한 명의자 본인에게만 적용되고, 가족이 각자 기부한 금액을 한 사람에게 모을 수 없다.</li>
+            <li><b>한도 초과</b> — 1인 연 2,000만 원을 넘는 금액은 고향사랑e음에서 결제되지 않는다. 남은 한도를 먼저 확인하자.</li>
+            <li><b>2027년 미확정 사항</b> — 세액공제용 권역 명단·복수 지자체 적용순서(시행령)와 지방소득세 10% 특례 일몰(2026.12.31.)은 2026년 12월 24일 기준 확정되지 않았다.</li>
+          </ul>
+        </div>
+
+        <h2>9. 자주 묻는 질문</h2>
+        <p class="faq-q">Q. 2026년 고향사랑기부금은 얼마까지 돌려받나요?</p>
+        <p class="faq-a">2026년 기부분은 10만 원 이하 100%(소득세 90,909원 + 개인지방소득세 9,090원), 10만 원 초과 20만 원 이하 44%, 20만 원 초과 2,000만 원 이하 16.5%(개인지방소득세 포함)입니다. 특별재난지역으로 선포된 지자체에 선포일부터 3개월 이내 기부하면 20만 원 초과분에 33%가 적용됩니다. 20만 원을 기부하면 세액공제 143,999원(원 단위 절사, 안내상 14만 4,000원)과 답례품 6만 원을 합쳐 203,999원, 낸 돈보다 3,999원 더 돌려받습니다.</p>
+        <p class="faq-q">Q. 2027년부터 고향사랑기부제 공제율은 어떻게 바뀌나요?</p>
+        <p class="faq-a">2026년 12월 22일 공포된 조세특례제한법 일부개정법률(법률 제22152호, 2027년 1월 1일 시행)로 10만 원을 넘는 기부금의 공제율이 기부 지역(지방우대권역)에 따라 갈립니다. 10만 원 이하는 어느 권역이든 100% 그대로이고, 10만 원 초과 20만 원 이하는 1·2권역 44%(소득세 40%), 3·4권역 55%(소득세 50%), 20만 원 초과분은 1~3권역 16.5%(소득세 15%), 4권역 27.5%(소득세 25%)입니다(지방소득세 포함, 1·2권역은 2026년과 동일). 4권역에 50만 원을 기부하면 세액공제가 193,499원에서 237,499원으로 44,000원 늘어납니다.</p>
+        <p class="faq-q">Q. 내가 사는 지역이 몇 권역인지 어떻게 확인하나요? 권역 명단은 확정됐나요?</p>
+        <p class="faq-a">행정안전부는 2026년 11월 3일 고시 제2026-66호(지방우대지수 운영 및 관리 규정) 별표로 전국 229개 시·군·구를 1권역 58곳(서울 25개 구, 경기 24개 시, 인천 9개 구 등), 2권역 55곳, 3권역 55곳(목포·여수·순천·제주, 동두천·연천·가평, 강화·옹진, 창원·김해·진주 등), 4권역 61곳(전남 16개 군, 경북 14개 시군, 경남 12개 시군, 강원 태백·삼척·정선·고성·양양 등)으로 나눴습니다. 다만 세액공제에 실제 적용할 권역 명단과 여러 지자체에 기부할 때의 적용순서는 조세특례제한법 시행령에서 따로 정하며, 2026년 12월 24일 기준 아직 나오지 않았습니다. 기부 전 고향사랑e음과 해당 지자체 공지에서 최종 권역을 확인하세요.</p>
+        <p class="faq-q">Q. 2027년 55%·27.5%는 확정인가요? 지방소득세 10% 감면은 계속되나요?</p>
+        <p class="faq-a">표의 55%·27.5%에는 소득세 공제액의 10%를 개인지방소득세에서 깎아 주는 지방세특례제한법 제167조의2 제1항이 2027년에도 계속된다는 전제가 들어 있습니다. 이 조항은 2026년 12월 31일까지 적용되는 한시 특례이고, 2029년까지 연장하는 개정안(의안 2221925)은 2026년 12월 24일 기준 국회 심사 중이며 12월 2일 통과한 세법 개정안에는 포함되지 않았습니다. 연장되지 않으면 2027년에는 소득세 기준 공제율(10만 원 이하 90.91%, 1·2권역 40%·15%, 3권역 50%·15%, 4권역 50%·25%)만 적용되어 지방소득세 공제가 0원이 됩니다. 계산기의 '지방소득세 10% 특례 유지' 체크를 해제하면 이 경우를 계산할 수 있습니다.</p>
+        <p class="faq-q">Q. 결정세액이 적으면 세액공제를 다 못 받나요?</p>
+        <p class="faq-a">그렇습니다. 조세특례제한법 제58조 제2항은 고향사랑기부금 세액공제액을 해당 과세기간의 종합소득산출세액 한도로 정하고, 한도를 넘은 금액은 이월공제되지 않습니다. 다른 세액공제를 뺀 뒤 남은 결정세액이 공제액보다 적으면 그만큼만 돌려받습니다. 계산기에서 '결정세액 직접 입력'이나 '연봉으로 간편 추정'을 고르면 한도 초과분을 잘라내고 경고합니다. 예를 들어 연봉 6,000만 원(간이 추정 결정세액 3,937,934원)은 2,000만 원 기부(소득세 공제 3,100,909원)까지 한도 안이지만, 결정세액이 0원이면 공제받을 세금이 없습니다.</p>
+        <p class="faq-q">Q. 연말정산 간소화 서비스에 왜 10만 원이 아니라 90,909원으로 나오나요?</p>
+        <p class="faq-a">국세청 연말정산 간소화 서비스에는 소득세 공제분만 표시되기 때문입니다. 10만 원 이하 구간은 기부금 × 110분의 100으로 계산해 100,000 × 100/110 = 90,909원이 표시되고, 나머지 9,090원은 개인지방소득세에서 빠져 합계 99,999원이 됩니다. 20만 원이면 130,909원(지방소득세 13,090원)이 표시됩니다. 오류가 아니며, 기부금은 간소화 서비스에 자동으로 올라오므로 따로 신청할 필요가 없습니다. 마이페이지의 기부증서는 기념용이라 세액공제 서류로 쓸 수 없습니다.</p>
+        <p class="faq-q">Q. 2026년 귀속으로 인정받으려면 언제까지 결제해야 하나요?</p>
+        <p class="faq-a">2026년 12월 31일(목) 23시 30분까지 고향사랑e음(ilovegohyang.go.kr)에서 결제를 마쳐야 합니다. 고향사랑e음 결제는 매일 01시부터 23시 30분까지 열리고, 귀속 연도는 신청일이 아니라 결제 완료일이 정합니다. 23시 30분을 넘기면 결제가 되지 않고 2027년 1월 1일 이후 결제분은 2027년 과세연도 몫이 됩니다. 결제 후에는 원칙적으로 취소·환불이나 기부 지자체 변경이 되지 않으므로, 31일 당일 접속 폭주를 피해 미리 결제하고 마이페이지 기부내역에서 완료 상태를 확인하세요.</p>
+        <p class="faq-q">Q. 주소지에 기부할 수 있나요? 가족 명의나 여러 지자체는 어떻게 되나요?</p>
+        <p class="faq-a">주민등록상 주소지가 속한 광역자치단체와 기초자치단체에는 기부할 수 없습니다(예: 경기도 광주시민은 경기도와 광주시 제외). 기부는 개인만 할 수 있고 법인은 불가능하며, 1인 연간 2,000만 원까지입니다. 세액공제는 기부한 명의자 본인에게만 적용되어 가족 명의를 합산할 수 없고, 한 해에 여러 지자체에 나눠 기부해도 합계액을 기준으로 구간을 계산합니다(2027년부터 권역이 다른 지자체의 적용순서는 시행령으로 정함). 답례품은 기부금의 30% 이내 포인트로 지급되고 유효기간은 5년이며, 기부한 지자체의 답례품만 살 수 있습니다.</p>
+
+        <div class="info-box">
+          <h3>더 정확하게 확인하려면</h3>
+          <ul>
+            <li>기부·조회: 고향사랑e음(ilovegohyang.go.kr), 행정안전부 고향사랑기부제 안내, 관할 지자체 고향사랑 담당 부서</li>
+            <li>세금: 국세청 홈택스(hometax.go.kr)·손택스, 국세상담센터 126, 연말정산 간소화 서비스</li>
+            <li>법령: 조세특례제한법 제58조(2027.1.1. 시행 법률 제22152호, 2026.12.22. 공포)·시행령 제53조의2, 지방세특례제한법 제167조의2, 고향사랑기부금에 관한 법률 제8조·제9조·시행령 제5조, 행정안전부 고시 제2026-66호(지방우대지수 운영 및 관리 규정)</li>
+            <li>함께 보면 좋은 도구·글: <a href="../../guides/hometown-donation/index.html">2026 고향사랑기부제 세액공제 총정리</a>, <a href="../year-end-tax-calculator/index.html">2026~2027 연말정산 환급액 &amp; 카드 공제 계산기</a>, <a href="../yearend-settlement-calculator/index.html">2026 연말정산 세액·소득공제 예상 환급 계산기</a>, <a href="../salary-calculator/index.html">2026 월급 실수령액 &amp; 4대보험·소득세 계산기</a>, <a href="../gift-tax-calculator/index.html">2026~2027 증여세 &amp; 혼인·출산 공제 계산기</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="guide-grid" style="margin-top:18px">
+        <a class="card guide-card" href="../../guides/hometown-donation/index.html">
+          <div class="thumb"><img src="../../assets/img/gohyang-2026-summary-card.png?v=20261224a" alt="2026 고향사랑기부제 세액공제 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">연말정산</span>
+            <h3>2026 고향사랑기부제 세액공제 총정리</h3>
+            <p>10만 원까지 100%·10~20만 원 44%·12월 31일 23시 30분 마감·2027년 권역별 차등·답례품 30%</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../year-end-tax-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026~2027 연말정산 환급액 &amp; 카드 공제 계산기</h3>
+            <p>총급여·카드·월세·연금저축·IRP·주택청약으로 예상 환급액과 신용카드 25% 문턱 진단</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../yearend-settlement-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026 연말정산 세액·소득공제 예상 환급 계산기</h3>
+            <p>총급여와 공제 항목만 입력하면 예상 소득공제·세액공제, 결정세액, 절세·환급액 즉시 계산</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../gift-tax-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026~2027 증여세 &amp; 혼인·출산 공제 계산기</h3>
+            <p>증여재산공제·혼인출산 공제 1억 원·세대생략 할증·자진신고 세액공제 3% 반영</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong>Aidenblog 생활금융</strong>
+        <p>환급금·절세·숨은돈을 1분 만에 확인하는 생활 금융 도구함</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <a href="../../index.html">홈</a>
+        <a href="../../tools/yearend-settlement-calculator/index.html">연말정산 계산기</a>
+        <a href="../../tools/salary-calculator/index.html">실수령액 계산기</a>
+        <a href="../../tools/unemployment-calculator/index.html">실업급여 계산기</a>
+        <a href="../../tools/severance-calculator/index.html">퇴직금 계산기</a>
+        <a href="../../tools/deposit-calculator/index.html">예·적금 이자 계산기</a>
+        <a href="../../tools/loan-calculator/index.html">대출 이자 계산기</a>
+        <a href="../../tools/parental-leave-calculator/index.html">육아휴직 급여 계산기</a>
+        <a href="../../tools/jeonse-wolse-calculator/index.html">전월세 전환·비교 계산기</a>
+        <a href="../../tools/nhis-calculator/index.html">건강보험료·피부양자 계산기</a>
+        <a href="../../tools/year-end-tax-calculator/index.html">연말정산 환급·카드 공제 계산기</a>
+        <a href="../../tools/refinance-calculator/index.html">대출 갈아타기 계산기</a>
+        <a href="../../tools/national-pension-calculator/index.html">국민연금 예상 수령액 계산기</a>
+        <a href="../../tools/gift-tax-calculator/index.html">증여세·혼인출산 공제 계산기</a>
+        <a href="../../tools/weekly-holiday-allowance-calculator/index.html">주휴수당·연차수당 계산기</a>
+        <a href="../../tools/car-tax-calculator/index.html">자동차세·연납 계산기</a>
+        <a href="../../tools/hometown-donation-calculator/index.html">고향사랑기부제 계산기</a>
+        <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+        <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+        <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+        <a href="../../guides/kpass/index.html">교통비 환급</a>
+        <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+        <a href="../../guides/unemployment-benefit/index.html">실업급여 가이드</a>
+        <a href="../../guides/wolse-tax-credit/index.html">월세 세액공제 가이드</a>
+        <a href="../../guides/pension-irp-tax-credit/index.html">연금저축·IRP 가이드</a>
+        <a href="../../guides/cheongyak-tax-deduction/index.html">주택청약 소득공제 가이드</a>
+        <a href="../../guides/culture-fitness-deduction/index.html">문화비·헬스장 공제 가이드</a>
+        <a href="../../guides/hometown-donation/index.html">고향사랑기부제 가이드</a>
+        <a href="../../guides/earned-income-credit/index.html">근로·자녀장려금 가이드</a>
+        <a href="../../guides/jeonse-guarantee-fee/index.html">전세보증료 지원 가이드</a>
+        <a href="../../guides/parental-leave-benefit/index.html">육아휴직 급여 가이드</a>
+        <a href="../../guides/maternity-leave-benefit/index.html">출산전후휴가·육아기 단축 가이드</a>
+        <a href="../../guides/unclaimed-insurance/index.html">숨은 보험금·휴면예금 완벽 가이드</a>
+        <a href="../../guides/car-tax-prepay/index.html">자동차세 연납 가이드</a>
+        <a href="../../guides/youth-savings-comparison/index.html">청년도약·청년미래적금 비교 가이드</a>
+        <a href="../../guides/mortgage-refinance/index.html">주담대·전세대출 갈아타기 가이드</a>
+        <a href="../../guides/energy-utility-discount/index.html">에너지바우처·공과금 감면 가이드</a>
+        <a href="../../guides/national-pension-guide/index.html">국민연금 수령액·연기 가이드</a>
+        <a href="../../guides/salary-deduction-guide/index.html">4대보험·실수령액 공제 가이드</a>
+        <a href="../../guides/severance-tax-guide/index.html">퇴직금·퇴직소득세 가이드</a>
+        <a href="../../guides/gift-tax-guide/index.html">증여세·혼인출산 공제 가이드</a>
+        <a href="../../guides/weekly-holiday-allowance-guide/index.html">주휴수당·연차수당 가이드</a>
+      </nav>
+    </div>
+    <nav class="foot-legal" aria-label="사이트 정보">
+      <a href="../../about/index.html">소개</a>
+      <a href="../../privacy/index.html">개인정보처리방침</a>
+      <a href="../../terms/index.html">이용약관</a>
+      <a href="../../contact/index.html">문의</a>
+    </nav>
+    <p class="disclaimer">© 2026 Aidenblog. 이 사이트의 글과 계산기는 일반 정보 제공을 목적으로 하며 세무·법률 자문이 아닙니다. 계산 결과는 입력값과 2026년 12월 24일 기준 조세특례제한법 제58조(법률 제22152호, 2026.12.22. 공포)·시행령 제53조의2, 지방세특례제한법 제167조의2, 고향사랑기부금에 관한 법률 제8조·제9조·시행령 제5조, 행정안전부 고시 제2026-66호를 바탕으로 한 예상치이므로, 실제 세액공제·답례품은 결정세액·지자체 운영 기준·후속 시행령에 따라 달라질 수 있습니다. 고향사랑e음(ilovegohyang.go.kr), 국세청 홈택스(hometax.go.kr), 국세상담센터 126에서 확인하세요.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/hometown-donation-calculator.js?v=20261224a"></script>
+</body>
+</html>
