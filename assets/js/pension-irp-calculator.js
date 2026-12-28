@@ -779,7 +779,7 @@
     var baseLabel = (r.incomeType === 'business' ? '종합소득금액' : '총급여');
     h += '<tr class="section-row"><td colspan="2">1. 소득 기준과 공제율 (' + r.year + '년 귀속)</td></tr>';
     h += row(baseLabel + (r.incomeProvided ? '' : ' (미입력 → 0으로 가정)'), (r.incomeProvided ? fmtWon(r.incomeMan * 10000) : '미입력') + ' · 기준 ' + r.thresholdMan.toLocaleString('ko-KR') + '만 원 ' + (r.lowBracket ? '이하' : '초과'));
-    h += row('적용 소득세 공제율', (r.lowBracket ? '15%' : '12%') + ' → 지방소득세 포함 ' + fmtPct2(pctWithLocal(r.baseRatePct)) + (r.youthApplied ? ' (IRP·ISA 전환분은 청년 15% → 16.5%)' : ''));
+    h += row('적용 소득세 공제율', (r.lowBracket ? '15%' : '12%') + ' → 지방소득세 포함 ' + fmtRatePct(pctWithLocal(r.baseRatePct)) + (r.youthApplied ? ' (IRP·ISA 전환분은 청년 15% → 16.5%)' : ''));
     if (r.youthApplied) h += row('2027년 청년 퇴직연금 특례', '체크됨 — IRP·DC 납입분 15% 적용 가정 (시행령 미공포)');
 
     h += '<tr class="section-row"><td colspan="2">2. 공제 대상 납입액 (연금저축 600만 · 합산 900만 · ISA 전환 추가)</td></tr>';
@@ -838,14 +838,14 @@
     // ---------- 추가 납입 시뮬레이션 ----------
     var rb = '';
     if (rem.basicRemain > 0) {
-      rb += '<p><strong>① 기본 한도까지 남은 금액: ' + fmtWon(rem.basicRemain) + '</strong> — 추가 납입하면 세액공제 <strong>+' + fmtWon(rem.extraRefund) + '</strong>(소득세 +' + fmtWon(rem.extraIncome) + ' + 지방소득세 +' + fmtWon(rem.extraLocal) + ', ' + fmtPct2(pctWithLocal(r.youthApplied ? 15 : r.baseRatePct)) + ' 기준)</p>';
+      rb += '<p><strong>① 기본 한도까지 남은 금액: ' + fmtWon(rem.basicRemain) + '</strong> — 추가 납입하면 세액공제 <strong>+' + fmtWon(rem.extraRefund) + '</strong>(소득세 +' + fmtWon(rem.extraIncome) + ' + 지방소득세 +' + fmtWon(rem.extraLocal) + ', ' + fmtRatePct(pctWithLocal(r.youthApplied ? 15 : r.baseRatePct)) + ' 기준)</p>';
       rb += '<p>연금저축은 ' + fmtWon(rem.bankRemain) + ' 더 넣을 수 있고, IRP로는 합산 한도까지 ' + fmtWon(rem.basicRemain) + '을 채울 수 있습니다. IRP에만 넣어도 합산 한도 900만 원까지 똑같이 인정됩니다. ' +
         (r.year === 2026 ? '2026년 귀속은 <strong>12월 31일(목)</strong>까지 — 금융사 마감 시각(IRP 오후 4~5시)을 피해 30일(수)까지 넣으세요.' : '2027년 귀속은 2027년 12월 31일까지 납입하면 됩니다.') + '</p>';
     } else {
       rb += '<p><strong>① 기본 한도 900만 원을 모두 채웠습니다.</strong> 더 넣는 금액은 세액공제가 늘지 않고 과세이연만 됩니다(연금계좌 납입한도는 연 1,800만 원).</p>';
     }
     if (rem.isaCapRemain > 0) {
-      rb += '<p><strong>② ISA 만기 전환 활용:</strong> 추가 한도 여력 <strong>' + fmtWon(rem.isaCapRemain) + '</strong> — ISA 만기 후 60일 이내에 <strong>' + fmtWon(rem.isaNeededTransfer) + '</strong>을 IRP로 옮기면 세액공제 <strong>+' + fmtWon(rem.isaPotentialRefund) + '</strong>(기본 한도와 별도, ' + fmtPct2(pctWithLocal(r.youthApplied ? 15 : r.baseRatePct)) + ' 기준)을 더 받을 수 있습니다. 전환금액도 기본 900만 원 한도를 먼저 채웁니다.</p>';
+      rb += '<p><strong>② ISA 만기 전환 활용:</strong> 추가 한도 여력 <strong>' + fmtWon(rem.isaCapRemain) + '</strong> — ISA 만기 후 60일 이내에 <strong>' + fmtWon(rem.isaNeededTransfer) + '</strong>을 IRP로 옮기면 세액공제 <strong>+' + fmtWon(rem.isaPotentialRefund) + '</strong>(기본 한도와 별도, ' + fmtRatePct(pctWithLocal(r.youthApplied ? 15 : r.baseRatePct)) + ' 기준)을 더 받을 수 있습니다. 전환금액도 기본 900만 원 한도를 먼저 채웁니다.</p>';
     } else {
       rb += '<p><strong>② ISA 전환 추가 한도(최대 300만 원)는 모두 반영되었습니다.</strong> 2027년부터는 직전 2개 과세기간에 전환금액 공제를 받은 금액을 300만 원에서 차감합니다.</p>';
     }
