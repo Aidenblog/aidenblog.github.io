@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8XCD9KYJYY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-8XCD9KYJYY');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026~2027 연금저축·IRP 세액공제 &amp; ISA 전환·연금소득세 계산기 — 최대 148만 5천원·600/900만 한도 | Aidenblog 생활금융</title>
+<meta name="description" content="총급여(종합소득금액)와 연금저축·IRP·ISA 만기 전환액을 넣으면 2026~2027년 연금계좌 세액공제(총급여 5,500만 원 이하 16.5%·초과 13.2%, 연금저축 600만·합산 900만 한도, ISA 전환 10%·최대 300만 원 추가 한도)와 예상 환급액(국세+지방소득세), 한도까지 남은 금액과 추가 납입 시 받을 환급액을 계산합니다. 예상 적립금과 수령 나이(55~69세 5.5%·70~79세 4.4%·80세 이상 3.3%)로 연금소득세, 연 1,500만 원 초과 종합과세·16.5% 분리과세, 중도해지 기타소득세 16.5%도 비교합니다. 2027년 청년 퇴직연금 15%·생산적금융 ISA 반영.">
+<meta name="keywords" content="연금저축 계산기, IRP 계산기, 연금저축 IRP 세액공제 계산기, 2026 연금저축 세액공제, 2027 연금저축 세액공제, 연금저축 600만원, IRP 900만원, 합산 900만원, 16.5% 13.2%, 148만 5천원, 118만 8천원, 총급여 5500만원, 종합소득금액 4500만원, 연금계좌 세액공제, 소득세법 제59조의3, ISA 만기 전환, ISA 연금계좌 전환, 전환금액 10%, 300만원 추가 한도, 1200만원, 60일 이내, 생산적금융 ISA, 2027 청년 IRP 15%, 청년 퇴직연금 15%, 연금계좌 납입한도 1800만원, 결정세액 한도, 12월 31일 마감, 중도해지 기타소득세 16.5%, 부득이한 사유, 연금소득세 5.5% 4.4% 3.3%, 연금소득세 1500만원, 사적연금 분리과세, 종합과세 16.5%, 종신계약 3.3%, 연금수령한도 120%, 이연퇴직소득 70% 60% 50%, 법률 제22151호, 조세특례제한법 제91조의29">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0e2a44">
+<link rel="canonical" href="https://aidenblog.github.io/tools/pension-irp-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aidenblog 생활금융">
+<meta property="og:title" content="2026~2027 연금저축·IRP 세액공제 &amp; ISA 전환·연금소득세 계산기 — 최대 148만 5천원·600/900만 한도">
+<meta property="og:description" content="연금저축 600만·IRP 합산 900만 원 세액공제(16.5%·13.2%), ISA 만기 전환 추가 한도 300만 원, 한도까지 남은 금액과 추가 납입 환급액, 연금 수령 시 연금소득세 vs 중도해지 16.5%를 한 번에 계산합니다.">
+<meta property="og:url" content="https://aidenblog.github.io/tools/pension-irp-calculator/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261221e">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026~2027 연금저축·IRP 세액공제 & ISA 전환·연금소득세 계산기",
+  "url": "https://aidenblog.github.io/tools/pension-irp-calculator/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "소득세법 제59조의3(연금계좌세액공제) 기준으로 총급여(종합소득금액)와 연금저축·IRP·ISA 만기 전환액을 입력해 2026~2027년 연금저축·IRP 세액공제(연금저축 600만 원·합산 900만 원 한도, 종합소득금액 4,500만 원 이하 또는 총급여 5,500만 원 이하 15%·그 밖 12% → 지방소득세 포함 16.5%·13.2%, ISA 전환금액의 10%·최대 300만 원 추가 한도)와 예상 환급액, 한도까지 남은 금액·추가 납입 시 환급액, 주요 납입 시나리오를 계산하는 무료 웹 계산기. 2027년 1월 1일 시행 소득세법 개정(법률 제22151호)의 청년 퇴직연금계좌 15%와 생산적금융 ISA 만기 전환을 반영하고, 예상 적립금·수령 나이(55~69세 5.5%, 70~79세 4.4%, 80세 이상 3.3%, 종신계약 3.3%)로 연금소득세와 연 1,500만 원 초과 시 종합과세·16.5% 분리과세, 중도해지 기타소득세 16.5%, 연금수령한도를 비교합니다.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2026년 연금저축·IRP 세액공제로 최대 얼마를 돌려받나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "총급여 5,500만 원 이하(근로소득만 있는 경우, 종합소득금액 4,500만 원 이하)면 납입액의 15%(지방소득세 포함 16.5%), 넘으면 12%(13.2%)입니다. 연금저축 600만 원과 IRP 300만 원을 합한 900만 원을 채우면 16.5% 구간은 1,485,000원, 13.2% 구간은 1,188,000원을 돌려받습니다. ISA 만기자금 3,000만 원을 60일 이내에 IRP로 옮겨 추가 한도 300만 원을 받으면 공제 대상이 1,200만 원으로 늘어 최대 1,980,000원(13.2% 구간 1,584,000원)입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "총급여 5,500만 원 기준과 종합소득금액 4,500만 원 기준은 어떻게 다른가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "소득세법 제59조의3 제1항은 종합소득금액이 4,500만 원 이하인 거주자에게 15%를 적용하고, 근로소득만 있는 경우에는 총급여액 5,500만 원 이하를 기준으로 봅니다. 총급여는 비과세 소득(식대 월 20만 원 등)을 뺀 금액이며, 1원이라도 기준을 넘으면 12%(지방소득세 포함 13.2%)로 내려갑니다. 900만 원 기준 297,000원 차이입니다. 근로소득 외 사업·임대·이자·배당 등 종합소득이 있으면 총급여가 아니라 종합소득금액 4,500만 원을 기준으로 판단합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "연금저축에만 900만 원을 넣으면 왜 손해인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "연금저축계좌 납입액은 연 600만 원까지만 세액공제 대상으로 인정되기 때문입니다. 900만 원을 넣어도 600만 원만 공제되고 초과한 300만 원은 한도 밖으로 빠집니다(16.5% 구간이면 495,000원, 13.2% 구간이면 396,000원 손실). IRP에 300만 원 이상을 함께 넣으면 합산 900만 원까지 인정되고, IRP에만 900만 원을 넣어도 전액 인정됩니다. 회사가 넣어 주는 DC형 퇴직연금 부담금, 퇴직금을 IRP로 옮긴 이연퇴직소득, 다른 연금계좌에서 계약 이전한 금액은 세액공제 대상이 아닙니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "ISA 만기 전환 추가 공제는 어떻게 받나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "ISA 계약기간이 만료된 날부터 60일 이내에 ISA 잔액의 전부 또는 일부를 연금계좌로 납입하면, 그 전환금액의 10%와 300만 원 중 적은 금액이 세액공제 한도에 추가됩니다(소득세법 제59조의3 제3항·제4항). 3,000만 원을 옮기면 추가 한도 300만 원이 붙어 공제 대상이 900만 원에서 1,200만 원으로 늘고, 최대 1,980,000원(16.5% 구간)을 공제받습니다. 전환금액은 연금계좌 납입액에 포함되어 기본 900만 원 한도를 먼저 채우며, 연금저축계좌가 아니라 IRP로 옮기는 것이 안전합니다. 중도해지한 ISA 자금은 전환금액이 아니고, 2027년 1월 1일 이후 납입분부터는 직전 2개 과세기간에 전환금액 공제를 받은 금액을 300만 원에서 차감하며 생산적금융 ISA도 전환 대상에 포함됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년부터 시행되는 청년 IRP 15% 세액공제는 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2026년 12월 22일 공포된 소득세법 개정(법률 제22151호, 2027년 1월 1일 시행)은 대통령령으로 정하는 청년이 퇴직연금계좌(IRP·DC)에 납입한 금액에 소득 수준과 관계없이 15%(지방소득세 포함 16.5%)를 적용합니다. 연금저축계좌 납입액은 청년이어도 종전 15%·12% 그대로이고, 한도도 연금저축 600만·합산 900만 원으로 같습니다. 청년 범위는 대통령령에서 정하며 정부안은 만 15~34세(병역 이행기간 최대 6년 가산)이고 2026년 12월 28일 기준 시행령은 아직 공포되지 않았습니다. 2027년 1월 1일 이후 납입분부터 적용되어 2027년 1~2월의 2026년 귀속 연말정산에는 적용되지 않습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "결정세액이 0원이면 세액공제를 못 받나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "그렇습니다. 연금계좌 세액공제는 해당 과세기간의 종합소득산출세액에서 빼는 방식이라 다른 세액공제를 빼고 남은 결정세액이 한도입니다. 한도를 넘는 공제액은 이월공제되지 않습니다. 결정세액이 0원이면 연금저축·IRP에 넣어도 돌려받을 세금이 없고, 12월에 넣었다가 이듬해 1월에 해지하면 그해 세액공제도 받지 못한 채 인출금에 기타소득세 16.5%만 붙습니다. 계산기에서 결정세액을 직접 입력하거나 총급여로 간편 추정하면 한도 초과분을 잘라내고 경고합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "중도해지하면 세금이 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "세액공제 받은 납입액과 운용수익을 연금으로 받지 않고 중도해지(연금외수령)하면 기타소득세 15%(지방소득세 포함 16.5%)가 부과됩니다. 13.2% 구간에서 넣었다면 받은 공제(13.2%)보다 나가는 세금(16.5%)이 커서 손해입니다. 예를 들어 적립금 3,000만 원을 해지하면 4,950,000원을 뗍니다. 다만 천재지변, 사망·해외이주, 3개월 이상 요양, 재난으로 15일 이상 입원, 파산·개인회생, 금융회사 영업정지 등 부득이한 사유(소득세법 시행령 제20조의2)에 해당하면 확인일부터 6개월 이내 서류를 내고 연금소득세율(3.3~5.5%)로 과세됩니다. 인출 순서상 과세제외금액(세액공제 받지 않은 납입금)이 먼저 빠지므로 실제 세금은 더 적을 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "연금으로 받으면 세금이 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "세액공제 받은 납입액과 운용수익을 연금으로 받으면 나이별로 원천징수됩니다. 55~69세 5.5%, 70~79세 4.4%, 80세 이상 3.3%(모두 지방소득세 포함, 소득세 5%·4%·3% + 지방세 10%)이고, 사망까지 받는 종신계약은 2026년 1월 1일 수령분부터 3.3%입니다(겹치면 낮은 세율). 연금저축·IRP·퇴직연금 등 사적연금 연간 합계가 1,500만 원 이하이면 이 세율의 분리과세로 과세가 끝나고, 넘으면 전액에 대해 다른 소득과 합산하는 종합과세 또는 15%(지방세 포함 16.5%) 분리과세를 선택합니다. 연금수령 요건은 55세 이후 신청, 가입일부터 5년 경과, 연금수령한도(1년차는 적립금의 12%) 이내이고, 한도를 넘겨 인출하면 초과분에 16.5%가 붙습니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Aidenblog 생활금융 홈">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Aidenblog 생활금융<small>환급금·절세·숨은돈 도구함</small></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../../index.html">홈</a>
+      <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+      <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+      <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+      <a href="../../guides/kpass/index.html">교통비 환급</a>
+      <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+      <a href="../../guides/wolse-tax-credit/index.html">월세 공제</a>
+      <a href="../../guides/pension-irp-tax-credit/index.html">연금·IRP</a>
+      <a href="../salary-calculator/index.html">실수령액 계산기</a>
+      <a href="../yearend-settlement-calculator/index.html">연말정산 계산기</a>
+      <a class="nav-cta" href="./index.html" aria-current="page">연금·IRP 계산기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="tool-hero">
+    <div class="wrap">
+      <p class="breadcrumb" style="padding-top:0"><a href="../../index.html">홈</a><span>›</span>도구<span>›</span>연금저축·IRP 세액공제 &amp; ISA 전환·연금소득세 계산기</p>
+      <h1>2026~2027 연금저축·IRP 세액공제 &amp; ISA 전환·연금소득세 계산기</h1>
+      <p>총급여(종합소득금액)와 <strong>연금저축·IRP·ISA 만기 전환액</strong>을 넣으면 <strong>세액공제 환급액(16.5%·13.2%, 국세+지방소득세 분리)</strong>과 <strong>공제 대상 납입액</strong>(연금저축 600만·합산 900만·ISA 전환 추가 한도), <strong>한도까지 남은 금액과 추가 납입 시 환급액</strong>을 계산합니다. 탭2에서는 예상 적립금과 수령 나이로 <strong>연금소득세(5.5%·4.4%·3.3%·종신 3.3%)</strong>, 연 1,500만 원 초과 시 종합과세·16.5% 분리과세, <strong>중도해지 기타소득세 16.5%</strong>를 비교합니다. 입력한 값은 서버로 전송되지 않고 이 브라우저에서만 계산됩니다.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="tool-tabs" role="tablist" aria-label="계산기 기능 선택">
+      <button type="button" class="tool-tab active" id="tabBtnCredit" role="tab" aria-selected="true" aria-controls="panelCredit" data-tab="credit">① 2026~2027 세액공제·ISA 전환 계산기</button>
+      <button type="button" class="tool-tab" id="tabBtnWithdraw" role="tab" aria-selected="false" aria-controls="panelWithdraw" data-tab="withdraw">② 연금 수령 연금소득세 vs 중도해지 16.5%</button>
+    </div>
+
+    <!-- ===================== 탭 1: 세액공제 ===================== -->
+    <div class="tool-panel" id="panelCredit" role="tabpanel" aria-labelledby="tabBtnCredit">
+      <div class="calc-layout">
+        <!-- 입력 폼 -->
+        <form class="calc-form" id="pensionForm" novalidate>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+            <button type="button" class="link-btn" id="creditExampleBtn">예시값으로 채워보기</button>
+            <span style="color:#cbd5e1">·</span>
+            <button type="button" class="link-btn" id="creditResetBtn">입력 초기화</button>
+          </div>
+
+          <fieldset class="fieldset">
+            <legend>1. 소득 기준</legend>
+            <p class="fs-note">공제율은 <strong>종합소득금액 4,500만 원 이하(근로소득만 있는 경우 총급여액 5,500만 원 이하)</strong>이면 15%, 넘으면 12%입니다(소득세법 제59조의3 제1항). 개인지방소득세 10%를 더하면 <strong>16.5% / 13.2%</strong>입니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <span class="field-label">소득 유형</span>
+                <div class="mode-toggle wrap" role="group" aria-label="소득 유형">
+                  <button type="button" class="mode-btn itype-btn active" data-itype="employee" aria-pressed="true">근로자 (총급여 5,500만 원 기준)</button>
+                  <button type="button" class="mode-btn itype-btn" data-itype="business" aria-pressed="false">사업·종합소득자 (종합소득금액 4,500만 원 기준)</button>
+                </div>
+                <span class="hint" id="thresholdNote">근로소득만 있으면 총급여 5,500만 원 이하일 때 15%(지방세 포함 16.5%), 초과 시 12%(13.2%)입니다. 비과세 소득(식대 등)은 총급여에서 빠집니다.</span>
+              </div>
+              <div class="field full">
+                <label for="income" id="incomeLabel">총급여 (세전 연봉)</label>
+                <div class="input-wrap">
+                  <input type="number" id="income" name="income" inputmode="numeric" min="0" step="100" placeholder="예: 5000">
+                  <span class="unit" id="incomeUnit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn" data-target="income" data-val="3500">3,500만</button>
+                  <button type="button" class="preset-btn" data-target="income" data-val="5000">5,000만</button>
+                  <button type="button" class="preset-btn" data-target="income" data-val="5500">5,500만</button>
+                  <button type="button" class="preset-btn" data-target="income" data-val="7000">7,000만</button>
+                  <button type="button" class="preset-btn" data-target="income" data-val="10000">1억</button>
+                </div>
+                <span class="hint">근로자라면 계약서 연봉이 아니라 <strong>비과세 소득(식대 월 20만 원 등)을 뺀 총급여</strong>입니다. 기준을 1원이라도 넘으면 12% 구간으로 내려갑니다(900만 원 기준 297,000원 차이). 급여명세서·홈택스에서 실제 총급여를 확인하세요.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>2. 연금저축·IRP·ISA 만기 전환 납입액</legend>
+            <p class="fs-note"><strong>2026년 귀속은 2026년 12월 31일(목)까지 납입·처리가 끝난 금액</strong>만 인정됩니다. IRP는 오후 4~5시에 마감하는 금융사가 많아 <strong>30일(수)까지</strong> 넣는 게 안전합니다. 연금저축은 연 600만 원, IRP를 합친 금액은 연 900만 원까지 세액공제됩니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <label for="pension">연금저축 연간 납입액</label>
+                <div class="input-wrap">
+                  <input type="number" id="pension" name="pension" inputmode="numeric" min="0" step="10" placeholder="예: 400">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn" data-target="pension" data-val="0">0</button>
+                  <button type="button" class="preset-btn" data-target="pension" data-val="400">400만</button>
+                  <button type="button" class="preset-btn" data-target="pension" data-val="600">600만 (한도)</button>
+                </div>
+                <span class="hint">연금저축계좌(연금저축보험·펀드·신탁)에 <strong>내 돈으로</strong> 납입한 금액만 공제 대상입니다. 연금저축만으로는 <strong>600만 원까지만</strong> 인정되니 900만 원을 채우려면 IRP를 함께 넣으세요.</span>
+              </div>
+              <div class="field full">
+                <label for="irp">IRP 연간 납입액 (퇴직연금 DC형 추가납입 포함)</label>
+                <div class="input-wrap">
+                  <input type="number" id="irp" name="irp" inputmode="numeric" min="0" step="10" placeholder="예: 300">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn" data-target="irp" data-val="0">0</button>
+                  <button type="button" class="preset-btn" data-target="irp" data-val="300">300만</button>
+                  <button type="button" class="preset-btn" data-target="irp" data-val="600">600만</button>
+                  <button type="button" class="preset-btn" data-target="irp" data-val="900">900만 (단독 한도)</button>
+                </div>
+                <span class="hint">IRP·DC형에 <strong>본인이 추가 납입</strong>한 금액이 대상입니다. 회사가 넣어 주는 DC 부담금, 퇴직금을 옮긴 이연퇴직소득, 다른 계좌에서 계약 이전한 금액은 빠집니다. IRP에만 900만 원을 넣어도 전액 인정됩니다.</span>
+              </div>
+              <div class="field full">
+                <label for="isa">ISA 만기 전환액 (선택 — 만기 후 60일 이내 연금계좌 납입)</label>
+                <div class="input-wrap">
+                  <input type="number" id="isa" name="isa" inputmode="numeric" min="0" step="100" placeholder="예: 3000">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn" data-target="isa" data-val="0">0</button>
+                  <button type="button" class="preset-btn" data-target="isa" data-val="1000">1,000만</button>
+                  <button type="button" class="preset-btn" data-target="isa" data-val="3000">3,000만</button>
+                  <button type="button" class="preset-btn" data-target="isa" data-val="5000">5,000만</button>
+                </div>
+                <span class="hint">ISA 만기 후 <strong>60일 이내</strong> 연금계좌로 옮긴 금액은 <strong>전환금액의 10%(최대 300만 원)</strong>이 세액공제 한도에 추가됩니다(소득세법 제59조의3 제3·4항). 3,000만 원을 옮기면 한도가 900만 → 1,200만 원으로 늘어납니다. 전환금액은 <strong>IRP로 납입한 것으로 가정</strong>하며, 기본 900만 원 한도를 먼저 채웁니다. 2027년 1월 1일 이후 납입분부터는 직전 2개 과세기간에 전환금액 공제를 받은 금액을 300만 원에서 차감합니다(생산적금융 ISA 포함).</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>3. 적용 연도와 2027년 청년 퇴직연금 특례</legend>
+            <p class="fs-note"><strong>2026년 귀속</strong>은 2026년 12월 31일 납입분까지, <strong>2027년 귀속</strong>은 2027년 1월 1일 이후 납입분부터입니다. 2027년 1월 1일 시행 소득세법 개정(법률 제22151호)으로 <strong>청년의 퇴직연금계좌(IRP·DC) 납입액</strong>에 소득 수준과 관계없이 15%(지방세 포함 16.5%)가 신설됩니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <span class="field-label">적용 연도</span>
+                <div class="mode-toggle wrap" role="group" aria-label="적용 연도">
+                  <button type="button" class="mode-btn year-btn active" data-year="2026" aria-pressed="true">2026년 귀속 (현행 · 12/31 마감)</button>
+                  <button type="button" class="mode-btn year-btn" data-year="2027" aria-pressed="false">2027년 귀속 (2027.1.1. 이후 납입분)</button>
+                </div>
+                <span class="hint">2026년 귀속은 2027년 1~2월 연말정산에, 2027년 귀속은 2028년 초 연말정산에 반영됩니다. 2027년 1월 1일 시행 개정은 2027년 1월 1일 이후 납입분부터 적용됩니다(부칙).</span>
+              </div>
+              <div class="field full" id="youthField" hidden>
+                <label for="youthChk" style="display:flex;align-items:center;gap:8px;font-weight:700">
+                  <input type="checkbox" id="youthChk" style="width:18px;height:18px"> 2027년 청년(정부안 만 15~34세) 퇴직연금(IRP·DC) 15% 적용 — 시행령 미공포·가정
+                </label>
+                <span class="hint">법 조문은 “종합소득이 있는 <strong>대통령령으로 정하는 청년</strong>의 연금계좌 납입액 중 <strong>퇴직연금계좌</strong> 납입액에 대해서는 15%”만 정하고 있습니다(법률 제22151호, 제59조의3 제1항). 청년 범위(정부안 만 15~34세, 병역 이행기간 최대 6년 가산)는 2026-12-28 기준 시행령 미공포입니다. 체크하면 IRP·ISA 전환분에 15%(지방세 포함 16.5%)를 적용하고, <strong>연금저축계좌 납입액은 제외</strong>(종전 15%/12% 그대로)합니다.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>4. 결정세액 한도 (선택)</legend>
+            <p class="fs-note">세액공제는 해당 과세기간의 <strong>종합소득산출세액</strong>을 한도로 하고, 한도를 넘는 금액은 <strong>이월공제되지 않습니다</strong>. 다른 세액공제를 빼고 남은 결정세액이 공제액보다 적으면 그만큼만 돌려받습니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <span class="field-label">한도 확인 방법</span>
+                <div class="mode-toggle wrap" role="group" aria-label="결정세액 한도 확인 방법">
+                  <button type="button" class="mode-btn capmode-btn active" data-capmode="none" aria-pressed="true">한도 미적용 (충분 가정)</button>
+                  <button type="button" class="mode-btn capmode-btn" data-capmode="direct" aria-pressed="false">결정세액 직접 입력</button>
+                  <button type="button" class="mode-btn capmode-btn" data-capmode="salary" aria-pressed="false">총급여로 간편 추정</button>
+                </div>
+              </div>
+              <div class="field full" id="directField" hidden>
+                <label for="decisionTax">결정세액 (연금계좌 공제 전, 소득세 기준)</label>
+                <div class="input-wrap">
+                  <input type="number" id="decisionTax" name="decisionTax" inputmode="numeric" min="0" step="10" placeholder="예: 150">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn" data-target="decisionTax" data-val="50">50만 원</button>
+                  <button type="button" class="preset-btn" data-target="decisionTax" data-val="100">100만 원</button>
+                  <button type="button" class="preset-btn" data-target="decisionTax" data-val="150">150만 원</button>
+                  <button type="button" class="preset-btn" data-target="decisionTax" data-val="200">200만 원</button>
+                  <button type="button" class="preset-btn" data-target="decisionTax" data-val="300">300만 원</button>
+                </div>
+                <span class="hint">근로소득 연말정산 <strong>결정세액</strong>에서 지방소득세를 뺀 소득세 금액을 넣으세요(급여명세서·홈택스 연말정산 미리보기·원천징수영수증의 ‘결정세액’). 0을 넣으면 공제받을 세금이 없다는 뜻입니다.</span>
+              </div>
+              <div class="field full" id="salaryField" hidden>
+                <span class="hint">1번의 <strong>총급여</strong>를 2026년 귀속 근로소득공제(소득세법 제47조)·4대보험 근로자 부담(국민연금 4.75%·건강보험 3.595%·장기요양 0.9448%·고용보험 0.9%)·기본공제 본인 1명 150만 원·근로소득세액공제(제59조)·표준세액공제 13만 원만 반영해 간이 추정합니다. 연금저축·IRP·월세·신용카드·자녀 공제는 반영하지 않아 실제 결정세액보다 클 수 있고, 근로소득자만 지원합니다.</span>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+
+        <!-- 결과 -->
+        <section class="calc-result" aria-label="연금저축·IRP 세액공제 계산 결과">
+          <div class="result-main" aria-live="polite">
+            <div class="label" id="resLabel">예상 세액공제 환급액 (국세 + 지방소득세)</div>
+            <div class="amount" id="resAmount">—</div>
+            <span class="res-badge cap" id="resBadge" style="display:none"></span>
+            <span class="res-badge mid" id="resBadge2" style="display:none"></span>
+            <div class="sub" id="resSub" style="margin-top:6px">총급여와 연금저축·IRP·ISA 전환 납입액을 입력하면 예상 세액공제 환급액(국세 + 지방소득세)과 한도까지 남은 금액을 바로 계산합니다.</div>
+            <div class="result-refund" id="resBox" style="display:none"></div>
+          </div>
+
+          <div class="result-stats">
+            <div class="stat"><div class="k">공제 대상 납입액</div><div class="v" id="statEligible">—</div></div>
+            <div class="stat"><div class="k">적용 공제율 (지방소득세 포함)</div><div class="v" id="statRate">—</div></div>
+            <div class="stat"><div class="k">소득세 공제 (국세)</div><div class="v" id="statIncome">—</div></div>
+            <div class="stat"><div class="k">개인지방소득세 공제 (10%)</div><div class="v" id="statLocal">—</div></div>
+            <div class="stat"><div class="k">세액공제 합계 (환급액)</div><div class="v" id="statTotal">—</div></div>
+            <div class="stat"><div class="k">한도까지 남은 금액 (기본 900만 원)</div><div class="v" id="statRemain">—</div></div>
+            <div class="stat"><div class="k">추가 납입 시 더 받을 환급액</div><div class="v" id="statExtra">—</div></div>
+            <div class="stat"><div class="k">내 연금계좌 납입액 합계</div><div class="v" id="statPaid">—</div></div>
+          </div>
+
+          <div class="warnings" id="warnings" aria-live="polite"></div>
+
+          <div class="breakdown">
+            <h3>계산 상세 내역</h3>
+            <table>
+              <tbody id="breakdownBody"></tbody>
+            </table>
+          </div>
+
+          <div class="breakdown">
+            <h3>공제 대상 납입액 산정 — 연금저축 600만 · 합산 900만 · ISA 전환 추가 한도</h3>
+            <div class="compare-wrap">
+              <table class="compare-table leave-table">
+                <thead>
+                  <tr><th>구분</th><th>납입액</th><th>인정 한도</th><th>공제 대상</th><th>비고</th></tr>
+                </thead>
+                <tbody id="limitBody"></tbody>
+              </table>
+            </div>
+            <p class="compare-note" id="limitNote"></p>
+          </div>
+
+          <div class="breakdown">
+            <h3>12월 31일 전 추가 납입 시뮬레이션 — 한도까지 남은 금액과 더 받을 환급액</h3>
+            <div id="remainBox"></div>
+          </div>
+
+          <div class="breakdown">
+            <h3>주요 납입 시나리오 비교 — 연금저축 600 / +IRP 300 / IRP 단독 900 / +ISA 3,000만 전환</h3>
+            <div class="compare-wrap">
+              <table class="compare-table leave-table">
+                <thead>
+                  <tr><th>납입 시나리오</th><th>공제 대상<br>납입액</th><th>공제율<br>(지방세 포함)</th><th>소득세<br>공제</th><th>지방소득세<br>공제</th><th>환급<br>합계</th><th>비고</th></tr>
+                </thead>
+                <tbody id="scenarioBody"></tbody>
+              </table>
+            </div>
+            <p class="compare-note" id="scenarioNote"></p>
+          </div>
+
+          <div class="calc-notes">
+            <strong>이 계산기의 가정 (2026년 12월 28일 기준)</strong>
+            <ul>
+              <li><strong>연금계좌 세액공제(소득세법 제59조의3 제1항)</strong> — 납입액의 15%(종합소득금액 4,500만 원 이하, 근로소득만 있으면 총급여액 5,500만 원 이하) 또는 12%. 연금저축계좌는 연 600만 원, 연금저축 600만 원 이내 금액과 퇴직연금계좌(IRP·DC) 납입액을 합한 금액은 연 900만 원이 한도입니다.</li>
+              <li><strong>개인지방소득세 10%</strong> — 소득세 공제액의 10%를 개인지방소득세에서 함께 공제합니다(소득세액의 10%, 10원 미만 절사). 그래서 지방소득세 포함 공제율은 16.5%·13.2%입니다.</li>
+              <li><strong>공제 제외</strong> — 퇴직소득 과세이연분(이연퇴직소득), 연금계좌 간 계약이전으로 납입된 금액, 회사가 부담하는 DC형 퇴직연금 부담금 등은 납입액에서 빠집니다.</li>
+              <li><strong>ISA 만기 전환(제59조의3 제3·4항, 시행령 제118조의2 제3항)</strong> — ISA 계약기간 만료일부터 60일 이내 연금계좌로 납입한 전환금액의 10%와 300만 원 중 적은 금액을 추가 한도로 인정합니다. 전환금액은 연금계좌 납입액에 포함되어 기본 900만 원 한도를 먼저 채우고, 전환금액은 퇴직연금계좌(IRP)로 납입한 것으로 가정했습니다. 2027년 1월 1일 이후 납입분부터는 직전 2개 과세기간에 전환금액 공제를 받은 금액의 합계를 300만 원에서 차감하며(법률 제22151호), 이 계산기는 직전 연도 공제액을 입력받지 않아 0으로 가정합니다. 생산적금융 ISA(조세특례제한법 제91조의29, 2027년 1월 1일 신설)도 전환 대상이지만 시행령이 미공포(2026-12-28)입니다.</li>
+              <li><strong>2027년 청년 퇴직연금 15%(법률 제22151호, 제59조의3 제1항)</strong> — 2027년 1월 1일 이후 납입분부터 대통령령으로 정하는 청년이 퇴직연금계좌(IRP·DC)에 납입한 금액에 소득 수준과 관계없이 15%(지방소득세 포함 16.5%)를 적용합니다. 연금저축계좌 납입액은 제외됩니다. 청년 범위는 시행령 미공포(정부안 만 15~34세·병역 이행기간 최대 6년 가산)로, 체크 시 15%를 적용한 가정입니다.</li>
+              <li><strong>연금계좌 납입한도</strong> — 연금저축·퇴직연금 계좌를 합해 연 1,800만 원(시행령 제40조의2 제2항, 세액공제 한도와 별개). 초과분과 공제 못 받은 납입액은 세액공제 없이 과세이연만 됩니다. ISA 전환금액·주택차액 등은 별도 한도입니다.</li>
+              <li><strong>결정세액 한도</strong> — 세액공제액은 해당 과세기간 종합소득산출세액 한도이며 이월공제되지 않습니다. ‘총급여로 간편 추정’은 2026년 귀속 근로소득공제·4대보험(국민연금 4.75%·건강보험 3.595%·장기요양 0.9448%·고용보험 0.9%)·기본공제 본인 1명 150만 원·근로소득세액공제·표준세액공제 13만 원만 반영한 간이 추정치(근로자만, 연금저축·IRP·월세·신용카드·자녀 공제 미반영)입니다.</li>
+              <li><strong>연금소득세(제129조 제1항 제5호의2)</strong> — 70세 미만 5%, 70~79세 4%, 80세 이상 3%에 지방소득세 10%를 더해 5.5%·4.4%·3.3%입니다. 사망까지 받는 종신계약은 2026년 1월 1일 수령분부터 3%(3.3%)이며 나이 요건과 겹치면 낮은 세율을 적용합니다. 사적연금 연간 합계 1,500만 원 이하이면 분리과세로 종결, 초과하면 전액에 대해 종합과세 또는 15%(16.5%) 분리과세를 선택합니다(제64조의4, 연금소득공제 미적용).</li>
+              <li><strong>연금수령한도(시행령 제40조의2 제3항)</strong> — 과세기간 개시일 현재 평가액 ÷ (11 − 연금수령연차) × 120%이며 1년차는 평가액의 12%입니다. 계산기는 1년차 한도만 표시하고, 한도를 넘겨 인출한 금액은 연금외수령으로 보아 16.5% 기타소득세가 붙습니다.</li>
+              <li><strong>중도해지(연금외수령)</strong> — 세액공제 받은 납입액과 운용수익에 기타소득세 15%(지방소득세 포함 16.5%)가 부과됩니다. 천재지변, 사망·해외이주, 3개월 이상 요양, 재난으로 15일 이상 입원, 파산·개인회생, 금융회사 영업정지 등 부득이한 사유(시행령 제20조의2, 확인일부터 6개월 이내 서류 제출)에 해당하면 연금소득세율(3.3~5.5%)이 적용됩니다.</li>
+              <li><strong>가정과 미반영</strong> — 탭2는 적립금 전액이 세액공제 받은 납입액과 운용수익(과세대상)이라고 가정했습니다. 과세제외금액(한도 초과 납입·공제받지 않은 원금)과 이연퇴직소득이 섞여 있으면 실제 세금은 더 적습니다. 수령 기간 중 추가 운용수익·물가 인상·매년 달라지는 연금수령한도·금융사 수수료, 2027년 이후 추가 세법 개정, 연금소득이 합산되는 건강보험 피부양자 요건(연 2,000만 원)은 반영하지 않았습니다.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ===================== 탭 2: 연금 수령·중도해지 ===================== -->
+    <div class="tool-panel" id="panelWithdraw" role="tabpanel" aria-labelledby="tabBtnWithdraw" hidden>
+      <div class="calc-layout">
+        <form class="calc-form" id="withdrawForm" novalidate>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+            <button type="button" class="link-btn" id="withdrawExampleBtn">예시값으로 채워보기</button>
+            <span style="color:#cbd5e1">·</span>
+            <button type="button" class="link-btn" id="withdrawResetBtn">입력 초기화</button>
+          </div>
+
+          <fieldset class="fieldset">
+            <legend>1. 예상 적립금</legend>
+            <p class="fs-note">연금저축·IRP에 쌓인 <strong>세액공제 받은 납입액과 운용수익</strong>(과세대상 적립금)을 넣으세요. 공제받지 않은 납입 원금과 이연퇴직소득은 과세 대상이 아니어서 실제 세금은 이보다 적습니다.</p>
+            <div class="field-grid">
+              <div class="field full">
+                <label for="corpus">예상 적립금 (과세대상)</label>
+                <div class="input-wrap">
+                  <input type="number" id="corpus" name="corpus" inputmode="numeric" min="0" step="100" placeholder="예: 50000">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn" data-target="corpus" data-val="10000">1억</button>
+                  <button type="button" class="preset-btn" data-target="corpus" data-val="30000">3억</button>
+                  <button type="button" class="preset-btn" data-target="corpus" data-val="50000">5억</button>
+                  <button type="button" class="preset-btn" data-target="corpus" data-val="100000">10억</button>
+                </div>
+                <span class="hint">예: 매년 900만 원씩 20년 납입(원금 1억 8,000만 원)에 운용수익이 붙어 5억 원이 된 경우 <strong>5억</strong>을 넣습니다.</span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>2. 수령 조건</legend>
+            <p class="fs-note">연금소득세율은 <strong>연금을 받는 날 현재 나이</strong> 기준입니다(55세 이후 연금수령 개시 신청, 가입일부터 5년 경과, 연금수령한도 이내).</p>
+            <div class="field-grid">
+              <div class="field full">
+                <span class="field-label">수령 시작 나이</span>
+                <div class="mode-toggle wrap" role="group" aria-label="수령 시작 나이">
+                  <button type="button" class="mode-btn age-btn active" data-age="under70" aria-pressed="true">55~69세 (5.5%)</button>
+                  <button type="button" class="mode-btn age-btn" data-age="70s" aria-pressed="false">70~79세 (4.4%)</button>
+                  <button type="button" class="mode-btn age-btn" data-age="80plus" aria-pressed="false">80세 이상 (3.3%)</button>
+                </div>
+                <label for="lifeChk" style="display:flex;align-items:center;gap:8px;font-weight:700;margin-top:6px">
+                  <input type="checkbox" id="lifeChk" style="width:18px;height:18px"> 종신계약(사망까지 수령·중도해지 불가) — 나이 무관 3.3%
+                </label>
+                <span class="hint">소득세율은 70세 미만 5%·70~79세 4%·80세 이상 3%에 지방소득세 10%를 더한 5.5%·4.4%·3.3%입니다. 종신계약은 2026년 1월 1일 수령분부터 3%(지방세 포함 3.3%)이고 나이 요건과 겹치면 낮은 세율을 씁니다.</span>
+              </div>
+              <div class="field full">
+                <span class="field-label">입력 방식</span>
+                <div class="mode-toggle wrap" role="group" aria-label="입력 방식">
+                  <button type="button" class="mode-btn wmode-btn active" data-wmode="years" aria-pressed="true">수령 기간(년)으로 계산</button>
+                  <button type="button" class="mode-btn wmode-btn" data-wmode="annual" aria-pressed="false">연간 수령액(만 원)으로 계산</button>
+                </div>
+              </div>
+              <div class="field full" id="yearsField">
+                <label for="years">수령 기간</label>
+                <div class="input-wrap">
+                  <input type="number" id="years" name="years" inputmode="numeric" min="1" max="60" step="1" placeholder="예: 20">
+                  <span class="unit">년</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn" data-target="years" data-val="10">10년</button>
+                  <button type="button" class="preset-btn" data-target="years" data-val="20">20년</button>
+                  <button type="button" class="preset-btn" data-target="years" data-val="30">30년</button>
+                </div>
+                <span class="hint">적립금을 수령 기간으로 나눠 매년 같은 금액을 받는다고 가정합니다(원 단위 반올림). 예: 3억 원 ÷ 20년 = 연 1,500만 원.</span>
+              </div>
+              <div class="field full" id="annualField" hidden>
+                <label for="annual">연간 수령액</label>
+                <div class="input-wrap">
+                  <input type="number" id="annual" name="annual" inputmode="numeric" min="0" step="10" placeholder="예: 1200">
+                  <span class="unit">만원</span>
+                </div>
+                <div class="preset-row" style="margin-top:4px">
+                  <span class="preset-label">빠른 선택</span>
+                  <button type="button" class="preset-btn" data-target="annual" data-val="600">600만</button>
+                  <button type="button" class="preset-btn" data-target="annual" data-val="1000">1,000만</button>
+                  <button type="button" class="preset-btn" data-target="annual" data-val="1500">1,500만 (분리과세 문턱)</button>
+                </div>
+                <span class="hint">사적연금 연간 합계 1,500만 원 이하이면 나이별 세율의 분리과세로 과세가 끝나고, 넘으면 전액이 종합과세 또는 16.5% 분리과세 대상이 됩니다.</span>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+
+        <section class="calc-result" aria-label="연금 수령·중도해지 세금 계산 결과">
+          <div class="result-main" aria-live="polite">
+            <div class="label" id="wResLabel">연간 연금소득세 (지방소득세 포함)</div>
+            <div class="amount" id="wResAmount">—</div>
+            <span class="res-badge cap" id="wResBadge" style="display:none"></span>
+            <span class="res-badge mid" id="wResBadge2" style="display:none"></span>
+            <div class="sub" id="wResSub" style="margin-top:6px">예상 적립금과 수령 기간(또는 연간 수령액)을 입력하면 연금소득세와 중도해지 기타소득세를 비교합니다.</div>
+            <div class="result-refund" id="wResBox" style="display:none"></div>
+          </div>
+
+          <div class="result-stats">
+            <div class="stat"><div class="k">예상 연금액 (연간)</div><div class="v" id="wStatAnnual">—</div></div>
+            <div class="stat"><div class="k">적용 연금소득세율</div><div class="v" id="wStatRate">—</div></div>
+            <div class="stat"><div class="k">연간 소득세</div><div class="v" id="wStatIncome">—</div></div>
+            <div class="stat"><div class="k">연간 지방소득세</div><div class="v" id="wStatLocal">—</div></div>
+            <div class="stat"><div class="k">세후 연간 연금액</div><div class="v" id="wStatAfter">—</div></div>
+            <div class="stat"><div class="k">수령 기간 총 세금</div><div class="v" id="wStatTotalTax">—</div></div>
+            <div class="stat"><div class="k">실효세율</div><div class="v" id="wStatEff">—</div></div>
+            <div class="stat"><div class="k">중도해지 기타소득세 (16.5%)</div><div class="v" id="wStatSurrender">—</div></div>
+          </div>
+
+          <div class="warnings" id="wWarnings" aria-live="polite"></div>
+
+          <div class="breakdown">
+            <h3>계산 상세 내역</h3>
+            <table>
+              <tbody id="wBreakdownBody"></tbody>
+            </table>
+          </div>
+
+          <div class="breakdown">
+            <h3>연금 수령 vs 중도해지 — 세금 비교</h3>
+            <div class="compare-wrap">
+              <table class="compare-table leave-table">
+                <thead>
+                  <tr><th>방법</th><th>과세표준<br>(연간 / 적립금)</th><th>세율</th><th>세금</th><th class="save">세후 수령액</th><th>비고</th></tr>
+                </thead>
+                <tbody id="wCompareBody"></tbody>
+              </table>
+            </div>
+            <p class="compare-note" id="wCompareNote"></p>
+          </div>
+
+          <div class="breakdown">
+            <h3>수령 나이·종신계약별 연금소득세 비교</h3>
+            <div class="compare-wrap">
+              <table class="compare-table leave-table">
+                <thead>
+                  <tr><th>수령 나이 / 계약</th><th>세율<br>(지방세 포함)</th><th>연간 세금</th><th class="save">세후 연간</th><th>총 세금</th></tr>
+                </thead>
+                <tbody id="wRateBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="calc-notes">
+            <strong>탭2 계산기의 가정 (2026년 12월 28일 기준)</strong>
+            <ul>
+              <li><strong>연금소득세율(소득세법 제129조 제1항 제5호의2)</strong> — 70세 미만 5%·70~79세 4%·80세 이상 3%에 개인지방소득세 10%를 더해 5.5%·4.4%·3.3%입니다. 종신계약은 2026년 1월 1일 수령분부터 3%(지방세 포함 3.3%)이고, 나이 요건과 종신 요건이 겹치면 낮은 세율을 적용합니다.</li>
+              <li><strong>분리과세 기준(제14조 제3항 제9호 다목)</strong> — 사적연금(연금저축·IRP·퇴직연금의 세액공제분과 운용수익) 연간 합계 1,500만 원 이하이면 나이별 세율의 분리과세로 과세가 종결됩니다(2024년 1월 1일 수령분부터 종전 1,200만 원 → 1,500만 원). 이연퇴직소득과 부득이한 사유 인출분은 금액과 관계없이 분리과세입니다.</li>
+              <li><strong>1,500만 원 초과(제64조의4)</strong> — 초과분만이 아니라 전액이 대상이며, 다른 소득과 합산하는 종합과세(연금소득공제 900만 원 한도 적용 후 기본세율 6~45%) 또는 전액 15%(지방소득세 포함 16.5%) 분리과세(연금소득공제 미적용) 중 유리한 쪽을 선택합니다.</li>
+              <li><strong>연금수령한도(시행령 제40조의2 제3항)</strong> — 평가액 ÷ (11 − 연금수령연차) × 120%이며 1년차는 평가액의 12%입니다. 한도를 넘겨 인출한 초과분은 연금외수령으로 보아 기타소득세 16.5%가 붙습니다. 계산기는 1년차 한도만 확인합니다.</li>
+              <li><strong>중도해지(연금외수령)</strong> — 세액공제 받은 납입액과 운용수익에 기타소득세 15%(지방소득세 포함 16.5%)가 부과됩니다. 부득이한 사유(천재지변, 사망·해외이주, 3개월 이상 요양, 재난으로 15일 이상 입원, 파산·개인회생, 금융회사 영업정지 등)면 연금소득세율이 적용됩니다.</li>
+              <li><strong>절사와 가정</strong> — 소득세는 원 미만 절사, 지방소득세는 소득세의 10%에서 10원 미만 절사, 연간 연금액은 적립금 ÷ 수령 기간을 원 단위 반올림했습니다. 적립금 전액이 과세대상(세액공제 받은 납입액+운용수익)이라 가정했고, 수령 기간 중 추가 운용수익·물가 인상·이연퇴직소득(퇴직소득세의 70%·60%·50% 감면)·건강보험 피부양자 소득 합산은 반영하지 않았습니다.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <aside class="ad-slot" aria-label="광고 영역">광고·제휴 링크 영역 (추후 애드센스 배치 예정)</aside>
+
+    <section class="section content-note">
+      <div class="section-head">
+        <h2>2026~2027 연금저축·IRP 세액공제, 12월 31일 전에 얼마를 넣어야 하나</h2>
+        <p>총급여 5,500만 원 이하 16.5% · 초과 13.2% · 연금저축 600만 · 합산 900만 · ISA 전환 300만 추가 · 연금소득세 5.5%·4.4%·3.3% · 중도해지 16.5%</p>
+      </div>
+      <div class="article-body">
+        <p>연말정산에서 가장 확실하게 환급액을 바꾸는 항목은 <strong>연금저축·IRP 세액공제</strong>다. 넣은 돈의 16.5%(총급여 5,500만 원 이하) 또는 13.2%(초과)를 낼 세금에서 바로 빼주고, 900만 원을 꽉 채우면 <strong>최대 148만 5,000원</strong>이 돌아온다. 2026년 귀속은 <strong>12월 31일(목)</strong>까지 납입이 처리돼야 하고, 금융사마다 마감 시각이 달라 실무에서는 <strong>30일(수)까지</strong> 끝내는 게 안전하다.</p>
+        <p>2027년 1월 1일부터는 제도가 조금 더 나뉜다. 2026년 12월 22일 공포된 소득세법 개정(법률 제22151호)으로 <strong>청년이 퇴직연금계좌(IRP·DC)에 넣은 돈은 소득과 관계없이 15%</strong>가 적용되고, ISA 만기 전환 추가 한도는 <strong>직전 2개 과세기간</strong> 적용액을 차감하도록 바뀐다. <strong>생산적금융 ISA</strong>(조세특례제한법 제91조의29)가 2027년 1월 1일 신설돼 만기 전환 대상에 들어온다. 다만 한도(600만·900만 원)와 기본 공제율(15%·12%), 연금소득세율(5.5%·4.4%·3.3%)은 그대로다.</p>
+        <p>이 계산기는 총급여(또는 종합소득금액)와 연금저축·IRP·ISA 전환 납입액을 받아 <strong>공제 대상 납입액(연금저축 600만 캡 · 합산 900만 캡 · ISA 전환 추가 한도)</strong>, <strong>예상 환급액(국세 + 지방소득세 10% 분리)</strong>, <strong>한도까지 남은 금액과 추가 납입 시 더 받을 환급액</strong>, <strong>7개 납입 시나리오 비교</strong>를 보여준다. 탭2에서는 예상 적립금과 수령 나이·기간을 넣어 <strong>연금으로 받을 때의 연금소득세(5.5%·4.4%·3.3%)와 중도해지 기타소득세(16.5%)</strong>, 연 1,500만 원 초과 시 종합과세·16.5% 분리과세를 비교한다. 아래 해설에서 한도·공제율·ISA 전환·2027년 개정·수령과 해지의 세금을 차례로 정리했다.</p>
+
+        <h2>1. 2026~2027 연금저축·IRP 세액공제 한눈에 — 16.5%·13.2%, 600만·900만</h2>
+        <p>근거는 <strong>소득세법 제59조의3(연금계좌세액공제)</strong>이다. 종합소득이 있는 거주자가 연금계좌에 납입한 금액(과세이연 퇴직소득과 계좌 간 이전금액 제외)의 12%, 종합소득금액 4,500만 원 이하(근로소득만 있는 경우 총급여액 5,500만 원 이하)인 거주자는 15%를 종합소득산출세액에서 공제한다. 여기에 개인지방소득세 10%가 함께 줄어 실제 환급률은 <strong>16.5%·13.2%</strong>가 된다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>항목</th><th>2026년 귀속 (현행)</th><th>2027년 1월 1일 이후 납입분</th></tr></thead>
+            <tbody>
+              <tr><td>연금저축 단독 한도</td><td>연 600만 원</td><td>변경 없음</td></tr>
+              <tr><td>연금저축 + IRP·DC 합산 한도</td><td>연 900만 원 (연금저축은 600만 원까지)</td><td>변경 없음</td></tr>
+              <tr><td>공제율 (지방소득세 포함)</td><td>종합소득 4,500만·총급여 5,500만 원 이하 <strong>16.5%</strong>, 초과 <strong>13.2%</strong></td><td>변경 없음</td></tr>
+              <tr><td>청년 퇴직연금계좌(IRP·DC)</td><td>—</td><td><strong>소득 무관 15%(16.5%) 신설</strong> — 연금저축 제외, 시행령 미공포(정부안 만 15~34세)</td></tr>
+              <tr><td>ISA 만기 전환 추가 한도</td><td>전환금액의 10%, 최대 300만 원</td><td>틀은 같음. 직전 2개 과세기간 적용액 차감, 생산적금융 ISA 포함</td></tr>
+              <tr><td>연금계좌 납입한도</td><td>연 1,800만 원 (세액공제 한도와 별개)</td><td>변경 없음 (+생산적금융 ISA 전환금 추가납입은 시행령 대기)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>납입액별 세액공제 환급액은 다음과 같다. 소득세 15%·12%에 지방소득세 10%를 더한 금액이고, 결정세액이 충분하다고 가정한 값이다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>공제 대상 납입액</th><th>16.5% 구간 (총급여 5,500만 원 이하)</th><th>13.2% 구간 (5,500만 원 초과)</th></tr></thead>
+            <tbody>
+              <tr><td>300만 원</td><td>495,000원</td><td>396,000원</td></tr>
+              <tr><td>400만 원</td><td>660,000원</td><td>528,000원</td></tr>
+              <tr><td>600만 원 (연금저축 한도)</td><td>990,000원</td><td>792,000원</td></tr>
+              <tr><td><strong>900만 원 (합산 한도)</strong></td><td><strong>1,485,000원</strong></td><td><strong>1,188,000원</strong></td></tr>
+              <tr><td>1,200만 원 (ISA 3,000만 전환 시)</td><td><strong>1,980,000원</strong></td><td><strong>1,584,000원</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>2. 공제율을 가르는 소득 기준 — 총급여 5,500만 vs 종합소득금액 4,500만</h2>
+        <p>16.5%와 13.2%를 가르는 기준은 간단하다. <strong>근로소득만 있는 사람은 총급여(비과세 소득을 뺀 세전 연봉) 5,500만 원 이하</strong>면 15%, 넘으면 12%다. 근로소득 외에 사업소득·임대소득·이자·배당 등 <strong>종합소득이 함께 있으면 총급여가 아니라 종합소득금액 4,500만 원</strong>을 기준으로 본다. 소득세법이 “종합소득금액이 4,500만 원 이하(근로소득만 있는 경우에는 총급여액 5,500만 원 이하)”라고 규정하기 때문이다.</p>
+        <div class="info-box">
+          <h3>경계선에 걸렸다면 — 1원이라도 넘으면 12%</h3>
+          <p>연봉이 아니라 <strong>비과세 소득(식대 월 20만 원, 자가운전보조금 월 20만 원 등)을 뺀 총급여</strong>가 기준이다. 연봉 5,500만 원인 직장인의 총급여는 보통 5,200만~5,400만 원대로 15% 구간에 들어온다. 반대로 연봉이 5,600만 원 안팎이면 실제 총급여가 5,500만 원을 1원이라도 넘는 순간 12% 구간으로 내려간다. 900만 원 기준 차이는 <strong>297,000원</strong>(1,485,000원 − 1,188,000원)으로 작지 않다. 급여명세서나 홈택스의 ‘총급여’를 확인하자.</p>
+        </div>
+        <p>근로소득세액공제(소득세법 제59조), 기본공제, 4대보험료 공제는 <strong>산출세액을 줄여 세액공제 여력</strong>에 영향을 준다. 연금저축·IRP 세액공제는 산출세액에서 빼는 방식이라, 결정세액이 0원이면 환급도 0원이다. 계산기의 4번 항목에서 결정세액을 직접 입력하거나 총급여로 간편 추정하면 실제 받을 수 있는 금액을 확인할 수 있다.</p>
+
+        <h2>3. 연금저축 600만·합산 900만 — IRP를 안 쓰면 49만 5천 원을 버린다</h2>
+        <p>법 조문의 단서는 두 단계다. <strong>연금저축계좌에 납입한 금액은 연 600만 원까지만</strong> 인정하고, 그중 600만 원 이내 금액과 <strong>퇴직연금계좌(IRP·DC) 납입액을 합해 연 900만 원까지</strong> 인정한다. 그래서 연금저축에만 900만 원을 넣으면 600만 원만 공제되고, 300만 원은 세액공제 한도 밖으로 빠진다. 16.5% 구간이면 <strong>495,000원</strong>, 13.2% 구간이면 <strong>396,000원</strong>을 그냥 버리는 셈이다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>납입 조합 (연간)</th><th>공제 대상 납입액</th><th>16.5% 환급액</th><th>13.2% 환급액</th><th>비고</th></tr></thead>
+            <tbody>
+              <tr><td>연금저축 600만 원</td><td>600만 원</td><td>990,000원</td><td>792,000원</td><td>연금저축 한도</td></tr>
+              <tr><td>연금저축 600 + IRP 300</td><td>900만 원</td><td>1,485,000원</td><td>1,188,000원</td><td>가장 흔한 조합</td></tr>
+              <tr><td>IRP 900만 원 단독</td><td>900만 원</td><td>1,485,000원</td><td>1,188,000원</td><td>IRP만으로 한도 충족</td></tr>
+              <tr><td>연금저축 900만 원 단독</td><td>600만 원</td><td>990,000원</td><td>792,000원</td><td>초과 300만 원 공제 제외</td></tr>
+              <tr><td>연금저축 600 + IRP 600</td><td>900만 원</td><td>1,485,000원</td><td>1,188,000원</td><td>합산 한도 초과 300만 원 제외</td></tr>
+              <tr><td>연금저축 600 + IRP 300 + ISA 3,000만 전환</td><td>1,200만 원</td><td>1,980,000원</td><td>1,584,000원</td><td>추가 한도 300만 원 반영</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="info-box">
+          <h3>세액공제 대상에서 빠지는 돈</h3>
+          <ul>
+            <li><b>회사가 넣어 주는 DC형 퇴직연금 부담금</b> — 내 통장에서 나가지 않았으니 공제 대상이 아니다.</li>
+            <li><b>퇴직금을 IRP로 옮긴 이연퇴직소득</b> — 퇴직소득세를 미룬 돈으로, 인출할 때 별도 과세된다.</li>
+            <li><b>다른 연금계좌에서 옮긴 금액</b> — 계약 이전으로 납입된 금액은 제외된다.</li>
+            <li><b>배우자 명의 계좌</b> — 세액공제는 납입한 본인에게만 적용된다.</li>
+          </ul>
+        </div>
+        <p><strong>연금계좌 납입한도는 연 1,800만 원</strong>으로 세액공제 한도와 다르다(소득세법 시행령 제40조의2 제2항). 900만 원까지는 세액공제를 받고, 900만 원 초과 1,800만 원까지는 공제 없이 과세이연만 된다. 금융사 앱의 연말정산 메뉴에 표시되는 ‘세액공제 대상 납입액’이 실제 기준이므로, 12월에 마지막으로 넣기 전에 한 번 확인하자.</p>
+        <p>연금저축과 IRP는 중도인출 조건이 다르다. <strong>IRP</strong>는 근로자퇴직급여 보장법상 사유(6개월 이상 요양, 파산·개인회생, 무주택자의 주택구입·전세보증금, 천재지변 등)가 아니면 중도인출이 안 되고 계좌를 해지해야 한다. <strong>연금저축</strong>은 일부 인출이 자유로운 편이다(연금저축보험은 해약만 가능). 당장 쓸 여윳돈은 연금저축에, IRP는 55세까지 묶어둘 수 있는 돈으로 채우는 편이 안전하다.</p>
+
+        <h2>4. ISA 만기 전환 — 3,000만 원을 옮기면 한도가 1,200만 원으로</h2>
+        <p>개인종합자산관리계좌(ISA)는 3년 만기까지 운용하고 해지하면 이자·배당을 비과세·저율분리과세(9%)로 받을 수 있는 절세 계좌다. 만기 때 돈을 찾아 쓰지 않고 <strong>연금계좌로 옮기면 전환금액의 10%(최대 300만 원)</strong>이 세액공제 한도에 더해진다(소득세법 제59조의3 제3항·제4항). 옮길 수 있는 기한은 <strong>ISA 계약기간 만료일부터 60일 이내</strong>다(시행령 제118조의2 제3항).</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>ISA 만기 전환액</th><th>추가 한도 (10%, 최대 300만 원)</th><th>총 공제 한도 (기본 900 + 추가)</th><th>추가 세액공제 (16.5% / 13.2%)</th></tr></thead>
+            <tbody>
+              <tr><td>1,000만 원</td><td>100만 원</td><td>1,000만 원</td><td>165,000원 / 132,000원</td></tr>
+              <tr><td>2,000만 원</td><td>200만 원</td><td>1,100만 원</td><td>330,000원 / 264,000원</td></tr>
+              <tr><td><strong>3,000만 원</strong></td><td><strong>300만 원</strong></td><td><strong>1,200만 원</strong></td><td><strong>495,000원 / 396,000원</strong></td></tr>
+              <tr><td>5,000만 원</td><td>300만 원 (상한)</td><td>1,200만 원</td><td>495,000원 / 396,000원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>계산할 때 주의할 점이 있다. 전환금액은 <strong>그 해 연금계좌 납입액에 포함</strong>되어 먼저 기본 900만 원 한도를 채우고, 그 위에 추가 한도 300만 원이 얹힌다. 예를 들어 연금저축 600만 원 + IRP 300만 원으로 900만 원을 이미 채운 상태에서 ISA 3,000만 원을 전환하면, 공제 대상은 900만 원 + 300만 원 = 1,200만 원이 된다. 전환금액을 <strong>연금저축계좌</strong>로 넣으면 연금저축 600만 원 한도에 걸릴 수 있으므로 <strong>IRP(퇴직연금계좌)</strong>로 옮기는 것이 안전하다.</p>
+        <div class="info-box">
+          <h3>2027년부터 바뀌는 ISA 전환 한도 — 직전 2개 과세기간 차감</h3>
+          <p>2026년 12월 22일 공포된 소득세법 개정(법률 제22151호, 2027년 1월 1일 시행)은 추가 한도 300만 원에서 빼는 대상을 <strong>직전 2개 과세기간에 전환금액으로 공제받은 금액의 합계</strong>로 넓혔다(현행은 두 해에 걸쳐 납입한 경우 직전 적용액만 차감). 2027년에 3,000만 원을 전환해 300만 원을 공제받으면, 2028년·2029년에 다시 전환할 때 그 300만 원을 차감해 추가 한도가 0원이 된다. 개정법은 전환 대상에 <strong>생산적금융 ISA</strong>(조세특례제한법 제91조의29)도 추가했다. 생산적금융 ISA는 2027년 1월 1일부터 가입할 수 있고 계약기간 3년 이상, 총납입한도 2억 원, 국내 상장주식·ETF 등으로 운용하며, 청년이 가입하면 납입액의 10%(연 200만 원 한도)를 소득공제한다.</p>
+        </div>
+        <p>ISA를 중도해지한 자금은 전환금액이 아니다. 만기까지 유지해야 하고, 계약을 연장했다면 연장된 만기일이 기준이다. ISA에서 비과세·분리과세로 받은 이자·배당도 연금계좌로 옮기면 과세이연되어 연금수령 시점의 연금소득세(3.3~5.5%)로 과세된다.</p>
+
+        <h2>5. 2027년 1월 1일부터 달라지는 것 — 청년 IRP 15%와 생산적금융 ISA</h2>
+        <p>2026년 12월 22일 공포된 소득세법 개정(법률 제22151호)과 조세특례제한법 개정(법률 제22152호)으로 2027년 1월 1일부터 다음 내용이 시행된다.</p>
+        <div class="info-box">
+          <h3>① 청년 퇴직연금계좌(IRP·DC) 15% 세액공제 신설</h3>
+          <p>소득 수준과 관계없이 <strong>대통령령으로 정하는 청년</strong>이 퇴직연금계좌에 납입한 금액에 15%(지방소득세 포함 16.5%)를 적용한다. 총급여 5,500만 원을 넘는 청년이 대상이 되고, <strong>연금저축계좌 납입액은 제외</strong>된다. 한도는 종전과 같은 600만·900만 원이다. 예를 들어 총급여 7,000만 원인 청년이 IRP에 900만 원을 넣으면 종전 13.2%(1,188,000원)에서 16.5%(1,485,000원)로 <strong>297,000원</strong> 늘어난다. 연금저축 600만 원 + IRP 300만 원이면 연금저축 600만 원은 12%(소득세 720,000원), IRP 300만 원은 15%(450,000원)로 소득세 1,170,000원, 지방소득세 117,000원까지 합해 <strong>1,287,000원</strong>이다. 청년 범위는 대통령령으로 정하며 정부안은 만 15~34세(병역 이행기간 최대 6년 가산)이고, <strong>2026년 12월 28일 기준 시행령은 아직 공포되지 않았다</strong>. 적용 시점은 2027년 1월 1일 이후 납입분부터여서 2027년 1~2월의 2026년 귀속 연말정산에는 적용되지 않는다.</p>
+        </div>
+        <div class="info-box">
+          <h3>② ISA 전환 추가 한도 — 직전 2개 과세기간 차감·생산적금융 ISA 포함</h3>
+          <p>추가 한도 300만 원에서 직전 2개 과세기간에 전환금액 공제를 받은 금액을 빼고 계산한다. 생산적금융 ISA(2027년 1월 1일 신설)의 만기 전환금액도 추가 공제 대상에 들어온다. 생산적금융 ISA의 세부 상품 요건·청년 범위는 시행령이 정하며 2026년 12월 28일 기준 미공포 상태다.</p>
+        </div>
+        <p>그 밖에 연금계좌 세액공제 한도(연금저축 600만·합산 900만 원)와 공제율(15%·12%), 연금계좌 납입한도(1,800만 원), 연금소득세율은 2027년에도 그대로다. 2026년 1월 1일부터는 <strong>종신계약 연금소득세가 3%(지방세 포함 3.3%)</strong>로 낮아졌고(종전 4%), <strong>이연퇴직소득 감면</strong>은 수령연차 10년 초과 시 60%, 20년 초과 시 50%로 확대됐다(소득세법 제129조 제1항 제5호의3).</p>
+
+        <h2>6. 12월 31일 전, 지금 넣어야 하는 순서 — 실전 체크리스트</h2>
+        <p>2026년 귀속 세액공제를 받으려면 <strong>2026년 12월 31일(목)까지 납입·처리가 끝나야</strong> 한다. 문제는 금융사마다 마감 시각이 다르다는 점이다. IRP는 오후 4~5시에 이체·입금이 끊기는 곳이 많고, 증권사·은행·보험사마다 다르다. 31일 오후에 서두르다 다음 날로 넘어가면 그해 공제는 끝이다. <strong>30일(수)까지</strong> 여유를 두고 끝내는 게 안전하다.</p>
+        <div class="info-box">
+          <h3>12월 말 체크리스트</h3>
+          <ul>
+            <li><b>① 연금저축 600만 원</b> — 계좌에 내 돈으로 납입했는지, ‘세액공제 대상 납입액’이 600만 원 이상인지 확인.</li>
+            <li><b>② IRP 300만 원</b> — 연금저축과 합해 900만 원을 채웠는지 확인. IRP만으로 900만 원도 가능.</li>
+            <li><b>③ ISA 만기 60일 이내</b> — 만기된 ISA가 있다면 IRP로 전환해 추가 한도 300만 원을 챙긴다.</li>
+            <li><b>④ 결정세액</b> — 홈택스 연말정산 미리보기로 결정세액을 확인. 0원이면 넣어도 환급이 없다.</li>
+            <li><b>⑤ 해지 계획</b> — 12월에 넣고 1월에 해지할 생각이라면 넣지 말 것. 공제도 환급도 없이 기타소득세만 남는다.</li>
+            <li><b>⑥ 연말정산 서류</b> — 연금저축·IRP는 금융사가 국세청에 제출해 간소화 서비스에 자동으로 올라온다. 다만 연금납입확인서를 챙겨두면 확인이 빠르다.</li>
+          </ul>
+        </div>
+        <p>넣는 순서는 간단하다. <strong>연금저축 600만 원 → IRP 300만 원</strong> 순으로 채우면 어떤 조합이든 900만 원을 다 인정받는다. 연금저축에만 900만 원을 넣으면 300만 원이 한도 밖으로 빠지고, IRP 900만 원이어도 전액 인정된다. 이미 900만 원을 채웠다면 더 넣어도 세액공제는 늘지 않고 과세이연(연 1,800만 원까지)만 된다. ISA 만기 전환이 가능하다면 300만 원을 더 공제받을 수 있다.</p>
+        <p class="tip">경계선에 걸린 사람이라면 순서를 바꿔 볼 수도 있다. 총급여가 5,500만 원을 조금 넘는다면, 회사와 협의해 식대 등 비과세 소득을 늘리거나 연봉 조정 시점을 조절해 총급여 5,500만 원 이하로 맞추는 것만으로 900만 원 기준 297,000원을 더 돌려받는다. 다만 비과세 한도(식대 월 20만 원 등)를 넘기거나 실제 근로를 바꾸는 방식은 세무 리스크가 있으니 인사·세무 담당과 확인하자.</p>
+
+        <h2>7. 연금으로 받을 때 — 5.5%·4.4%·3.3%, 1,500만 원 문턱</h2>
+        <p>세액공제를 받은 납입액과 운용수익은 연금으로 받을 때 <strong>연금소득세</strong>가 붙는다(소득세법 제129조 제1항 제5호의2). 세율은 <strong>연금을 받는 날 현재 나이</strong>로 정해진다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>연금 수령 나이 / 계약</th><th>소득세</th><th>지방소득세 포함</th><th>비고</th></tr></thead>
+            <tbody>
+              <tr><td>55세 이상 ~ 69세</td><td>5%</td><td><strong>5.5%</strong></td><td>69세에서 70세 생일이 지나면 다음 지급분부터 4.4%</td></tr>
+              <tr><td>70세 ~ 79세</td><td>4%</td><td><strong>4.4%</strong></td><td>—</td></tr>
+              <tr><td>80세 이상</td><td>3%</td><td><strong>3.3%</strong></td><td>—</td></tr>
+              <tr><td>종신계약 (사망까지 수령·중도해지 불가)</td><td>3%</td><td><strong>3.3%</strong></td><td>2026.1.1. 수령분부터(종전 4%). 나이 요건과 겹치면 낮은 세율</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>연금소득세는 사적연금 연간 합계 <strong>1,500만 원 이하</strong>이면 이 원천징수로 과세가 끝난다(분리과세 종결). 기준금액은 2024년 1월 1일 수령분부터 1,200만 원에서 1,500만 원으로 올랐다. <strong>1,500만 원을 넘으면 넘는 부분이 아니라 전액</strong>이 다른 소득과 합산되는 종합과세 또는 15%(지방소득세 포함 <strong>16.5%</strong>) 분리과세 중 선택 대상이 된다(소득세법 제64조의4). 16.5% 분리과세는 연금소득공제를 적용하지 않고 연금액 전액에 곱한다. 예를 들어 연간 1,600만 원을 받으면 16.5% 분리과세는 2,640,000원인데, 5.5% 원천징수는 880,000원이어서 차이가 크다. 그래서 연금 수령액을 조절해 1,500만 원 이하로 나누는 방안을 먼저 검토한다.</p>
+        <div class="info-box">
+          <h3>종합과세를 선택할 때 — 연금소득공제</h3>
+          <ul>
+            <li>총연금액 350만 원 이하: 전액</li>
+            <li>350만 원 초과 ~ 700만 원 이하: 350만 원 + 초과분의 40%</li>
+            <li>700만 원 초과 ~ 1,400만 원 이하: 490만 원 + 초과분의 20%</li>
+            <li>1,400만 원 초과: 630만 원 + 초과분의 10% (한도 900만 원)</li>
+          </ul>
+        </div>
+        <p>연금으로 받으려면 <strong>55세 이후 연금수령 개시를 신청</strong>하고, <strong>가입일부터 5년이 지나야</strong> 하며, 해마다 정해진 <strong>연금수령한도</strong> 안에서 인출해야 한다(시행령 제40조의2 제3항). 한도는 ‘과세기간 개시일 현재 평가액 ÷ (11 − 연금수령연차) × 120%’로, 1년차에는 평가액의 <strong>12%</strong>다. 적립금 3억 원이면 1년차 한도가 3,600만 원, 5억 원이면 6,000만 원이다. 한도를 넘겨 인출한 금액은 연금외수령으로 보아 16.5% 기타소득세가 붙는다.</p>
+        <p>IRP에 들어 있는 <strong>이연퇴직소득</strong>은 나이별 세율표가 아니라 퇴직소득세의 70%(연금수령 1~10년차), 60%(11~20년차), 50%(21년차 이후)로 분리과세된다. 나이가 많을수록 세율이 낮아지니, 여유가 되면 수령 시기를 늦추는 것도 방법이다.</p>
+
+        <h2>8. 중도해지 — 16.5%를 토해내는 경우와 예외</h2>
+        <p>연금으로 받지 않고 중간에 깨면(연금외수령) 세액공제 받은 납입액과 운용수익에 <strong>기타소득세 15%(지방소득세 포함 16.5%)</strong>가 부과된다(소득세법 제21조 제1항 제21호·제129조 제1항 제6호 나목). 13.2% 구간에서 넣었다면 받은 공제 13.2%보다 나가는 세금 16.5%가 커서 그 자체로 손해다. 16.5% 구간이라도 운용수익에까지 과세되니 중도해지는 절세가 아니라 손실이다. 예를 들어 적립금 3,000만 원을 해지하면 <strong>4,950,000원</strong>, 5억 원이면 <strong>82,500,000원</strong>을 한 번에 뗀다.</p>
+        <div class="info-box">
+          <h3>부득이한 사유 — 기타소득세 대신 연금소득세율(3.3~5.5%)</h3>
+          <ul>
+            <li>천재지변</li>
+            <li>가입자의 사망 또는 해외이주</li>
+            <li>가입자나 부양가족의 질병·부상으로 3개월 이상의 요양이 필요한 경우</li>
+            <li>재난 및 안전관리 기본법상 재난으로 15일 이상 입원 치료가 필요한 피해</li>
+            <li>파산선고 또는 개인회생절차개시 결정</li>
+            <li>연금계좌를 취급하는 금융회사의 영업정지·인허가 취소·해산·파산</li>
+          </ul>
+          <p>사유가 확인된 날부터 <strong>6개월 이내</strong>에 증빙서류를 금융회사에 내야 한다(시행령 제20조의2). 기한을 넘기면 고율의 기타소득세가 적용될 수 있다.</p>
+        </div>
+        <p>IRP는 중도인출 사유가 더 제한적이다. 근로자퇴직급여 보장법 제22조의 사유(6개월 이상 요양, 파산·개인회생, 무주택자의 주택구입·전세보증금, 천재지변 등)에 해당해야 하고, 무주택자 주택구입·전세금 목적은 <strong>기타소득세 16.5%</strong>가 붙는다. 인출 순서는 <strong>과세제외금액 → 이연퇴직소득 → 세액공제 받은 납입액과 운용수익</strong> 순이라(시행령 제40조의3), 공제받지 않은 원금이 섞여 있으면 먼저 그 돈이 빠져 실제 세금이 줄어든다. 이미 받은 세액공제를 ‘환수’하는 것이 아니라 인출 시 기타소득세로 정산하는 구조다.</p>
+
+        <h2>9. 계산기 사용법과 결과 읽기</h2>
+        <p><strong>탭1(세액공제·ISA 전환)</strong>에서는 소득 유형(근로자/사업·종합소득자), 총급여(또는 종합소득금액), 연금저축·IRP·ISA 전환 납입액, 적용 연도(2026/2027)와 청년 여부, 결정세액 한도를 입력한다. 결과로 <strong>공제 대상 납입액</strong>(연금저축 600만 캡·합산 900만 캡·ISA 전환 추가 한도), <strong>적용 공제율(16.5%·13.2%)</strong>, <strong>소득세·지방소득세 분리 환급액</strong>, <strong>한도까지 남은 금액</strong>, <strong>추가 납입 시 더 받을 환급액</strong>과 <strong>7개 납입 시나리오 비교표</strong>를 보여준다. 예시값(총급여 5,000만 원, 연금저축 400만 원, IRP 300만 원)을 넣으면 공제 대상 700만 원 × 16.5% = <strong>1,155,000원</strong>(국세 1,050,000원 + 지방소득세 105,000원), 한도까지 남은 200만 원을 더 넣으면 <strong>+330,000원</strong>이다.</p>
+        <p><strong>탭2(연금 수령·중도해지)</strong>에서는 예상 적립금, 수령 시작 나이(55~69세/70~79세/80세 이상), 종신계약 여부, 수령 기간 또는 연간 수령액을 입력한다. 예시값(적립금 5억 원, 70대, 20년)이면 연간 연금 2,500만 원 × 4.4% = <strong>1,100,000원</strong>이 연금소득세이고, 연 1,500만 원을 넘어 16.5% 분리과세를 고르면 <strong>4,125,000원</strong>, 중도해지하면 <strong>82,500,000원</strong>이다. 각 경우의 세후 수령액과 1년차 연금수령한도(5억 원의 12% = 6,000만 원) 초과 여부도 함께 보여준다.</p>
+
+        <h2>10. 자주 묻는 질문</h2>
+        <p class="faq-q">Q. 2026년 연금저축·IRP 세액공제로 최대 얼마를 돌려받나요?</p>
+        <p class="faq-a">총급여 5,500만 원 이하(근로소득만 있는 경우, 종합소득금액 4,500만 원 이하)면 납입액의 15%(지방소득세 포함 16.5%), 넘으면 12%(13.2%)입니다. 연금저축 600만 원과 IRP 300만 원을 합한 900만 원을 채우면 16.5% 구간은 1,485,000원, 13.2% 구간은 1,188,000원을 돌려받습니다. ISA 만기자금 3,000만 원을 60일 이내에 IRP로 옮겨 추가 한도 300만 원을 받으면 공제 대상이 1,200만 원으로 늘어 최대 1,980,000원(13.2% 구간 1,584,000원)입니다.</p>
+        <p class="faq-q">Q. 총급여 5,500만 원 기준과 종합소득금액 4,500만 원 기준은 어떻게 다른가요?</p>
+        <p class="faq-a">소득세법 제59조의3 제1항은 종합소득금액이 4,500만 원 이하인 거주자에게 15%를 적용하고, 근로소득만 있는 경우에는 총급여액 5,500만 원 이하를 기준으로 봅니다. 총급여는 비과세 소득(식대 월 20만 원 등)을 뺀 금액이며, 1원이라도 기준을 넘으면 12%(지방소득세 포함 13.2%)로 내려갑니다. 900만 원 기준 297,000원 차이입니다. 근로소득 외 사업·임대·이자·배당 등 종합소득이 있으면 총급여가 아니라 종합소득금액 4,500만 원을 기준으로 판단합니다.</p>
+        <p class="faq-q">Q. 연금저축에만 900만 원을 넣으면 왜 손해인가요?</p>
+        <p class="faq-a">연금저축계좌 납입액은 연 600만 원까지만 세액공제 대상으로 인정되기 때문입니다. 900만 원을 넣어도 600만 원만 공제되고 초과한 300만 원은 한도 밖으로 빠집니다(16.5% 구간이면 495,000원, 13.2% 구간이면 396,000원 손실). IRP에 300만 원 이상을 함께 넣으면 합산 900만 원까지 인정되고, IRP에만 900만 원을 넣어도 전액 인정됩니다. 회사가 넣어 주는 DC형 퇴직연금 부담금, 퇴직금을 IRP로 옮긴 이연퇴직소득, 다른 연금계좌에서 계약 이전한 금액은 세액공제 대상이 아닙니다.</p>
+        <p class="faq-q">Q. ISA 만기 전환 추가 공제는 어떻게 받나요?</p>
+        <p class="faq-a">ISA 계약기간이 만료된 날부터 60일 이내에 ISA 잔액의 전부 또는 일부를 연금계좌로 납입하면, 그 전환금액의 10%와 300만 원 중 적은 금액이 세액공제 한도에 추가됩니다(소득세법 제59조의3 제3항·제4항). 3,000만 원을 옮기면 추가 한도 300만 원이 붙어 공제 대상이 900만 원에서 1,200만 원으로 늘고, 최대 1,980,000원(16.5% 구간)을 공제받습니다. 전환금액은 연금계좌 납입액에 포함되어 기본 900만 원 한도를 먼저 채우며, 연금저축계좌가 아니라 IRP로 옮기는 것이 안전합니다. 중도해지한 ISA 자금은 전환금액이 아니고, 2027년 1월 1일 이후 납입분부터는 직전 2개 과세기간에 전환금액 공제를 받은 금액을 300만 원에서 차감하며 생산적금융 ISA도 전환 대상에 포함됩니다.</p>
+        <p class="faq-q">Q. 2027년부터 시행되는 청년 IRP 15% 세액공제는 무엇인가요?</p>
+        <p class="faq-a">2026년 12월 22일 공포된 소득세법 개정(법률 제22151호, 2027년 1월 1일 시행)은 대통령령으로 정하는 청년이 퇴직연금계좌(IRP·DC)에 납입한 금액에 소득 수준과 관계없이 15%(지방소득세 포함 16.5%)를 적용합니다. 연금저축계좌 납입액은 청년이어도 종전 15%·12% 그대로이고, 한도도 연금저축 600만·합산 900만 원으로 같습니다. 청년 범위는 대통령령에서 정하며 정부안은 만 15~34세(병역 이행기간 최대 6년 가산)이고 2026년 12월 28일 기준 시행령은 아직 공포되지 않았습니다. 2027년 1월 1일 이후 납입분부터 적용되어 2027년 1~2월의 2026년 귀속 연말정산에는 적용되지 않습니다.</p>
+        <p class="faq-q">Q. 결정세액이 0원이면 세액공제를 못 받나요?</p>
+        <p class="faq-a">그렇습니다. 연금계좌 세액공제는 해당 과세기간의 종합소득산출세액에서 빼는 방식이라 다른 세액공제를 빼고 남은 결정세액이 한도입니다. 한도를 넘는 공제액은 이월공제되지 않습니다. 결정세액이 0원이면 연금저축·IRP에 넣어도 돌려받을 세금이 없고, 12월에 넣었다가 이듬해 1월에 해지하면 그해 세액공제도 받지 못한 채 인출금에 기타소득세 16.5%만 붙습니다. 계산기에서 결정세액을 직접 입력하거나 총급여로 간편 추정하면 한도 초과분을 잘라내고 경고합니다.</p>
+        <p class="faq-q">Q. 중도해지하면 세금이 얼마인가요?</p>
+        <p class="faq-a">세액공제 받은 납입액과 운용수익을 연금으로 받지 않고 중도해지(연금외수령)하면 기타소득세 15%(지방소득세 포함 16.5%)가 부과됩니다. 13.2% 구간에서 넣었다면 받은 공제(13.2%)보다 나가는 세금(16.5%)이 커서 손해입니다. 예를 들어 적립금 3,000만 원을 해지하면 4,950,000원을 뗍니다. 다만 천재지변, 사망·해외이주, 3개월 이상 요양, 재난으로 15일 이상 입원, 파산·개인회생, 금융회사 영업정지 등 부득이한 사유(소득세법 시행령 제20조의2)에 해당하면 확인일부터 6개월 이내 서류를 내고 연금소득세율(3.3~5.5%)로 과세됩니다. 인출 순서상 과세제외금액(세액공제 받지 않은 납입금)이 먼저 빠지므로 실제 세금은 더 적을 수 있습니다.</p>
+        <p class="faq-q">Q. 연금으로 받으면 세금이 얼마인가요?</p>
+        <p class="faq-a">세액공제 받은 납입액과 운용수익을 연금으로 받으면 나이별로 원천징수됩니다. 55~69세 5.5%, 70~79세 4.4%, 80세 이상 3.3%(모두 지방소득세 포함, 소득세 5%·4%·3% + 지방세 10%)이고, 사망까지 받는 종신계약은 2026년 1월 1일 수령분부터 3.3%입니다(겹치면 낮은 세율). 연금저축·IRP·퇴직연금 등 사적연금 연간 합계가 1,500만 원 이하이면 이 세율의 분리과세로 과세가 끝나고, 넘으면 전액에 대해 다른 소득과 합산하는 종합과세 또는 15%(지방세 포함 16.5%) 분리과세를 선택합니다. 연금수령 요건은 55세 이후 신청, 가입일부터 5년 경과, 연금수령한도(1년차는 적립금의 12%) 이내이고, 한도를 넘겨 인출하면 초과분에 16.5%가 붙습니다.</p>
+
+        <div class="info-box">
+          <h3>더 정확하게 확인하려면</h3>
+          <ul>
+            <li>세금·연말정산: 국세청 홈택스(hometax.go.kr)·손택스, 국세상담센터 126, 연말정산 간소화 서비스, 연금소득 원천징수영수증</li>
+            <li>연금계좌·ISA: 금융회사(은행·증권사·보험사) 연금저축·IRP·ISA 상담 창구, 금융감독원 통합연금포털(100lifeplan.fss.or.kr), 서민금융진흥원 ISA 안내</li>
+            <li>법령: 소득세법 제59조의3(2026.1.1. 시행 법률 제21223호 · 2027.1.1. 시행 법률 제22151호)·제14조 제3항 제9호·제20조의3·제21조·제64조의4·제129조, 같은 법 시행령 제20조의2·제40조의2·제40조의3·제118조의2, 조세특례제한법 제91조의18·제91조의29(2027.1.1. 시행 법률 제22152호)</li>
+            <li>함께 보면 좋은 도구·글: <a href="../../guides/pension-irp-tax-credit/index.html">2026 연금저축·IRP 세액공제 총정리</a>, <a href="../year-end-tax-calculator/index.html">2026~2027 연말정산 환급액 &amp; 카드 공제 계산기</a>, <a href="../yearend-settlement-calculator/index.html">2026 연말정산 세액·소득공제 예상 환급 계산기</a>, <a href="../national-pension-calculator/index.html">2026~2027 국민연금 예상 수령액 &amp; 조기·연기연금 손익분기 계산기</a>, <a href="../severance-calculator/index.html">2026 퇴직금 &amp; 퇴직소득세 실수령 계산기</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="guide-grid" style="margin-top:18px">
+        <a class="card guide-card" href="../../guides/pension-irp-tax-credit/index.html">
+          <div class="thumb"><img src="../../assets/img/pension-irp-2026-summary-card.png?v=20261221c" alt="2026 연금저축·IRP 세액공제 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">연말정산</span>
+            <h3>2026 연금저축·IRP 세액공제 총정리</h3>
+            <p>900만원 한도·최대 148만 5천원 환급·12월 31일 마감·중도해지 주의사항</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../year-end-tax-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026~2027 연말정산 환급액 &amp; 카드 공제 계산기</h3>
+            <p>총급여·카드·월세·연금저축·IRP·주택청약으로 예상 환급액과 신용카드 25% 문턱 진단</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../national-pension-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026~2027 국민연금 예상 수령액 &amp; 조기·연기연금 손익분기 계산기</h3>
+            <p>출생연도별 수급개시연령·기준소득월액 41만~659만 원·조기 30% 감액·연기 36% 가산</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../severance-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026 퇴직금 &amp; 퇴직소득세 실수령 계산기</h3>
+            <p>1일 평균임금 × 30일 × 재직일수 ÷ 365·근속연수공제·IRP 과세이연·세후 실수령</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong>Aidenblog 생활금융</strong>
+        <p>환급금·절세·숨은돈을 1분 만에 확인하는 생활 금융 도구함</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <a href="../../index.html">홈</a>
+        <a href="../../tools/yearend-settlement-calculator/index.html">연말정산 계산기</a>
+        <a href="../../tools/salary-calculator/index.html">실수령액 계산기</a>
+        <a href="../../tools/unemployment-calculator/index.html">실업급여 계산기</a>
+        <a href="../../tools/severance-calculator/index.html">퇴직금 계산기</a>
+        <a href="../../tools/deposit-calculator/index.html">예·적금 이자 계산기</a>
+        <a href="../../tools/loan-calculator/index.html">대출 이자 계산기</a>
+        <a href="../../tools/parental-leave-calculator/index.html">육아휴직 급여 계산기</a>
+        <a href="../../tools/jeonse-wolse-calculator/index.html">전월세 전환·비교 계산기</a>
+        <a href="../../tools/nhis-calculator/index.html">건강보험료·피부양자 계산기</a>
+        <a href="../../tools/year-end-tax-calculator/index.html">연말정산 환급·카드 공제 계산기</a>
+        <a href="../../tools/refinance-calculator/index.html">대출 갈아타기 계산기</a>
+        <a href="../../tools/national-pension-calculator/index.html">국민연금 예상 수령액 계산기</a>
+        <a href="../../tools/gift-tax-calculator/index.html">증여세·혼인출산 공제 계산기</a>
+        <a href="../../tools/weekly-holiday-allowance-calculator/index.html">주휴수당·연차수당 계산기</a>
+        <a href="../../tools/car-tax-calculator/index.html">자동차세·연납 계산기</a>
+        <a href="../../tools/hometown-donation-calculator/index.html">고향사랑기부제 계산기</a>
+        <a href="../../tools/pension-irp-calculator/index.html">연금저축·IRP 계산기</a>
+        <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+        <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+        <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+        <a href="../../guides/kpass/index.html">교통비 환급</a>
+        <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+        <a href="../../guides/unemployment-benefit/index.html">실업급여 가이드</a>
+        <a href="../../guides/wolse-tax-credit/index.html">월세 세액공제 가이드</a>
+        <a href="../../guides/pension-irp-tax-credit/index.html">연금저축·IRP 가이드</a>
+        <a href="../../guides/cheongyak-tax-deduction/index.html">주택청약 소득공제 가이드</a>
+        <a href="../../guides/culture-fitness-deduction/index.html">문화비·헬스장 공제 가이드</a>
+        <a href="../../guides/hometown-donation/index.html">고향사랑기부제 가이드</a>
+        <a href="../../guides/earned-income-credit/index.html">근로·자녀장려금 가이드</a>
+        <a href="../../guides/jeonse-guarantee-fee/index.html">전세보증료 지원 가이드</a>
+        <a href="../../guides/parental-leave-benefit/index.html">육아휴직 급여 가이드</a>
+        <a href="../../guides/maternity-leave-benefit/index.html">출산전후휴가·육아기 단축 가이드</a>
+        <a href="../../guides/unclaimed-insurance/index.html">숨은 보험금·휴면예금 완벽 가이드</a>
+        <a href="../../guides/car-tax-prepay/index.html">자동차세 연납 가이드</a>
+        <a href="../../guides/youth-savings-comparison/index.html">청년도약·청년미래적금 비교 가이드</a>
+        <a href="../../guides/mortgage-refinance/index.html">주담대·전세대출 갈아타기 가이드</a>
+        <a href="../../guides/energy-utility-discount/index.html">에너지바우처·공과금 감면 가이드</a>
+        <a href="../../guides/national-pension-guide/index.html">국민연금 수령액·연기 가이드</a>
+        <a href="../../guides/salary-deduction-guide/index.html">4대보험·실수령액 공제 가이드</a>
+        <a href="../../guides/severance-tax-guide/index.html">퇴직금·퇴직소득세 가이드</a>
+        <a href="../../guides/gift-tax-guide/index.html">증여세·혼인출산 공제 가이드</a>
+        <a href="../../guides/weekly-holiday-allowance-guide/index.html">주휴수당·연차수당 가이드</a>
+      </nav>
+    </div>
+    <nav class="foot-legal" aria-label="사이트 정보">
+      <a href="../../about/index.html">소개</a>
+      <a href="../../privacy/index.html">개인정보처리방침</a>
+      <a href="../../terms/index.html">이용약관</a>
+      <a href="../../contact/index.html">문의</a>
+    </nav>
+    <p class="disclaimer">© 2026 Aidenblog. 이 사이트의 글과 계산기는 일반 정보 제공을 목적으로 하며 세무·법률 자문이 아닙니다. 계산 결과는 입력값과 2026년 12월 28일 기준 소득세법 제59조의3(2026.1.1. 시행 법률 제21223호 · 2027.1.1. 시행 법률 제22151호)·제129조·제64조의4, 같은 법 시행령 제20조의2·제40조의2·제118조의2, 조세특례제한법 제91조의18·제91조의29(법률 제22152호)을 바탕으로 한 예상치이므로, 실제 세액공제·연금소득세는 결정세액·금융회사 처리·후속 시행령에 따라 달라질 수 있습니다. 국세청 홈택스(hometax.go.kr), 국세상담센터 126, 금융감독원 통합연금포털에서 확인하세요.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/pension-irp-calculator.js?v=20261228a"></script>
+</body>
+</html>
