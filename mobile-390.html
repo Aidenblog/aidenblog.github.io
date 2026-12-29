@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>390px 임시 실측 페이지</title>
+<style>
+  body { margin: 0; font-family: sans-serif; }
+  iframe { width: 390px; height: 900px; border: 0; display: block; }
+  #out { white-space: pre-wrap; font-size: 12px; }
+</style>
+</head>
+<body>
+<pre id="out">running…</pre>
+<iframe id="fCalc" src="/tools/acquisition-tax-calculator/"></iframe>
+<iframe id="fHome" src="/"></iframe>
+<script>
+(function () {
+  var out = [];
+  function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+
+  function measure(doc) {
+    var de = doc.documentElement, b = doc.body;
+    var cw = de.clientWidth;
+    var sw = Math.max(de.scrollWidth, b.scrollWidth, b.offsetWidth);
+    var over = [];
+    var all = doc.querySelectorAll('body *');
+    for (var i = 0; i < all.length; i++) {
+      var el = all[i];
+      if (el.closest && el.closest('.table-scroll, .compare-wrap')) {
+        // 스크롤 컨테이너 내부는 자체 스크롤로 처리되므로 컨테이너만 검사
+        continue;
+      }
+      var r = el.getBoundingClientRect();
+      if (r.width > 0 && r.right > cw + 1) {
+        over.push((el.tagName.toLowerCase()) + (el.id ? '#' + el.id : '') + (el.className && typeof el.className === 'string' ? '.' + el.className.trim().split(/\s+/).join('.') : '') + ' right=' + Math.round(r.right));
+        if (over.length > 8) break;
+      }
+    }
+    // 스크롤 컨테이너 자체가 뷰포트를 넘는지
+    var boxes = doc.querySelectorAll('.table-scroll, .compare-wrap, .calc-layout, .calc-form, .calc-result');
+    for (var j = 0; j < boxes.length; j++) {
+      var br = boxes[j].getBoundingClientRect();
+      if (br.width > 0 && br.right > cw + 1) over.push('box:' + boxes[j].className + ' right=' + Math.round(br.right));
+    }
+    return { cw: cw, sw: sw, over: over.length, overList: over };
+  }
+
+  function click(doc, sel) {
+    var el = doc.querySelector(sel);
+    if (el) el.click();
+    return !!el;
+  }
+
+  function setVal(doc, id, v) {
+    var el = doc.getElementById(id);
+    if (!el) return false;
+    el.value = v;
+    el.dispatchEvent(new Event('input', { bubbles: true }));
+    return true;
+  }
+
+  function txt(doc, id) { var el = doc.getElementById(id); return el ? el.textContent : null; }
+
+  async function runCalc() {
+    var ifr = document.getElementById('fCalc');
+    await sleep(1200);
+    var d = ifr.contentDocument;
+    var res = {};
+    res.initial = Object.assign({ amount: txt(d, 'resAmount') }, measure(d));
+    click(d, '#acqExampleBtn'); await sleep(200);
+    res.example = Object.assign({ amount: txt(d, 'resAmount'), holdNote: txt(d, 'holdNote') }, measure(d));
+    click(d, '.area-btn[data-area="over85"]'); await sleep(200);
+    res.over85 = Object.assign({ amount: txt(d, 'resAmount') }, measure(d));
+    click(d, '.homes-btn[data-homes="1"]'); await sleep(100);
+    click(d, '.region-btn[data-region="adj"]'); await sleep(200);
+    res.heavy8 = Object.assign({ amount: txt(d, 'resAmount') }, measure(d));
+    click(d, '.year-btn[data-year="2027"]'); await sleep(100);
+    click(d, '#firstChk'); await sleep(100);
+    click(d, '#youthChk'); await sleep(200);
+    res.y2027youth = Object.assign({ amount: txt(d, 'resAmount') }, measure(d));
+    click(d, '#tabBtnBroker'); await sleep(200);
+    res.brokerEmpty = measure(d);
+    click(d, '#brokerExampleBtn'); await sleep(200);
+    res.brokerExample = Object.assign({ amount: txt(d, 'bResAmount') }, measure(d));
+    click(d, '.ttype-btn[data-type="monthly"]'); await sleep(100);
+    setVal(d, 'deposit', '1000'); setVal(d, 'rent', '30'); await sleep(200);
+    res.brokerMonthly = Object.assign({ amount: txt(d, 'bResAmount'), deal: txt(d, 'bStatDeal') }, measure(d));
+    d.documentElement.scrollTop = 0;
+    ifr.contentWindow.scrollTo(500, 3000); await sleep(100);
+    res.brokerScrolled = measure(d);
+    return res;
+  }
+
+  async function runHome() {
+    var ifr = document.getElementById('fHome');
+    await sleep(1000);
+    var d = ifr.contentDocument;
+    var res = {};
+    res.top = measure(d);
+    var card = d.querySelector('a[href="./tools/acquisition-tax-calculator/index.html"]');
+    if (card) card.scrollIntoView();
+    await sleep(200);
+    res.card = measure(d);
+    return res;
+  }
+
+  (async function () {
+    try {
+      var r1 = await runCalc();
+      var r2 = await runHome();
+      document.getElementById('out').textContent = JSON.stringify({ calc: r1, home: r2 }, null, 1);
+      window.__DONE = true;
+      window.__RESULT = { calc: r1, home: r2 };
+    } catch (e) {
+      document.getElementById('out').textContent = 'ERR ' + e.stack;
+      window.__DONE = true;
+      window.__RESULT = { error: String(e) };
+    }
+  })();
+})();
+</script>
+</body>
+</html>

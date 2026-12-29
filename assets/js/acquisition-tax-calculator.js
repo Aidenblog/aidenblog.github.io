@@ -375,7 +375,7 @@
     if (type === 'monthly') {
       if (!(depositWon > 0 || rentWon > 0)) return out;
       raw100 = depositWon + rentWon * MONTHLY_X100;
-      special70 = raw100 < MONTHLY_SPECIAL_LIMIT;
+      special70 = rentWon > 0 && raw100 < MONTHLY_SPECIAL_LIMIT;
       dealWon = special70 ? (depositWon + rentWon * MONTHLY_X70) : raw100;
     } else {
       if (!(amountWon > 0)) return out;
@@ -655,7 +655,7 @@
       }
       $('holdBody').innerHTML = hh;
       if ($('holdNote')) {
-        $('holdNote').textContent = '현재 취득가액 ' + fmtManLabel(r.priceMan) + '원 · 전용면적 ' + (r.over85 ? '85㎡ 초과' : '85㎡ 이하') + ' 기준, 생애최초 감면은 빼고 비교했습니다(생애최초는 무주택 취득에만 적용). 일시적 2주택은 종전 주택을 2년(둘 다 조정대상지역) 또는 3년 이내 처분하는 조건입니다.';
+        $('holdNote').textContent = '현재 취득가액 ' + fmtManLabel(r.priceMan) + ' · 전용면적 ' + (r.over85 ? '85㎡ 초과' : '85㎡ 이하') + ' 기준, 생애최초 감면은 빼고 비교했습니다(생애최초는 무주택 취득에만 적용). 일시적 2주택은 종전 주택을 2년(둘 다 조정대상지역) 또는 3년 이내 처분하는 조건입니다.';
       }
     }
   }
