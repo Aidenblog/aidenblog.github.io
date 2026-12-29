@@ -62,21 +62,37 @@
 
   function txt(doc, id) { var el = doc.getElementById(id); return el ? el.textContent : null; }
 
+  async function waitReady(doc) {
+    for (var i = 0; i < 60; i++) {
+      var b = doc.getElementById('acqExampleBtn');
+      if (b) { b.click(); }
+      await sleep(150);
+      var p = doc.getElementById('price');
+      if (p && p.value === '50000') return true;
+    }
+    return false;
+  }
+
   async function runCalc() {
     var ifr = document.getElementById('fCalc');
-    await sleep(1200);
+    await new Promise(function (res) { if (ifr.contentDocument && ifr.contentDocument.readyState === 'complete' && ifr.contentDocument.getElementById('price')) res(); else ifr.addEventListener('load', res, { once: true }); });
     var d = ifr.contentDocument;
     var res = {};
     res.initial = Object.assign({ amount: txt(d, 'resAmount') }, measure(d));
-    click(d, '#acqExampleBtn'); await sleep(200);
+    var ready = await waitReady(d);
+    res.ready = ready;
     res.example = Object.assign({ amount: txt(d, 'resAmount'), holdNote: txt(d, 'holdNote') }, measure(d));
     click(d, '.area-btn[data-area="over85"]'); await sleep(200);
     res.over85 = Object.assign({ amount: txt(d, 'resAmount') }, measure(d));
     click(d, '.homes-btn[data-homes="1"]'); await sleep(100);
     click(d, '.region-btn[data-region="adj"]'); await sleep(200);
     res.heavy8 = Object.assign({ amount: txt(d, 'resAmount') }, measure(d));
-    click(d, '.year-btn[data-year="2027"]'); await sleep(100);
-    click(d, '#firstChk'); await sleep(100);
+    click(d, '#tempChk'); await sleep(200);
+    res.temporary = Object.assign({ amount: txt(d, 'resAmount') }, measure(d));
+    click(d, '.homes-btn[data-homes="0"]'); await sleep(100);
+    click(d, '.region-btn[data-region="non"]'); await sleep(100);
+    click(d, '.area-btn[data-area="under85"]'); await sleep(100);
+    click(d, '.year-btn[data-year="2027"]'); await sleep(150);
     click(d, '#youthChk'); await sleep(200);
     res.y2027youth = Object.assign({ amount: txt(d, 'resAmount') }, measure(d));
     click(d, '#tabBtnBroker'); await sleep(200);
@@ -86,7 +102,6 @@
     click(d, '.ttype-btn[data-type="monthly"]'); await sleep(100);
     setVal(d, 'deposit', '1000'); setVal(d, 'rent', '30'); await sleep(200);
     res.brokerMonthly = Object.assign({ amount: txt(d, 'bResAmount'), deal: txt(d, 'bStatDeal') }, measure(d));
-    d.documentElement.scrollTop = 0;
     ifr.contentWindow.scrollTo(500, 3000); await sleep(100);
     res.brokerScrolled = measure(d);
     return res;
