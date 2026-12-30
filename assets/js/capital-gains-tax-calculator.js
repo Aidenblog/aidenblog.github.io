@@ -355,7 +355,7 @@
       sbHold: sbHold, sbReside: sbReside, sbMet: sbMet,
       exempt: exempt, highPrice: highPrice,
       ratioNum: ratioNum, ratioDen: ratioDen,
-      ratioPct: highPrice ? pct2HalfUp(ratioNum * 100, ratioDen) : (exempt ? 0 : 100),
+      ratioPct: highPrice ? pct2HalfUp(ratioNum, ratioDen) : (exempt ? 0 : 100),
       taxableGain: taxableGain,
       ltcTable: ltcTable, ltcHoldRate: ltcHoldRate, ltcResideRate: ltcResideRate, ltcRate: ltcRate, ltcAmt: ltcAmt,
       income: income, baseDed: baseDed, longResidence: longResidence, useBasic: useBasic,
