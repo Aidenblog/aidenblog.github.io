@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8XCD9KYJYY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-8XCD9KYJYY');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026~2027 주택 재산세 &amp; 종합부동산세 계산기 — 1세대 1주택 공정시장가액비율 43~45%·특례세율 0.05~0.35%·종부세 공제 12억·2027년 14억·농특세 20% | Aidenblog 생활금융</title>
+<meta name="description" content="공시가격과 주택 유형(1세대 1주택·부부 공동명의·2주택·3주택 이상), 적용 연도(2026 확정 / 2027 개정), 고령자 연령·보유·거주기간을 넣으면 2026~2027년 주택 보유세를 계산합니다. 재산세(1세대 1주택 공정시장가액비율 43%/44%/45%, 일반 60%, 표준세율 0.1~0.4%·공시 9억 원 이하 특례세율 0.05~0.35%, 도시지역분 0.14%, 지방교육세 20%, 7월·9월 분할, 20만 원 이하 일괄), 종합부동산세(2026년 1세대 1주택 12억·그 외 9억 공제·공정시장가액비율 60%·재산세 중복분 공제·고령·장기보유 세액공제 최대 80%, 2027년 법률 제22153호 거주 14억·비거주 12억·공정시장가액비율 하한 70%·세율표 개편·거주기간 공제·800만 원 한도), 농어촌특별세 20%까지 총 보유세와 실효 세율, 공시가격 구간별·단독 vs 부부 공동명의 비교표를 보여줍니다.">
+<meta name="keywords" content="재산세 계산기, 종합부동산세 계산기, 종부세 계산기, 보유세 계산기, 2026 재산세, 2027 재산세, 2026 종부세, 2027 종부세, 주택 재산세, 재산세 공정시장가액비율, 1세대 1주택 공정시장가액비율 43% 44% 45%, 1세대 1주택 특례세율, 재산세 특례세율 0.05% 0.35%, 공시가격 9억, 재산세 표준세율 0.1% 0.4%, 도시지역분 0.14%, 지방교육세 20%, 재산세 7월 9월, 재산세 20만원 이하, 재산세 과세표준상한, 종합부동산세 12억, 종부세 1세대 1주택 12억, 2027 종부세 14억, 거주 14억 비거주 12억, 종부세 공정시장가액비율 60%, 70%, 종부세 세율표, 2주택 이하 0.5% 2.7%, 3주택 이상 5.0%, 2027년 2주택 이하 1.3% 1.5% 2.0% 2.7% 3.5%, 고령자 세액공제 20% 30% 40%, 장기보유 세액공제 20% 40% 50%, 거주기간별 세액공제, 세액공제 800만원 한도, 재산세 중복분 공제, 재산세 표준세율 0.4%, 농어촌특별세 20%, 부부 공동명의 종부세, 공동명의 1주택 특례, 공동명의 9억, 세부담상한 150%, 종부세 분납 250만원, 납부유예, 종합부동산세법 법률 제22153호, 지방세법 제111조의2, 지방세법 시행령 제109조, 종합부동산세법 제7조 제8조 제9조 제10조의2, 2026.12.22 공포">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0e2a44">
+<link rel="canonical" href="https://aidenblog.github.io/tools/property-tax-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aidenblog 생활금융">
+<meta property="og:title" content="2026~2027 주택 재산세 &amp; 종합부동산세 계산기 — 1세대 1주택 공정시장가액비율 43~45%·특례세율 0.05~0.35%·종부세 공제 12억·2027년 14억·농특세 20%">
+<meta property="og:description" content="공시가격과 주택 유형(1세대 1주택·부부 공동명의·2주택·3주택 이상), 적용 연도(2026/2027), 연령·보유·거주기간을 넣고 재산세·종합부동산세·농어촌특별세·7월/9월 납부액·실효 세율과 공시가격별·공동명의 비교표를 1분 만에 확인하세요.">
+<meta property="og:url" content="https://aidenblog.github.io/tools/property-tax-calculator/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261221e">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026~2027 주택 재산세 & 종합부동산세 계산기",
+  "url": "https://aidenblog.github.io/tools/property-tax-calculator/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "지방세법 제110조·제111조·제111조의2·제112조·제115조·제151조와 같은 법 시행령 제109조(주택 공정시장가액비율 60%, 2026년 1세대 1주택 43%/44%/45%, 특례세율 0.05~0.35%, 도시지역분 0.14%, 지방교육세 20%, 7월·9월 1/2·20만 원 이하 일괄), 종합부동산세법 제8조·제9조(2026년 1세대 1주택 12억·그 외 9억 공제, 공정시장가액비율 60%, 2026년 세율표, 재산세 중복분 공제, 고령·장기보유 세액공제 최대 80%), 제10조의2(공동명의 1주택 특례)와 법률 제22153호(2027.1.1. 시행 — 1세대 1주택 거주 14억·비거주 12억, 공정시장가액비율 하한 70%, 2027년 2주택 이하 세율표 0.5~3.5%, 2028년 단일 세율표, 거주기간별 공제와 800만 원 한도), 농어촌특별세법 제5조 제1항 제8호(종부세액의 20%) 기준으로 주택 보유세를 계산하는 무료 웹 계산기. 재산세·종합부동산세·농어촌특별세와 실효 세율, 7월·9월 납부액, 공시가격 구간별 비교표, 단독명의 vs 부부 공동명의 비교표를 제공합니다.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "재산세는 어떻게 계산하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "공시가격(시가표준액) × 공정시장가액비율 = 과세표준을 구하고, 과세표준에 누진세율(표준세율 0.1~0.4%, 공시가격 9억 원 이하 1세대 1주택은 0.05~0.35% 특례세율)을 곱해 재산세 본세를 계산합니다(지방세법 제110조·제111조·제111조의2). 여기에 도시지역분(과세표준 × 0.14%)과 지방교육세(본세 × 20%, 도시지역분 제외)를 더합니다. 예를 들어 2026년 공시가격 5억 원 1세대 1주택(도시지역)은 과세표준 2억 2,000만 원(44%) × 특례세율 = 본세 26만 원, 도시지역분 30만 8,000원, 지방교육세 5만 2,000원으로 합계 62만 원입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2026년 1세대 1주택 재산세 특례는 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "두 가지가 함께 적용됩니다. 첫째, 공정시장가액비율을 일반 60% 대신 공시가격 3억 원 이하 43%, 3억 초과 6억 원 이하 44%, 6억 원 초과 45%로 낮춥니다(지방세법 시행령 제109조 제1항 제2호, 2026년도에 납세의무가 성립하는 재산세). 둘째, 공시가격 9억 원 이하이면 표준세율보다 구간별 0.05%p 낮은 특례세율(0.05%·0.1%·0.2%·0.35%)을 적용합니다(지방세법 제111조의2). 9억 원을 넘는 1주택은 특례세율은 받지 못하지만 낮은 공정시장가액비율 45%는 그대로 적용됩니다. 예를 들어 2026년 공시가격 9억 원 1주택은 151만 2,000원, 9억 원을 1만 원 넘기면 10억 원 기준 203만 4,000원으로 오릅니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년에도 1세대 1주택 재산세 특례가 이어지나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2026-12-31 기준 확정되지 않았습니다. 특례세율(지방세법 제111조의2)은 법률 제17769호 부칙에 따라 2026년 12월 28일까지 성립한 납세의무에만 유효해 2027년 6월 1일 과세기준일분부터는 근거가 없어집니다. 2029년 12월 31일까지 3년 연장하는 지방세법 개정안(의안 2224180)이 12월 21일 행정안전위원회를 통과했지만 12월 29일 본회의에서는 다른 일몰법안과 함께 필리버스터로 처리되지 못했습니다. 공정시장가액비율 43~45%도 2026년도분만 정해져 있어 2027년 시행령 개정이 필요합니다. 이 계산기의 2027년 토글은 '연장 가정'(2026년과 동일)과 '현행법 그대로'(60%·표준세율)를 나눠 계산합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "종합부동산세는 누가 내나요? 12억 원·14억 원 기준은 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "매년 6월 1일 과세기준일 현재 주택분 재산세 납세의무자 중 공시가격 합산액이 기준을 넘으면 냅니다. 2026년은 1세대 1주택자 기본공제 12억 원, 그 외 9억 원이고(종합부동산세법 제8조), 2027년 1월 1일 시행 법률 제22153호부터는 1세대 1주택자는 공시가격 합산 14억 원 초과가 납세의무 기준이며 기본공제는 거주 14억 원·비거주 12억 원, 그 외는 9억 원 초과·기본공제 4억 원 + 5억 원 × 거주주택 가액 비율입니다. 예를 들어 2026년 공시가격 15억 원 1세대 1주택은 과세표준 (15억 − 12억) × 60% = 1억 8,000만 원으로 계산합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "1세대 1주택 종부세 세액공제는 얼마나 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2026년은 과세기준일 만 60세 이상이면 연령별로 20%(60~64세)·30%(65~69세)·40%(70세 이상), 보유기간 5년 이상이면 20%(5~9년)·40%(10~14년)·50%(15년 이상)를 더해 합계 80%까지 공제합니다(종합부동산세법 제9조 제6항·제8항, 금액 한도 없음). 2027년부터는 보유기간 대신 거주기간별(5년 20%·10년 40%·15년 50%) 공제로 바뀌고 2027년 한시로 보유기간별 공제(5년 10%·10년 20%·15년 25%) 중 큰 값을 적용하며, 연령 공제는 그대로입니다. 다만 공제액 한도가 2027년 800만 원(2028년부터 600만 원)으로 새로 생깁니다. 예를 들어 2026년 공시가격 30억 원·72세·15년 보유는 재산세 중복분을 뺀 645만 6,000원의 80%인 516만 4,800원을 공제받아 종부세 129만 1,200원 + 농어촌특별세 25만 8,240원을 냅니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년 종합부동산세는 어떻게 달라지나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2026년 12월 22일 공포된 종합부동산세법 개정(법률 제22153호, 2027년 1월 1일 시행)은 2027년 6월 1일 과세기준일분부터 적용됩니다. 거주 1세대 1주택 기본공제 14억 원(비거주 12억 원), 공정시장가액비율 하한 60% → 70%(실제 비율은 시행령, 70% 가정), 2027년 2주택 이하 세율표는 과세표준 6억 초과 12억 원 이하 1.0% → 1.3%, 12억 초과 25억 원 이하 1.3% → 1.5% 등으로 오르고 3주택 이상은 2028년 이후 단일 세율표(12억 초과 2.0~5.0%)를 먼저 적용합니다. 세액공제는 거주기간 중심으로 바뀌고 금액 한도 800만 원이 생기며, 부부 공동명의 1주택은 세무서장이 '부부 각각 합산'과 '1인 납세의무자 특례' 중 적은 금액으로 결정합니다. 세율·공제의 구체적 거주 판정은 시행령이 아직 없습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "부부 공동명의가 단독명의보다 유리한가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "공시가격과 세액공제율에 따라 다릅니다. 2026년 부부 공동명의 1주택은 9월 16~30일 신청하면 1인 납세의무자로 12억 원 공제 + 1세대 1주택 세액공제를 받고(특례), 신청하지 않으면 부부가 각각 납세의무자로 9억 원씩(합계 18억 원) 공제받고 세액공제는 받지 못합니다. 공시가격 15억 원·세액공제 0%라면 각각 납부가 267만 3,000원으로 특례(336만 4,200원)·단독(412만 200원)보다 유리하지만, 30억 원·70세·15년 보유(공제율 80%)라면 특례가 840만 7,440원으로 각각(991만 800원)보다 유리합니다. 재산세는 지분 1/2씩 따로 과세되어 세율 구간이 낮아지는 효과가 있습니다. 2027년은 세무서장이 유리한 금액으로 결정합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "재산세 중복분 공제는 어떻게 계산하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "재산세는 공시가격 전체에, 종합부동산세는 기본공제를 넘는 부분에 매겨 겹치는 부분의 재산세를 종부세에서 빼 줍니다(종합부동산세법 제9조 제3항, 시행령 제4조의3). 공제액 = 재산세 본세 × (종부세 과세표준 × 재산세 공정시장가액비율 × 0.4%) ÷ (공시가격 합산액 × 재산세 공정시장가액비율에 표준세율을 적용한 재산세). 분자의 0.4%는 재산세 최고세율이고, 재산세 도시지역분과 지방교육세는 공제 대상이 아닙니다. 예를 들어 2026년 공시가격 30억 원 1세대 1주택은 과세표준 10억 8,000만 원 × 45% × 0.4% = 194만 4,000원을 산출세액 840만 원에서 뺍니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "종합부동산세 세부담상한 150%는 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "해당 연도에 낼 주택분 재산세 상당액과 종합부동산세 상당액의 합계가 직전 연도에 그 주택에 부과된 총세액상당액의 150%를 넘으면 그 초과분은 없는 것으로 보는 제도입니다(종합부동산세법 제10조). 2026년 세제개편 정부안에서 200%로 올리는 방안이 논의됐지만 최종안에서 철회돼 150%가 유지됩니다. 직전 연도 세액을 알아야 판단할 수 있어 이 계산기는 반영하지 않았으므로, 직전 연도보다 보유세가 급등한 경우 실제 고지액이 계산 결과보다 낮을 수 있습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "재산세 20만 원 이하 7월 일괄 기준은 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "주택분 재산세는 원칙적으로 7월 16~31일과 9월 16~30일에 절반씩 냅니다(지방세법 제115조). 다만 해당 연도 주택분 재산세액이 20만 원 이하이면 지방자치단체 조례에 따라 7월에 한꺼번에 부과·징수할 수 있습니다. 이때 20만 원과 비교하는 금액은 고지서 총액이 아니라 재산세 본세와 도시지역분을 더한 금액(지방교육세 제외)입니다. 예를 들어 2026년 공시가격 2억 원 1세대 1주택(도시지역)은 본세 5만 6,000원 + 도시지역분 12만 400원 = 17만 6,400원으로 20만 원 이하라 7월 일괄 대상이고, 공시가격 2억 2,400만 원(20만 1,168원)부터는 7월·9월로 나뉩니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Aidenblog 생활금융 홈">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Aidenblog 생활금융<small>환급금·절세·숨은돈 도구함</small></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../../index.html">홈</a>
+      <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+      <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+      <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+      <a href="../../guides/kpass/index.html">교통비 환급</a>
+      <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+      <a href="../../guides/wolse-tax-credit/index.html">월세 공제</a>
+      <a href="../../guides/pension-irp-tax-credit/index.html">연금·IRP</a>
+      <a href="../salary-calculator/index.html">실수령액 계산기</a>
+      <a href="../yearend-settlement-calculator/index.html">연말정산 계산기</a>
+      <a class="nav-cta" href="./index.html" aria-current="page">재산세 계산기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="tool-hero">
+    <div class="wrap">
+      <p class="breadcrumb" style="padding-top:0"><a href="../../index.html">홈</a><span>›</span>도구<span>›</span>주택 재산세·종부세 계산기</p>
+      <h1>2026~2027 주택 재산세 &amp; 종합부동산세 계산기</h1>
+      <p><strong>공시가격</strong>과 <strong>주택 유형</strong>(1세대 1주택 · 부부 공동명의 · 2주택 · 3주택 이상), <strong>적용 연도</strong>(2026 확정 · 2027 개정), <strong>고령자 연령·보유·거주기간</strong>을 넣으면 <strong>재산세</strong>(공정시장가액비율 43~45%·특례세율 0.05~0.35%·도시지역분 0.14%·지방교육세 20%·7월/9월 분할), <strong>종합부동산세</strong>(1세대 1주택 12억 원·2027년 거주 14억 원 공제, 재산세 중복분 공제, 고령·장기보유 세액공제 최대 80%, 2027년 800만 원 한도), <strong>농어촌특별세 20%</strong>를 반영한 총 보유세와 실효 세율을 계산합니다. 입력한 값은 서버로 전송되지 않고 이 브라우저에서만 계산됩니다.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="calc-layout">
+      <form class="calc-form" id="calcForm" novalidate>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+          <button type="button" class="link-btn" id="exampleBtn">예시값으로 채워보기</button>
+          <span style="color:#cbd5e1">·</span>
+          <button type="button" class="link-btn" id="resetBtn">입력 초기화</button>
+        </div>
+
+        <fieldset class="fieldset">
+          <legend>1. 공시가격 (시가표준액)</legend>
+          <p class="fs-note">재산세는 <strong>6월 1일 과세기준일</strong> 현재 공시가격(시가표준액)에 매깁니다. 여러 채를 가졌다면 종합부동산세는 <strong>공시가격 합산액</strong>, 재산세는 주택별 공시가격을 넣으세요.</p>
+          <div class="field-grid">
+            <div class="field full">
+              <label for="price">공시가격 (시가표준액)</label>
+              <div class="input-wrap">
+                <input type="number" id="price" name="price" inputmode="numeric" min="0" step="100" placeholder="예: 150000">
+                <span class="unit">만원</span>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn" data-target="price" data-val="30000">3억</button>
+                <button type="button" class="preset-btn" data-target="price" data-val="60000">6억</button>
+                <button type="button" class="preset-btn" data-target="price" data-val="90000">9억</button>
+                <button type="button" class="preset-btn" data-target="price" data-val="120000">12억</button>
+                <button type="button" class="preset-btn" data-target="price" data-val="150000">15억</button>
+                <button type="button" class="preset-btn" data-target="price" data-val="200000">20억</button>
+                <button type="button" class="preset-btn" data-target="price" data-val="300000">30억</button>
+              </div>
+              <span class="hint">부동산공시가격알리미·위택스에서 확인하는 2026년 공시가격(2027년은 2027년 공시가격으로 바꿔 넣으세요). 시가표준액 3억·6억 원(공정시장가액비율 43/44/45%)과 9억 원(1세대 1주택 특례세율 종료), 12억 원(2026년 종부세 1세대 1주택)·14억 원(2027년 거주) 경계에서 세금이 크게 달라집니다.</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>2. 적용 연도 · 주택 유형(명의)</legend>
+          <p class="fs-note"><strong>2026년</strong>은 2026.6.1. 과세기준일 성립분으로 확정된 지방세법·종합부동산세법(법률 제21224호)을, <strong>2027년</strong>은 종합부동산세법 개정(법률 제22153호, 2026.12.22. 공포·2027.1.1. 시행)을 반영합니다. 재산세의 2027년 특례는 아직 확정되지 않아 아래 4번에서 가정을 고릅니다.</p>
+          <div class="field-grid">
+            <div class="field full">
+              <span class="field-label">적용 연도</span>
+              <div class="mode-toggle wrap" role="group" aria-label="적용 연도">
+                <button type="button" class="mode-btn year-btn active" data-year="2026" aria-pressed="true">2026년 (확정 법령)</button>
+                <button type="button" class="mode-btn year-btn" data-year="2027" aria-pressed="false">2027년 (개정 반영)</button>
+              </div>
+              <span class="hint">2027년 종부세: 공정시장가액비율 하한 70%(시행령 미제정 → 70% 가정), 1세대 1주택 거주 14억·비거주 12억 공제, 2027년 2주택 이하 세율표(0.5~3.5%), 3주택 이상은 2028년 단일 세율표(0.5~5.0%), 세액공제 800만 원 한도.</span>
+            </div>
+            <div class="field full">
+              <span class="field-label">주택 수 · 유형 (명의)</span>
+              <div class="mode-toggle wrap" role="group" aria-label="주택 수·유형">
+                <button type="button" class="mode-btn owner-btn active" data-owner="one" aria-pressed="true">1세대 1주택 (단독명의)</button>
+                <button type="button" class="mode-btn owner-btn" data-owner="joint" aria-pressed="false">부부 공동명의 1주택</button>
+                <button type="button" class="mode-btn owner-btn" data-owner="two" aria-pressed="false">2주택 (다주택)</button>
+                <button type="button" class="mode-btn owner-btn" data-owner="three" aria-pressed="false">3주택 이상</button>
+              </div>
+              <span class="hint">부부 공동명의는 지분 1/2씩 균등 소유로 가정합니다. 2주택·3주택 이상은 공시가격 <strong>합산액</strong>을 넣으세요(2026년 기본공제 9억 원, 2027년 4억 원 + 5억 원 × 거주주택 가액 비율 → 거주주택 없음 4억 원 가정).</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset only-onehh">
+          <legend>3. 고령자 연령 · 보유·거주기간 (1세대 1주택 세액공제)</legend>
+          <p class="fs-note"><strong>2026년</strong>: 연령별(60/65/70세 20/30/40%) + <strong>보유기간별</strong>(5/10/15년 20/40/50%) 합계 <strong>80% 한도</strong>(금액 한도 없음). <strong>2027년</strong>: 연령별 + <strong>거주기간별</strong>(20/40/50%) 또는 2027년 한시 <strong>보유기간별</strong>(10/20/25%) 중 큰 값, 공제율 80% 한도 + <strong>금액 한도 800만 원</strong>.</p>
+          <div class="field-grid">
+            <div class="field full">
+              <span class="field-label">과세기준일 현재 만 나이</span>
+              <div class="mode-toggle wrap" role="group" aria-label="연령">
+                <button type="button" class="mode-btn age-btn active" data-age="none" aria-pressed="true">60세 미만 (0%)</button>
+                <button type="button" class="mode-btn age-btn" data-age="60" aria-pressed="false">60~64세 (20%)</button>
+                <button type="button" class="mode-btn age-btn" data-age="65" aria-pressed="false">65~69세 (30%)</button>
+                <button type="button" class="mode-btn age-btn" data-age="70" aria-pressed="false">70세 이상 (40%)</button>
+              </div>
+            </div>
+            <div class="field full">
+              <span class="field-label">보유기간 (2026년 20/40/50% · 2027년 한시 10/20/25%)</span>
+              <div class="mode-toggle wrap" role="group" aria-label="보유기간">
+                <button type="button" class="mode-btn hold-btn active" data-hold="none" aria-pressed="true">5년 미만 (0%)</button>
+                <button type="button" class="mode-btn hold-btn" data-hold="5" aria-pressed="false">5~9년</button>
+                <button type="button" class="mode-btn hold-btn" data-hold="10" aria-pressed="false">10~14년</button>
+                <button type="button" class="mode-btn hold-btn" data-hold="15" aria-pressed="false">15년 이상</button>
+              </div>
+            </div>
+            <div class="field full only-2027">
+              <span class="field-label">과세기준일 현재 거주 여부 (2027년부터 공제·기본공제에 반영)</span>
+              <div class="mode-toggle wrap" role="group" aria-label="거주 여부">
+                <button type="button" class="mode-btn reside-btn active" data-reside="1" aria-pressed="true">거주 (기본공제 14억·세액공제 가능)</button>
+                <button type="button" class="mode-btn reside-btn" data-reside="0" aria-pressed="false">비거주 (기본공제 12억)</button>
+              </div>
+              <span class="hint">2027년부터 1세대 1주택 기본공제는 거주 14억 원·비거주 12억 원으로 나뉩니다(납세의무 기준은 거주와 무관하게 14억 원 초과). 취학·질병·근무로 잠시 비운 기간을 최대 4년까지 거주로 보는 시행령은 아직 없습니다.</span>
+            </div>
+            <div class="field full only-2027">
+              <span class="field-label">거주기간 (2027년 거주기간별 공제 20/40/50%)</span>
+              <div class="mode-toggle wrap" role="group" aria-label="거주기간">
+                <button type="button" class="mode-btn resy-btn active" data-resy="none" aria-pressed="true">5년 미만 (0%)</button>
+                <button type="button" class="mode-btn resy-btn" data-resy="5" aria-pressed="false">5~9년 (20%)</button>
+                <button type="button" class="mode-btn resy-btn" data-resy="10" aria-pressed="false">10~14년 (40%)</button>
+                <button type="button" class="mode-btn resy-btn" data-resy="15" aria-pressed="false">15년 이상 (50%)</button>
+              </div>
+              <span class="hint">2027년에는 거주기간 공제율과 보유기간 공제율(10/20/25%) 중 큰 값을 적용합니다(법률 제22153호 제9조 제9항). 예: 15년 보유·5년 거주 → 거주 20%보다 보유 25%가 커서 25% 적용.</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset only-2027-onehh">
+          <legend>4. 2027년 재산세 가정</legend>
+          <p class="fs-note">2027년 1세대 1주택 재산세 특례세율(지방세법 제111조의2)은 <strong>2026.12.28.까지 성립한 납세의무</strong>에만 유효해 일몰이 예정돼 있고, 3년 연장안(의안 2224180)은 2026-12-31 기준 국회 본회의에서 처리되지 않았습니다(필리버스터). 공정시장가액비율 43~45%도 2026년도분만 정해져 있어 2027년 시행령 개정이 필요합니다.</p>
+          <div class="field full">
+            <div class="mode-toggle wrap" role="group" aria-label="2027년 재산세 가정">
+              <button type="button" class="mode-btn p2027-btn active" data-p2027="ext" aria-pressed="true">연장 가정 (2026년과 동일: 43~45%·특례세율)</button>
+              <button type="button" class="mode-btn p2027-btn" data-p2027="lapse" aria-pressed="false">현행법 그대로 (60%·표준세율)</button>
+            </div>
+            <span class="hint">실제 2027년 고지서는 2027년 상반기 시행령과 국회 처리 결과에 따라 달라집니다. 두 가정의 차이는 아래 "2027년 재산세" 표에서도 확인할 수 있습니다.</span>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>5. 재산세 도시지역분</legend>
+          <div class="field full">
+            <div class="mode-toggle wrap" role="group" aria-label="도시지역분 적용">
+              <button type="button" class="mode-btn urban-btn active" data-urban="1" aria-pressed="true">도시지역분 적용 (과세표준 × 0.14%)</button>
+              <button type="button" class="mode-btn urban-btn" data-urban="0" aria-pressed="false">미적용 (도시지역 외)</button>
+            </div>
+            <span class="hint">도시지역(대부분의 아파트·주택가) 안의 주택에는 과세표준의 0.14%(조례로 0.23%까지)가 재산세 도시지역분으로 더해집니다(지방세법 제112조). 지방교육세(본세의 20%)와 달리 도시지역분에는 지방교육세가 붙지 않습니다.</span>
+          </div>
+        </fieldset>
+      </form>
+
+      <section class="calc-result" aria-label="주택 보유세 계산 결과">
+        <div class="result-main" aria-live="polite">
+          <div class="label" id="resLabel">예상 총 보유세 (재산세 + 종합부동산세 + 농어촌특별세)</div>
+          <div class="amount" id="resAmount">—</div>
+          <span class="res-badge cap" id="resBadge" style="display:none"></span>
+          <span class="res-badge mid" id="resBadge2" style="display:none"></span>
+          <div class="sub" id="resSub" style="margin-top:6px">공시가격을 입력하면 2026~2027년 재산세·종합부동산세·농어촌특별세와 실효 세율을 바로 계산합니다.</div>
+          <div class="result-refund" id="resBox" style="display:none"></div>
+        </div>
+
+        <div class="result-stats">
+          <div class="stat"><div class="k">재산세 합계 (본세+도시지역분+지방교육세)</div><div class="v" id="statPropTotal">—</div></div>
+          <div class="stat"><div class="k">재산세 본세</div><div class="v" id="statPropMain">—</div></div>
+          <div class="stat"><div class="k">도시지역분 (과세표준 × 0.14%)</div><div class="v" id="statPropUrban">—</div></div>
+          <div class="stat"><div class="k">지방교육세 (본세 × 20%)</div><div class="v" id="statPropEdu">—</div></div>
+          <div class="stat"><div class="k">7월 납부액 (7.16~31)</div><div class="v" id="statPropM7">—</div></div>
+          <div class="stat"><div class="k">9월 납부액 (9.16~30)</div><div class="v" id="statPropM9">—</div></div>
+          <div class="stat"><div class="k">종부세 과세표준</div><div class="v" id="statJbTaxable">—</div></div>
+          <div class="stat"><div class="k">종부세 산출세액</div><div class="v" id="statJbGross">—</div></div>
+          <div class="stat"><div class="k">재산세 중복분 공제</div><div class="v" id="statJbPropCredit">—</div></div>
+          <div class="stat"><div class="k">1세대 1주택 세액공제</div><div class="v" id="statJbCredit">—</div></div>
+          <div class="stat"><div class="k">종합부동산세 (결정세액)</div><div class="v" id="statJbTax">—</div></div>
+          <div class="stat"><div class="k">농어촌특별세 (종부세 × 20%)</div><div class="v" id="statJbFarm">—</div></div>
+          <div class="stat"><div class="k">종부세 + 농특세 합계</div><div class="v" id="statJbTotal">—</div></div>
+          <div class="stat"><div class="k">실효세율 (총 보유세 ÷ 공시가격)</div><div class="v" id="statEff">—</div></div>
+        </div>
+
+        <div class="warnings" id="warnings" aria-live="polite"></div>
+
+        <div class="breakdown">
+          <h3>계산 상세 내역 — 재산세</h3>
+          <table>
+            <tbody id="propBody"></tbody>
+          </table>
+        </div>
+
+        <div class="breakdown">
+          <h3>계산 상세 내역 — 종합부동산세 · 농어촌특별세</h3>
+          <table>
+            <tbody id="jbBody"></tbody>
+          </table>
+        </div>
+
+        <div class="breakdown">
+          <h3>공시가격 구간별 비교표 — 현재 조건 그대로</h3>
+          <div class="compare-wrap">
+            <table class="compare-table leave-table">
+              <thead>
+                <tr><th>공시가격</th><th>재산세<br>(원)</th><th>종부세+농특세<br>(원)</th><th class="save">총 보유세<br>(원)</th><th>실효<br>세율</th></tr>
+              </thead>
+              <tbody id="priceBody"></tbody>
+            </table>
+          </div>
+          <p class="compare-note" id="priceNote"></p>
+        </div>
+
+        <div class="breakdown">
+          <h3>1주택 단독명의 vs 부부 공동명의 비교표 — 현재 공시가격</h3>
+          <div class="compare-wrap">
+            <table class="compare-table leave-table">
+              <thead>
+                <tr><th>구분</th><th>종부세 기본공제</th><th>재산세<br>(원)</th><th>종부세+농특세<br>(원)</th><th class="save">총 보유세<br>(원)</th><th>단독 대비</th></tr>
+              </thead>
+              <tbody id="jointBody"></tbody>
+            </table>
+          </div>
+          <p class="compare-note" id="jointNote"></p>
+        </div>
+
+        <div class="calc-notes">
+          <strong>이 계산기의 가정 (2026년 12월 31일 기준)</strong>
+          <ul>
+            <li><strong>재산세 과세표준(지방세법 제110조, 시행령 제109조)</strong> — 공시가격(시가표준액) × 공정시장가액비율. 주택은 일반 60%, 2026년도에 납세의무가 성립하는 재산세의 1세대 1주택(시가표준액 9억 원 초과 포함)은 시가표준액 3억 원 이하 43% / 3억 초과 6억 원 이하 44% / 6억 원 초과 45%입니다(2026.5.29. 개정). 2027년은 시행령 개정 전이어서 "연장 가정" 또는 "현행법 그대로(60%)"를 선택하게 했습니다.</li>
+            <li><strong>재산세 세율(지방세법 제111조·제111조의2)</strong> — 표준세율은 과세표준 6천만 원 이하 0.1%, 1억 5천만 원 이하 6만 원 + 0.15%, 3억 원 이하 19만 5천 원 + 0.25%, 3억 원 초과 57만 원 + 0.4%입니다. 시가표준액 9억 원 이하 1세대 1주택은 구간별 0.05%p 낮은 특례세율(0.05%·3만 원+0.1%·12만 원+0.2%·42만 원+0.35%)을 적용합니다. 특례세율은 법률 제17769호 부칙에 따라 2026.12.28.까지 성립한 납세의무에만 유효합니다.</li>
+            <li><strong>도시지역분·지방교육세</strong> — 도시지역분은 과세표준 × 0.14%(지방세법 제112조, 조례로 0.23%까지). 지방교육세는 재산세 본세 × 20%(같은 법 제151조 제1항 제6호, 도시지역분 제외). 지역자원시설세(소방분)는 건축물 부분 시가표준액이 필요해 반영하지 않았습니다.</li>
+            <li><strong>재산세 납부(지방세법 제115조)</strong> — 주택분 재산세는 7월 16~31일과 9월 16~30일에 1/2씩 냅니다. 주택분 재산세액(본세 + 도시지역분, 지방교육세 제외)이 20만 원 이하이면 조례에 따라 7월에 일괄 부과될 수 있어 7월 납부액에 전액을 표시했습니다.</li>
+            <li><strong>종합부동산세 2026년(법률 제21224호)</strong> — 과세표준 = (공시가격 합산 − 기본공제 1세대 1주택 12억 원·그 외 9억 원) × 공정시장가액비율 60%. 세율은 2주택 이하 0.5~2.7%, 3주택 이상 0.5~5.0%(과세표준 12억 원 초과분부터 2.0~5.0%). 1세대 1주택 세액공제는 연령 20/30/40% + 보유 20/40/50%, 합계 80% 한도(금액 한도 없음).</li>
+            <li><strong>종합부동산세 2027년(법률 제22153호, 2026.12.22. 공포·2027.1.1. 시행)</strong> — 납세의무 기준은 1세대 1주택자 14억 원·그 외 9억 원 초과. 기본공제는 1세대 1주택 거주 14억·비거주 12억, 공동명의 각각 거주 9억·비거주 6억, 그 외 개인 4억 원 + 5억 원 × (거주주택 가액 ÷ 주택 가액 합계 → 거주주택 없음 4억 원 가정). 공정시장가액비율은 법정 하한 70%를 가정했습니다(시행령 미제정). 세율은 2027년 2주택 이하 0.5~3.5%, 3주택 이상은 2028년 이후 단일 세율표 0.5~5.0%입니다. 세액공제는 연령 20/30/40% + 거주기간 20/40/50% 또는 2027년 한시 보유기간 10/20/25% 중 큰 값으로 공제율 합계 80% 한도, <strong>금액 한도 800만 원</strong>(2028년부터 600만 원)이 적용됩니다.</li>
+            <li><strong>재산세 중복분 공제(제9조 제3항, 시행령 제4조의3)</strong> — 재산세 본세 × (종부세 과세표준 × 재산세 공정시장가액비율 × 0.4%) ÷ (공시가격 합산액 × 재산세 공정시장가액비율에 표준세율을 적용한 재산세 상당액). 도시지역분과 지방교육세는 공제하지 않습니다.</li>
+            <li><strong>부부 공동명의</strong> — 지분 1/2씩 균등 소유로 가정하고 재산세는 지분별 과세(각 1/2)로 계산했습니다. 2026년 특례(12억 원 공제 + 세액공제)는 9.16~9.30 신청, 미신청 시 부부 각각 9억 원 공제·세액공제 없음. 2027년은 관할 세무서장이 "부부 각각 합산"과 "1인 납세의무자 특례" 중 적은 금액으로 결정합니다.</li>
+            <li><strong>농어촌특별세</strong> — 종합부동산세액(세액공제 후 결정세액) × 20%(농어촌특별세법 제5조 제1항 제8호).</li>
+            <li><strong>절사</strong> — 각 단계에서 원 미만을 버렸습니다. 실효세율은 총 보유세 ÷ 공시가격을 소수 둘째 자리로 반올림했습니다.</li>
+            <li><strong>미반영</strong> — 종합부동산세 세부담상한 150%(제10조, 직전 연도 보유세 필요), 재산세 과세표준상한(지방세법 제110조 제3항)과 세부담상한, 지방자치단체 조례에 따른 도시지역분·세율 조정, 지역자원시설세(소방분), 1세대 1주택 특례(일시적 2주택·상속주택·지방 저가주택·인구감소지역 주택 등), 합산배제 임대주택, 법인 세율, 신탁주택, 토지분 종부세, 감면·납부유예·분납·가산세, 2028년 이후 개편은 반영하지 않았습니다.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <aside class="ad-slot" aria-label="광고 영역">광고·제휴 링크 영역 (추후 애드센스 배치 예정)</aside>
+
+    <section class="section content-note">
+      <div class="section-head">
+        <h2>2026~2027 주택 보유세(재산세·종합부동산세), 한 번에 정리</h2>
+        <p>재산세 공정시장가액비율 43~45%·특례세율 0.05~0.35% · 도시지역분 0.14% · 지방교육세 20% · 종부세 공제 12억(2027년 거주 14억) · 공정시장가액비율 60%(2027년 70%) · 세액공제 최대 80%(2027년 800만 원 한도) · 농어촌특별세 20%</p>
+      </div>
+      <div class="article-body">
+        <p>집을 가진 사람이 매년 내는 <strong>보유세</strong>는 크게 세 가지다. 지방자치단체에 내는 <strong>재산세</strong>(본세 + 도시지역분 + 지방교육세), 국세인 <strong>종합부동산세</strong>, 그리고 종부세에 붙는 <strong>농어촌특별세</strong>다. 모든 기준은 매년 <strong>6월 1일 과세기준일</strong> 현재 소유자와 그날의 공시가격으로 정해지고, 재산세는 7월과 9월에, 종합부동산세는 12월 1~15일에 낸다. 이 계산기는 2026년 12월 31일 기준으로 확인한 지방세법·종합부동산세법(2026년 법률 제21224호, 2027년 1월 1일 시행 법률 제22153호)과 각 시행령을 바탕으로, 공시가격 하나만 넣어도 두 세금과 납부 일정까지 한 화면에서 보여준다.</p>
+        <p>2026년과 2027년 사이에는 큰 제도 변화가 있다. 2026년 12월 22일 공포된 종합부동산세법 개정(법률 제22153호)은 <strong>2027년 6월 1일 과세기준일분부터</strong> 1세대 1주택 <strong>거주자</strong>의 기본공제를 12억 원에서 <strong>14억 원</strong>으로 올리고, 공정시장가액비율의 법정 하한을 60%에서 <strong>70%</strong>로 높였으며, 세율표를 주택 수 구분에서 과세표준 중심으로 개편했다. 동시에 세액공제는 보유기간 대신 <strong>거주기간</strong>을 기준으로 바꾸고 2027년 800만 원의 금액 한도를 새로 두었다. 반면 재산세 쪽은 사정이 다르다. 1세대 1주택 특례세율의 부칙 기한이 2026년 12월 28일이라 연장 법안(지방세법 개정안)이 2026년 12월 31일 기준으로 국회에서 처리되지 않았고, 2027년 공정시장가액비율을 정하는 시행령도 아직 없다. 그래서 이 계산기는 2027년을 고를 때 <strong>"연장 가정"과 "현행법 그대로"</strong>를 나눠 보여주고, 확정되지 않은 것은 경고로 표시한다.</p>
+        <p>사용 순서는 간단하다. <strong>공시가격</strong>을 넣고(3·6·9·12·15·20·30억 원 빠른 선택), <strong>연도</strong>(2026년 확정 / 2027년 개정 반영)와 <strong>주택 유형</strong>(1세대 1주택·부부 공동명의·2주택·3주택 이상)을 고른다. 1세대 1주택이면 <strong>만 나이·보유기간</strong>(2027년은 거주 여부와 거주기간까지)을 누르고, 도시지역분 적용 여부를 정한다. 결과에는 <strong>총 보유세와 실효 세율</strong>, 재산세 상세(과세표준·본세·도시지역분·지방교육세·7월/9월 납부액), 종부세 상세(과세표준·산출세액·재산세 중복분 공제·세액공제·농어촌특별세)와 함께 <strong>공시가격 구간별 비교표</strong>, <strong>단독명의 vs 부부 공동명의 비교표</strong>가 표시된다.</p>
+
+        <h2>1. 보유세 계산 순서 — 공시가격에서 총 보유세까지</h2>
+        <p>보유세는 "재산세 → 종합부동산세 → 농어촌특별세" 순서로 계산한다. ① 공시가격 × 재산세 공정시장가액비율 = 재산세 과세표준 → ② 과세표준 × 표준세율(또는 1주택 특례세율) = 재산세 본세 → ③ 도시지역분(과세표준 × 0.14%) + 지방교육세(본세 × 20%)를 더해 재산세 합계 → ④ (공시가격 − 기본공제) × 종부세 공정시장가액비율 = 종부세 과세표준 → ⑤ 과세표준 × 세율 = 산출세액 → ⑥ 재산세 중복분 공제 → ⑦ 1세대 1주택 고령·장기보유 세액공제 → ⑧ 종부세 결정세액 × 20% = 농어촌특별세. 아래는 2026년 공시가격 15억 원 1세대 1주택(도시지역, 70세·10년 보유·거주)을 넣었을 때의 흐름이다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>단계</th><th>계산식</th><th>예시 (2026년 · 공시 15억 원 · 70세 · 10년 보유)</th></tr></thead>
+            <tbody>
+              <tr><td>① 재산세 과세표준</td><td>공시가격 × 공정시장가액비율</td><td>15억 × <strong>45%</strong> = 6억 7,500만 원</td></tr>
+              <tr><td>② 재산세 본세</td><td>과세표준 × 표준세율(9억 초과 1주택은 특례세율 없음)</td><td>57만 + (6억 7,500만 − 3억) × 0.4% = <strong>207만 원</strong></td></tr>
+              <tr><td>③ 도시지역분 + 지방교육세</td><td>과세표준 × 0.14% / 본세 × 20%</td><td>94만 5,000원 + 41만 4,000원 = 135만 9,000원</td></tr>
+              <tr><td>④ 재산세 합계</td><td>② + ③</td><td><strong>342만 9,000원</strong> (7월·9월 각 171만 4,500원)</td></tr>
+              <tr><td>⑤ 종부세 과세표준</td><td>(공시가격 합산 − 기본공제 12억) × 60%</td><td>(15억 − 12억) × 60% = <strong>1억 8,000만 원</strong></td></tr>
+              <tr><td>⑥ 종부세 산출세액</td><td>과세표준 × 0.5% (3억 원 이하)</td><td>1억 8,000만 × 0.5% = <strong>90만 원</strong></td></tr>
+              <tr><td>⑦ 재산세 중복분 공제</td><td>과세표준 × 재산세 비율 45% × 0.4%</td><td>1억 8,000만 × 45% × 0.4% = <strong>− 32만 4,000원</strong></td></tr>
+              <tr><td>⑧ 세액공제 (1세대 1주택)</td><td>(산출세액 − ⑦) × (연령 40% + 보유 40%, 한도 80%)</td><td>57만 6,000원 × 80% = <strong>− 46만 800원</strong></td></tr>
+              <tr><td>⑨ 종합부동산세</td><td>⑦ 후 세액 − ⑧</td><td><strong>11만 5,200원</strong></td></tr>
+              <tr><td>⑩ 농어촌특별세</td><td>종부세 × 20%</td><td><strong>2만 3,040원</strong></td></tr>
+              <tr><td>⑪ 총 보유세</td><td>재산세 합계 + 종부세 + 농특세</td><td><strong>356만 7,240원</strong> (공시가격 대비 실효세율 0.24%)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>같은 15억 원이라도 70세·10년 보유 공제(80%)가 없으면 종부세가 57만 6,000원, 농특세가 11만 5,200원으로 늘어 총 보유세가 412만 200원이 된다. 70세·10년이면 고령자 공제 40%와 장기보유 공제 40%가 더해져 정확히 80% 한도에 닿는 경우다.</p>
+
+        <h2>2. 주택 재산세 — 공정시장가액비율과 세율</h2>
+        <p>재산세는 공시가격에 바로 세율을 곱하지 않는다. 먼저 <strong>공정시장가액비율</strong>을 곱해 과세표준을 만든다(지방세법 제110조, 시행령 제109조). 2026년 기준 주택은 일반 60%이고, 2026년도에 납세의무가 성립하는 재산세의 <strong>1세대 1주택</strong>은 공시가격 구간에 따라 43%·44%·45%로 낮춰준다. 이 비율은 2026년 5월 29일 개정된 시행령에 "2026년도" 분으로 명시돼 있어, 2027년에는 시행령을 다시 고치지 않으면 60%로 돌아간다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>구분</th><th>2026년 (확정)</th><th>2027년 (2026-12-31 기준)</th><th>근거</th></tr></thead>
+            <tbody>
+              <tr><td>1세대 1주택 · 공시 3억 원 이하</td><td><strong>43%</strong></td><td rowspan="3">시행령 개정 전 → 개정 없으면 60%<br>(계산기 "연장 가정"은 43/44/45%)</td><td rowspan="4">지방세법 시행령 제109조 제1항 제2호</td></tr>
+              <tr><td>1세대 1주택 · 공시 3억 초과 6억 원 이하</td><td><strong>44%</strong></td></tr>
+              <tr><td>1세대 1주택 · 공시 6억 원 초과(9억 원 초과 포함)</td><td><strong>45%</strong></td></tr>
+              <tr><td>그 외 주택(다주택·법인 등)</td><td>60%</td><td>60%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>다음으로 과세표준에 세율을 곱한다. 기본은 <strong>표준세율</strong>(0.1%~0.4% 누진)이고, 시가표준액 <strong>9억 원 이하</strong>인 1세대 1주택에는 구간마다 0.05%p 낮춘 <strong>특례세율</strong>(0.05%~0.35%)이 2026년까지 적용된다(지방세법 제111조의2). 표준세율과 특례세율 모두 "기본세액 + 한계 초과분 × 세율"의 누진 구조다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>과세표준</th><th>표준세율 (모든 주택)</th><th>1세대 1주택 특례세율 (공시 9억 원 이하)</th></tr></thead>
+            <tbody>
+              <tr><td>6,000만 원 이하</td><td>0.1%</td><td>0.05%</td></tr>
+              <tr><td>6,000만 원 초과 ~ 1억 5,000만 원 이하</td><td>6만 원 + 초과분 × 0.15%</td><td>3만 원 + 초과분 × 0.1%</td></tr>
+              <tr><td>1억 5,000만 원 초과 ~ 3억 원 이하</td><td>19만 5,000원 + 초과분 × 0.25%</td><td>12만 원 + 초과분 × 0.2%</td></tr>
+              <tr><td>3억 원 초과</td><td>57만 원 + 초과분 × 0.4%</td><td>42만 원 + 초과분 × 0.35%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>이 두 가지를 합치면 공시가격별 재산세가 나온다. 아래 표는 2026년 1세대 1주택(도시지역) 기준으로, 9억 원까지는 특례세율이, 9억 원을 넘으면 표준세율이 적용되지만 공정시장가액비율 45%는 그대로다. 9억 원에서 151만 2,000원이던 재산세가 9억 원을 조금 넘기면 10억 원 기준 203만 4,000원으로 뛰는 이유다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>공시가격</th><th>공정시장가액비율</th><th>과세표준</th><th>재산세 본세</th><th>도시지역분</th><th>지방교육세</th><th>재산세 합계</th><th>7월 / 9월</th></tr></thead>
+            <tbody>
+              <tr><td>3억 원</td><td>43%</td><td>1억 2,900만 원</td><td>99,000원</td><td>180,600원</td><td>19,800원</td><td><strong>299,400원</strong></td><td>149,700 / 149,700</td></tr>
+              <tr><td>5억 원</td><td>44%</td><td>2억 2,000만 원</td><td>260,000원</td><td>308,000원</td><td>52,000원</td><td><strong>620,000원</strong></td><td>310,000 / 310,000</td></tr>
+              <tr><td>7억 원</td><td>45%</td><td>3억 1,500만 원</td><td>472,500원</td><td>441,000원</td><td>94,500원</td><td><strong>1,008,000원</strong></td><td>504,000 / 504,000</td></tr>
+              <tr><td>9억 원</td><td>45%</td><td>4억 500만 원</td><td>787,500원</td><td>567,000원</td><td>157,500원</td><td><strong>1,512,000원</strong></td><td>756,000 / 756,000</td></tr>
+              <tr><td>10억 원</td><td>45%</td><td>4억 5,000만 원</td><td>1,170,000원</td><td>630,000원</td><td>234,000원</td><td><strong>2,034,000원</strong></td><td>1,017,000 / 1,017,000</td></tr>
+              <tr><td>15억 원</td><td>45%</td><td>6억 7,500만 원</td><td>2,070,000원</td><td>945,000원</td><td>414,000원</td><td><strong>3,429,000원</strong></td><td>1,714,500 / 1,714,500</td></tr>
+              <tr><td>20억 원</td><td>45%</td><td>9억 원</td><td>2,970,000원</td><td>1,260,000원</td><td>594,000원</td><td><strong>4,824,000원</strong></td><td>2,412,000 / 2,412,000</td></tr>
+              <tr><td>30억 원</td><td>45%</td><td>13억 5,000만 원</td><td>4,770,000원</td><td>1,890,000원</td><td>954,000원</td><td><strong>7,614,000원</strong></td><td>3,807,000 / 3,807,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>다주택자·법인은 공정시장가액비율 60%에 표준세율을 적용한다. 공시가격 15억 원 2주택이면 과세표준 9억 원, 본세 297만 원, 도시지역분 126만 원, 지방교육세 59만 4,000원으로 합계 482만 4,000원이다.</p>
+
+        <h2>3. 도시지역분 · 지방교육세 · 7월 9월 납부</h2>
+        <p>재산세 고지서에는 한 줄로 끝나지 않는다. 재산세 본세에 <strong>도시지역분</strong>(과세표준 × 0.14%, 조례로 0.23%까지)이 더해지고, 여기에 <strong>지방교육세</strong>(본세 × 20%)가 별도 세목으로 붙는다. 지방교육세는 도시지역분을 빼고 본세만 기준으로 하므로, 고지서 합계에서 지방교육세를 나눠 보면 20%가 아니라 조금 작게 나오는 것이 정상이다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>세목</th><th>계산 기준</th><th>세율</th><th>확인 방법</th></tr></thead>
+            <tbody>
+              <tr><td>재산세 본세</td><td>과세표준(공시가격 × 공정시장가액비율)</td><td>표준 0.1~0.4% / 1주택 특례 0.05~0.35%</td><td>위택스·고지서 "재산세"</td></tr>
+              <tr><td>재산세 도시지역분</td><td>과세표준</td><td>0.14% (조례 0.23%까지)</td><td>도시지역 안 주택만, 고지서 별도 줄</td></tr>
+              <tr><td>지방교육세</td><td>재산세 본세(도시지역분 제외)</td><td>20%</td><td>고지서 "지방교육세"</td></tr>
+              <tr><td>지역자원시설세(소방분)</td><td>건축물 부분 시가표준액</td><td>세율 0.04~0.12%</td><td>주택 건축물 가액이 필요해 이 계산기에서는 제외</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>주택분 재산세는 원칙적으로 <strong>7월 16~31일</strong>과 <strong>9월 16~30일</strong>에 절반씩 낸다(지방세법 제115조). 다만 해당 연도 주택분 재산세액이 <strong>20만 원 이하</strong>이면 지방자치단체 조례에 따라 7월에 한꺼번에 부과·징수할 수 있다. 이때 20만 원과 견주는 금액은 고지서 총액이 아니라 <strong>재산세 본세 + 도시지역분</strong>(지방교육세 제외)이다. 2027년은 7월 31일이 토요일이라 8월 2일(월)까지 낼 수 있다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>2026년 1세대 1주택 공시가격 (도시지역)</th><th>재산세 본세</th><th>도시지역분</th><th>본세 + 도시지역분 (20만 원 판정)</th><th>납부 방식</th></tr></thead>
+            <tbody>
+              <tr><td>2억 원</td><td>56,000원</td><td>120,400원</td><td>176,400원</td><td>7월 일괄 대상 (합계 187,600원)</td></tr>
+              <tr><td>2억 2,000만 원</td><td>64,600원</td><td>132,440원</td><td>197,040원</td><td>7월 일괄 대상</td></tr>
+              <tr><td>2억 2,400만 원</td><td>66,320원</td><td>134,848원</td><td>201,168원</td><td>7월·9월 1/2씩</td></tr>
+              <tr><td>3억 원</td><td>99,000원</td><td>180,600원</td><td>279,600원</td><td>7월·9월 1/2씩 (각 149,700원)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>4. 2027년 재산세 — 특례세율 일몰과 연장안</h2>
+        <p>2027년 재산세는 2026년 12월 31일 기준으로 <strong>아직 확정되지 않았다</strong>. 1세대 1주택 특례세율을 정한 지방세법 제111조의2는 법률 제17769호 부칙에 따라 <strong>2026년 12월 28일까지 성립한 납세의무</strong>에만 유효하다. 재산세 납세의무는 6월 1일에 성립하므로 2026년분까지 적용되고, 연장 입법이 없으면 2027년 6월 1일 성립분부터 표준세율로 돌아간다. 특례를 2029년 12월 31일까지 3년 연장하는 지방세법 개정안(의안 2224180)은 12월 21일 국회 행정안전위원회·법제사법위원회를 통과했지만, 12월 23일 본회의가 무산됐고 12월 29일 본회의에서도 다른 일몰 법안들과 함께 국민의힘 필리버스터로 표결에 오르지 못했다. 공정시장가액비율 43~45%도 2026년도 분만 시행령에 적혀 있어 2027년 분은 새 시행령이 필요하다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>2027년 공시가격 (1세대 1주택·도시지역)</th><th>연장 가정 (2026년과 동일: 43~45%·특례세율)</th><th>현행법 그대로 (60%·표준세율)</th><th>차이</th></tr></thead>
+            <tbody>
+              <tr><td>3억 원</td><td>299,400원</td><td>576,000원</td><td>+276,600원</td></tr>
+              <tr><td>5억 원</td><td>620,000원</td><td>1,104,000원</td><td>+484,000원</td></tr>
+              <tr><td>7억 원</td><td>1,008,000원</td><td>1,848,000원</td><td>+840,000원</td></tr>
+              <tr><td>9억 원</td><td>1,512,000원</td><td>2,592,000원</td><td>+1,080,000원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>둘 다 끝나면 공시가격 9억 원 1주택의 재산세가 151만 2,000원에서 259만 2,000원으로 약 108만 원 늘어난다. 다만 과세기준일이 2027년 6월 1일이어서 그 전에 국회가 지방세법을 통과시키고 행정안전부가 시행령을 고치면 특례가 이어질 수 있다. 계산기의 2027년 "4. 2027년 재산세 가정"에서 두 경우를 모두 계산해 볼 수 있고, 다주택(60%·표준세율)과 2027년 종부세(공정시장가액비율 70% 가정)는 이 가정과 무관하게 그대로 적용된다.</p>
+
+        <h2>5. 종합부동산세 2026년 — 12억 원 공제 · 60% · 세액공제 80%</h2>
+        <p>종합부동산세는 주택분 재산세 납세의무자 중 공시가격 합산액이 기본공제를 넘는 사람에게 매긴다. 2026년은 1세대 1주택자 <strong>12억 원</strong>, 그 외 <strong>9억 원</strong>을 공제하고 남은 금액에 공정시장가액비율 <strong>60%</strong>를 곱해 과세표준을 만든다(종합부동산세법 제8조, 시행령 제2조의4). 여기에 세율을 곱한 산출세액에서 <strong>재산세 중복분</strong>을 빼고, 1세대 1주택이면 <strong>고령자·장기보유 세액공제</strong>를 적용한 뒤, 남은 종부세의 20%를 <strong>농어촌특별세</strong>로 더 낸다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>항목</th><th>2026년 기준</th><th>근거</th></tr></thead>
+            <tbody>
+              <tr><td>기본공제</td><td>1세대 1주택 12억 원 / 그 외 개인 9억 원 / 공동명의 각각 9억 원</td><td>종합부동산세법 제8조 제1항</td></tr>
+              <tr><td>공정시장가액비율</td><td>60%</td><td>시행령 제2조의4</td></tr>
+              <tr><td>세율</td><td>2주택 이하 0.5~2.7% / 3주택 이상 0.5~5.0%</td><td>제9조 제1항</td></tr>
+              <tr><td>재산세 중복분 공제</td><td>재산세 본세 × (종부세 과세표준 × 재산세 비율 × 0.4%) ÷ 표준세율 재산세 상당액</td><td>제9조 제3항, 시행령 제4조의3</td></tr>
+              <tr><td>1세대 1주택 세액공제</td><td>연령 60/65/70세 20/30/40% + 보유 5/10/15년 20/40/50%, 합계 80% 한도</td><td>제9조 제6항·제8항</td></tr>
+              <tr><td>세부담상한</td><td>직전 연도 총세액상당액의 150% (계산기 미반영)</td><td>제10조</td></tr>
+              <tr><td>농어촌특별세</td><td>종부세액의 20%</td><td>농어촌특별세법 제5조 제1항 제8호</td></tr>
+              <tr><td>납부·분납</td><td>12월 1~15일, 250만 원 초과 시 6개월 내 분납 가능</td><td>제16조·제20조</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>과세표준</th><th>2주택 이하 (2026년)</th><th>3주택 이상 (2026년)</th></tr></thead>
+            <tbody>
+              <tr><td>3억 원 이하</td><td>0.5%</td><td>0.5%</td></tr>
+              <tr><td>3억 초과 ~ 6억 원 이하</td><td>150만 원 + 초과분 × 0.7%</td><td>150만 원 + 초과분 × 0.7%</td></tr>
+              <tr><td>6억 초과 ~ 12억 원 이하</td><td>360만 원 + 초과분 × 1.0%</td><td>360만 원 + 초과분 × 1.0%</td></tr>
+              <tr><td>12억 초과 ~ 25억 원 이하</td><td>960만 원 + 초과분 × 1.3%</td><td>960만 원 + 초과분 × 2.0%</td></tr>
+              <tr><td>25억 초과 ~ 50억 원 이하</td><td>2,650만 원 + 초과분 × 1.5%</td><td>3,560만 원 + 초과분 × 3.0%</td></tr>
+              <tr><td>50억 초과 ~ 94억 원 이하</td><td>6,400만 원 + 초과분 × 2.0%</td><td>1억 1,060만 원 + 초과분 × 4.0%</td></tr>
+              <tr><td>94억 원 초과</td><td>1억 5,200만 원 + 초과분 × 2.7%</td><td>2억 8,660만 원 + 초과분 × 5.0%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>공시가격 (1세대 1주택)</th><th>과세표준</th><th>산출세액</th><th>재산세 중복분 공제</th><th>세액공제 0%</th><th>종부세 + 농특세 (0%)</th><th>종부세 + 농특세 (80%)</th></tr></thead>
+            <tbody>
+              <tr><td>12억 원</td><td>0원</td><td>0원</td><td>0원</td><td>0원</td><td><strong>0원</strong></td><td>0원</td></tr>
+              <tr><td>15억 원</td><td>1억 8,000만 원</td><td>90만 원</td><td>32만 4,000원</td><td>57만 6,000원</td><td><strong>69만 1,200원</strong></td><td>13만 8,240원</td></tr>
+              <tr><td>20억 원</td><td>4억 8,000만 원</td><td>276만 원</td><td>86만 4,000원</td><td>189만 6,000원</td><td><strong>227만 5,200원</strong></td><td>45만 5,040원</td></tr>
+              <tr><td>30억 원</td><td>10억 8,000만 원</td><td>840만 원</td><td>194만 4,000원</td><td>645만 6,000원</td><td><strong>774만 7,200원</strong></td><td>154만 9,440원</td></tr>
+              <tr><td>50억 원</td><td>22억 8,000만 원</td><td>2,364만 원</td><td>410만 4,000원</td><td>1,953만 6,000원</td><td><strong>2,344만 3,200원</strong></td><td>468만 8,640원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>예를 들어 공시가격 30억 원 1세대 1주택(세액공제 없음)은 (30억 − 12억) × 60% = 10억 8,000만 원에 세율 1.0%(6억 초과~12억 이하 구간 360만 원 + 4억 8,000만 원 × 1.0%)를 적용해 산출세액 840만 원이 나온다. 여기서 재산세 중복분 194만 4,000원(10억 8,000만 원 × 45% × 0.4%)을 빼면 645만 6,000원, 여기에 72세·15년 보유로 80%(516만 4,800원)를 공제하면 종부세 129만 1,200원, 농어촌특별세 25만 8,240원으로 합계 154만 9,440원이다. 세액공제가 없다면 종부세 645만 6,000원 + 농특세 129만 1,200원으로 774만 7,200원까지 올라간다.</p>
+        <div class="info-box">
+          <h3>재산세 중복분 공제 — 왜 0.4%를 곱할까</h3>
+          <p>재산세는 공시가격 전체에, 종합부동산세는 공시가격 중 기본공제를 넘는 부분에 매긴다. 겹치는 부분에 이미 매긴 재산세를 종부세에서 빼 주는 것이 중복분 공제다(종합부동산세법 제9조 제3항, 시행령 제4조의3). 공제액 = 재산세로 부과된 본세 × (종부세 과세표준 × 재산세 공정시장가액비율 × 0.4%) ÷ (공시가격 합산액 × 재산세 공정시장가액비율에 표준세율을 적용한 재산세 상당액). 분자의 0.4%는 재산세 표준세율의 최고세율이고, 분모는 누진 표준세율로 계산한 재산세다. 재산세가 과세표준상한·세부담상한으로 줄면 공제액도 함께 줄어든다. 도시지역분과 지방교육세는 공제 대상이 아니다.</p>
+        </div>
+
+        <h2>6. 2027년 종합부동산세 개정 — 법률 제22153호</h2>
+        <p>2026년 12월 2일 국회 본회의를 통과해 <strong>2026년 12월 22일 공포된 종합부동산세법 개정(법률 제22153호)</strong>은 2027년 1월 1일 시행, <strong>2027년 6월 1일 과세기준일 성립분</strong>부터 적용된다. 2027년 3월·9월 종부세 예고·신고·납부가 아니라 2027년 6월 1일 기준 주택을 가진 사람에게 2027년 12월 고지되는 세금이 새 규정으로 계산된다는 뜻이다. 2026년 종부세(2026년 6월 1일 기준)는 현행 그대로다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>항목</th><th>2026년 (법률 제21224호)</th><th>2027년 (법률 제22153호, 2026.12.22. 공포)</th></tr></thead>
+            <tbody>
+              <tr><td>납세의무 기준 (공시가격 합산)</td><td>1세대 1주택 12억 원, 그 외 9억 원 초과</td><td>1세대 1주택자 14억 원, 그 외 9억 원 초과</td></tr>
+              <tr><td>기본공제</td><td>1세대 1주택 12억 원 / 그 외 9억 원 / 공동명의 각각 9억 원</td><td>1세대 1주택 거주 14억 원·비거주 12억 원 / 공동명의 각각 거주 9억·비거주 6억 원 / 그 외 개인 4억 원 + 5억 원 × 거주주택 가액 비율</td></tr>
+              <tr><td>공정시장가액비율</td><td>60%</td><td>법정 범위 하한 70% (실제 비율은 시행령 — 70% 가정)</td></tr>
+              <tr><td>세율</td><td>2주택 이하 0.5~2.7%, 3주택 이상 0.5~5.0%</td><td>2027년 2주택 이하 0.5~3.5%, 3주택 이상은 2028년 이후 단일 세율표 0.5~5.0%</td></tr>
+              <tr><td>1세대 1주택 세액공제</td><td>연령 20/30/40% + 보유 20/40/50%, 합계 80% 한도(금액 한도 없음)</td><td>연령 20/30/40% + 거주 20/40/50% 또는 2027년 한시 보유 10/20/25% 중 큰 값, 합계 80% 한도 + <strong>금액 한도 800만 원</strong>(2028년부터 600만 원)</td></tr>
+              <tr><td>세부담상한</td><td>150%</td><td>150% 유지(200% 인상안 철회)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>과세표준</th><th>2027년 2주택 이하</th><th>2027년 3주택 이상 · 2028년 이후 모든 주택</th></tr></thead>
+            <tbody>
+              <tr><td>3억 원 이하</td><td>0.5%</td><td>0.5%</td></tr>
+              <tr><td>3억 초과 ~ 6억 원 이하</td><td>150만 원 + 초과분 × 0.7%</td><td>150만 원 + 초과분 × 0.7%</td></tr>
+              <tr><td>6억 초과 ~ 12억 원 이하</td><td>360만 원 + 초과분 × 1.3%</td><td>360만 원 + 초과분 × 1.3%</td></tr>
+              <tr><td>12억 초과 ~ 25억 원 이하</td><td>1,140만 원 + 초과분 × 1.5%</td><td>1,140만 원 + 초과분 × 2.0%</td></tr>
+              <tr><td>25억 초과 ~ 50억 원 이하</td><td>3,090만 원 + 초과분 × 2.0%</td><td>3,740만 원 + 초과분 × 3.0%</td></tr>
+              <tr><td>50억 초과 ~ 94억 원 이하</td><td>8,090만 원 + 초과분 × 2.7%</td><td>1억 1,240만 원 + 초과분 × 4.0%</td></tr>
+              <tr><td>94억 원 초과</td><td>1억 9,970만 원 + 초과분 × 3.5%</td><td>2억 8,840만 원 + 초과분 × 5.0%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>2027년 공시가격 (1세대 1주택, 공시가격 외 조건 없음)</th><th>거주 · 세액공제 0%</th><th>거주 · 공제율 80%(70세·15년 거주)</th><th>비거주 · 세액공제 0%</th></tr></thead>
+            <tbody>
+              <tr><td>14억 원 이하</td><td>0원</td><td>0원</td><td>13억 원 이하 0원</td></tr>
+              <tr><td>15억 원</td><td>26만 8,800원</td><td>—</td><td>80만 6,400원</td></tr>
+              <tr><td>20억 원</td><td>190만 800원</td><td>38만 160원</td><td>277만 4,400원</td></tr>
+              <tr><td>30억 원</td><td>1,001만 2,800원</td><td>200만 2,560원</td><td>1,203만 8,400원</td></tr>
+              <tr><td>50억 원</td><td>3,211만 6,800원</td><td>2,251만 6,800원</td><td>—</td></tr>
+              <tr><td>100억 원</td><td>1억 1,712만 4,800원</td><td>1억 752만 4,800원 (800만 원 한도)</td><td>—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>2027년 계산에서 눈여겨볼 점은 세 가지다. 첫째, <strong>거주 여부</strong>가 기본공제를 가른다. 공시가격 15억 원 1세대 1주택이 거주하면 (15억 − 14억) × 70% = 7,000만 원에 0.5%를 적용해 종부세·농특세 26만 8,800원이지만, 비거주면 (15억 − 12억) × 70% = 2억 1,000만 원에 105만 원, 재산세 중복분 37만 8,000원을 빼 67만 2,000원 + 농특세 13만 4,400원으로 80만 6,400원이 된다. 둘째, <strong>세액공제</strong>가 거주기간 중심으로 바뀌었다. 공시가격 30억 원·70세·15년 거주면 연령 40% + 거주 50% = 90%가 아니라 <strong>80% 한도</strong>가 적용되고, 공제액은 667만 5,200원(한도 800만 원 이내)으로 종부세 166만 8,800원 + 농특세 33만 3,760원, 합계 200만 2,560원이다. 셋째, 50억 원 이상 고가 1주택은 800만 원 한도 걸려 공제가 줄어든다. 공시가격 100억 원·70세·15년 거주는 공제율 80%로 계산한 공제액이 7,800만 원을 넘지만 800만 원까지만 공제된다.</p>
+        <div class="info-box">
+          <h3>아직 시행령이 없는 부분 — 계산기의 가정</h3>
+          <p>① <strong>공정시장가액비율</strong>: 법은 70~100% 범위만 정했고 구체적 비율은 시행령 몫이다. 정부안은 2027년 70%(1세대 1주택·지방 1~2주택), 3주택 이상·조정대상지역 주택 보유자는 2028년부터 80%를 제시했으므로 계산기는 2027년을 70%로 가정한다. ② <strong>거주 판정</strong>: 거주 여부·부득이한 사유(취학·질병·근무 등으로 비운 기간 최대 4년 거주 인정, 총 4회)의 세부 기준은 시행령으로 정한다. 계산기는 과세기준일 현재 실제 거주 여부만 반영했다. ③ <strong>다주택 기본공제</strong>: 4억 원 + 5억 원 × (거주주택 공시가격 ÷ 주택 공시가격 합계)에서 거주주택 비중을 알 수 없어 거주주택이 없다고 보고 4억 원만 공제했다.</p>
+        </div>
+
+        <h2>7. 부부 공동명의 1주택 — 단독명의와 비교</h2>
+        <p>부부가 공동으로 1주택만 가진 경우 재산세에서는 세대 기준으로 1세대 1주택 특례를 받지만, 종합부동산세에서는 명의 구조에 따라 세금이 달라진다. 2026년에는 두 가지 길이 있다. <strong>공동명의 1주택자 특례</strong>를 9월 16~30일 관할 세무서에 신청하면 1세대 1주택자로 보아 12억 원 공제와 연령·보유기간 세액공제를 받는다(단독명의와 같은 계산). 신청하지 않으면 부부가 <strong>각각 납세의무자</strong>가 되어 각자 9억 원씩(합계 18억 원) 공제받고 세액공제는 받지 못한다. 2027년부터는 세무서장이 두 방식의 세액을 비교해 <strong>적은 금액</strong>으로 결정·부과한다(법률 제22153호 제10조의2 제2항).</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>공시가격 (2026년, 세액공제 0%)</th><th>단독명의 (1세대 1주택)</th><th>공동명의 — 1인 특례 (12억 공제)</th><th>공동명의 — 부부 각각 (각 9억 공제)</th><th>유리한 방법</th></tr></thead>
+            <tbody>
+              <tr><td>15억 원</td><td>412만 200원</td><td>336만 4,200원</td><td><strong>267만 3,000원</strong></td><td>부부 각각</td></tr>
+              <tr><td>20억 원</td><td>709만 9,200원</td><td>634만 3,200원</td><td><strong>452만 8,800원</strong></td><td>부부 각각</td></tr>
+              <tr><td>30억 원</td><td>1,536만 1,200원</td><td>1,460만 5,200원</td><td><strong>991만 800원</strong></td><td>부부 각각</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>세액공제가 붙으면 판단이 달라진다. 아래는 70세·15년 보유(공제율 80%)일 때다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>공시가격 (2026년, 70세·15년 보유 80%)</th><th>단독명의</th><th>공동명의 — 1인 특례</th><th>공동명의 — 부부 각각</th><th>유리한 방법</th></tr></thead>
+            <tbody>
+              <tr><td>15억 원</td><td>356만 7,240원</td><td>281만 1,240원</td><td><strong>267만 3,000원</strong></td><td>부부 각각</td></tr>
+              <tr><td>20억 원</td><td>527만 9,040원</td><td><strong>452만 3,040원</strong></td><td>452만 8,800원</td><td>1인 특례 (약 5,760원 차)</td></tr>
+              <tr><td>30억 원</td><td>916만 3,440원</td><td><strong>840만 7,440원</strong></td><td>991만 800원</td><td>1인 특례</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>부동산 공동명의의 재산세는 지분권자별로 과세되어 지분 1/2에 각각 세율을 적용하므로, 같은 공시가격이라도 단독명의보다 본세와 지방교육세가 조금 낮다. 2026년 공시가격 30억 원이면 단독명의 재산세가 761만 4,000원인데 공동명의는 685만 8,000원(각 15억 원, 본세 207만 원 × 2 등)이다. 2027년에는 부부 각각의 기본공제가 거주 9억 원·비거주 6억 원으로 바뀌므로, 거주하는 부부라면 공시가격 18억 원(각 9억 원)까지 각각 납부 시 종부세가 0원이 된다.</p>
+
+        <h2>8. 사례별 보유세와 절세 체크리스트</h2>
+        <p>조건별로 계산한 총 보유세를 한 표로 모으면 다음과 같다(모두 도시지역, 부수 세액 포함).</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>조건</th><th>재산세</th><th>종부세 + 농특세</th><th>총 보유세</th><th>실효세율</th></tr></thead>
+            <tbody>
+              <tr><td>2026년 · 1주택 15억 · 70세·10년 보유</td><td>342만 9,000원</td><td>13만 8,240원</td><td><strong>356만 7,240원</strong></td><td>0.24%</td></tr>
+              <tr><td>2026년 · 1주택 30억 · 세액공제 없음</td><td>761만 4,000원</td><td>774만 7,200원</td><td><strong>1,536만 1,200원</strong></td><td>0.51%</td></tr>
+              <tr><td>2026년 · 1주택 30억 · 70세·15년 보유</td><td>761만 4,000원</td><td>154만 9,440원</td><td><strong>916만 3,440원</strong></td><td>0.31%</td></tr>
+              <tr><td>2026년 · 2주택 합산 30억</td><td>1,040만 4,000원</td><td>882만 7,200원</td><td><strong>1,923만 1,200원</strong></td><td>0.64%</td></tr>
+              <tr><td>2026년 · 3주택 이상 합산 30억</td><td>1,040만 4,000원</td><td>933만 1,200원</td><td><strong>1,973만 5,200원</strong></td><td>0.66%</td></tr>
+              <tr><td>2027년 · 1주택 30억 거주 · 세액공제 없음</td><td>761만 4,000원</td><td>1,001만 2,800원</td><td><strong>1,762만 6,800원</strong></td><td>0.59%</td></tr>
+              <tr><td>2027년 · 1주택 30억 거주 · 70세·15년 거주</td><td>761만 4,000원</td><td>200만 2,560원</td><td><strong>961만 6,560원</strong></td><td>0.32%</td></tr>
+              <tr><td>2027년 · 1주택 20억 비거주 · 세액공제 없음</td><td>482만 4,000원</td><td>277만 4,400원</td><td><strong>759만 8,400원</strong></td><td>0.38%</td></tr>
+              <tr><td>2027년 · 2주택 합산 30억</td><td>1,040만 4,000원</td><td>1,959만 8,400원</td><td><strong>3,000만 2,400원</strong></td><td>1.00%</td></tr>
+              <tr><td>2027년 · 3주택 이상 합산 30억</td><td>1,040만 4,000원</td><td>2,331만 8,400원</td><td><strong>3,372만 2,400원</strong></td><td>1.12%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>6월 1일이 전부다.</strong> 그날 주택을 소유한 사람이 1년 치 재산세와 종합부동산세를 낸다. 6월 1일 전에 팔면 그해 재산세·종부세는 매수인 몫이다. 반대로 6월 1일 이후에 팔아도 그해 세금은 계속 원래 소유자에게 고지된다.</li>
+          <li><strong>1세대 1주택은 비율 특례(43~45%)가 가장 큰 절세</strong>다. 공시가격 5억 원 1주택은 44%·특례세율로 62만 원이지만, 2주택이면 60%·표준세율로 계산이 달라진다.</li>
+          <li><strong>종부세는 과세표준 12억 원(2026년)·가산 구간과 12억·25억 원 경계에서 세율이 뛴다.</strong> 공시가격 12억 원(2026년 1주택)·14억 원(2027년 거주)을 넘는지, 9억 원(특례세율)을 넘는지가 핵심이다.</li>
+          <li><strong>고령·장기보유 공제는 80%가 최대</strong>다. 2027년에는 거주기간이 기준이고 금액 한도 800만 원이 생기므로, 50억 원 이상 고가 1주택은 공제율을 올려도 세액이 크게 줄지 않는다.</li>
+          <li><strong>부부 공동명의는 특례 신청 여부를 먼저 비교</strong>해야 한다. 세액공제가 작고 공시가격이 낮으면 부부 각각 9억 원씩 공제가 유리하고, 고령·장기 거주로 세액공제가 크면 1인 특례가 유리하다.</li>
+          <li><strong>종부세는 12월 1~15일에 내고, 250만 원을 넘으면 6개월까지 분납</strong>할 수 있다. 2027년부터는 납부유예 소득 기준이 총급여 8,000만 원·종합소득 7,000만 원 이하로 넓어진다(법률 제22153호, 시행일 2027.1.1.).</li>
+        </ul>
+
+        <h2>9. 자주 묻는 질문</h2>
+        <p class="faq-q">Q. 재산세는 어떻게 계산하나요?</p>
+        <p class="faq-a">공시가격(시가표준액) × 공정시장가액비율 = 과세표준을 구하고, 과세표준에 누진세율(표준세율 0.1~0.4%, 공시가격 9억 원 이하 1세대 1주택은 0.05~0.35% 특례세율)을 곱해 재산세 본세를 계산합니다(지방세법 제110조·제111조·제111조의2). 여기에 도시지역분(과세표준 × 0.14%)과 지방교육세(본세 × 20%, 도시지역분 제외)를 더합니다. 예를 들어 2026년 공시가격 5억 원 1세대 1주택(도시지역)은 과세표준 2억 2,000만 원(44%) × 특례세율 = 본세 26만 원, 도시지역분 30만 8,000원, 지방교육세 5만 2,000원으로 합계 62만 원입니다.</p>
+        <p class="faq-q">Q. 2026년 1세대 1주택 재산세 특례는 무엇인가요?</p>
+        <p class="faq-a">두 가지가 함께 적용됩니다. 첫째, 공정시장가액비율을 일반 60% 대신 공시가격 3억 원 이하 43%, 3억 초과 6억 원 이하 44%, 6억 원 초과 45%로 낮춥니다(지방세법 시행령 제109조 제1항 제2호, 2026년도에 납세의무가 성립하는 재산세). 둘째, 공시가격 9억 원 이하이면 표준세율보다 구간별 0.05%p 낮은 특례세율(0.05%·0.1%·0.2%·0.35%)을 적용합니다(지방세법 제111조의2). 9억 원을 넘는 1주택은 특례세율은 받지 못하지만 낮은 공정시장가액비율 45%는 그대로 적용됩니다. 예를 들어 2026년 공시가격 9억 원 1주택은 151만 2,000원, 9억 원을 1만 원 넘기면 10억 원 기준 203만 4,000원으로 오릅니다.</p>
+        <p class="faq-q">Q. 2027년에도 1세대 1주택 재산세 특례가 이어지나요?</p>
+        <p class="faq-a">2026-12-31 기준 확정되지 않았습니다. 특례세율(지방세법 제111조의2)은 법률 제17769호 부칙에 따라 2026년 12월 28일까지 성립한 납세의무에만 유효해 2027년 6월 1일 과세기준일분부터는 근거가 없어집니다. 2029년 12월 31일까지 3년 연장하는 지방세법 개정안(의안 2224180)이 12월 21일 행정안전위원회를 통과했지만 12월 29일 본회의에서는 다른 일몰법안과 함께 필리버스터로 처리되지 못했습니다. 공정시장가액비율 43~45%도 2026년도분만 정해져 있어 2027년 시행령 개정이 필요합니다. 이 계산기의 2027년 토글은 '연장 가정'(2026년과 동일)과 '현행법 그대로'(60%·표준세율)를 나눠 계산합니다.</p>
+        <p class="faq-q">Q. 종합부동산세는 누가 내나요? 12억 원·14억 원 기준은 무엇인가요?</p>
+        <p class="faq-a">매년 6월 1일 과세기준일 현재 주택분 재산세 납세의무자 중 공시가격 합산액이 기준을 넘으면 냅니다. 2026년은 1세대 1주택자 기본공제 12억 원, 그 외 9억 원이고(종합부동산세법 제8조), 2027년 1월 1일 시행 법률 제22153호부터는 1세대 1주택자는 공시가격 합산 14억 원 초과가 납세의무 기준이며 기본공제는 거주 14억 원·비거주 12억 원, 그 외는 9억 원 초과·기본공제 4억 원 + 5억 원 × 거주주택 가액 비율입니다. 예를 들어 2026년 공시가격 15억 원 1세대 1주택은 과세표준 (15억 − 12억) × 60% = 1억 8,000만 원으로 계산합니다.</p>
+        <p class="faq-q">Q. 1세대 1주택 종부세 세액공제는 얼마나 되나요?</p>
+        <p class="faq-a">2026년은 과세기준일 만 60세 이상이면 연령별로 20%(60~64세)·30%(65~69세)·40%(70세 이상), 보유기간 5년 이상이면 20%(5~9년)·40%(10~14년)·50%(15년 이상)를 더해 합계 80%까지 공제합니다(종합부동산세법 제9조 제6항·제8항, 금액 한도 없음). 2027년부터는 보유기간 대신 거주기간별(5년 20%·10년 40%·15년 50%) 공제로 바뀌고 2027년 한시로 보유기간별 공제(5년 10%·10년 20%·15년 25%) 중 큰 값을 적용하며, 연령 공제는 그대로입니다. 다만 공제액 한도가 2027년 800만 원(2028년부터 600만 원)으로 새로 생깁니다. 예를 들어 2026년 공시가격 30억 원·72세·15년 보유는 재산세 중복분을 뺀 645만 6,000원의 80%인 516만 4,800원을 공제받아 종부세 129만 1,200원 + 농어촌특별세 25만 8,240원을 냅니다.</p>
+        <p class="faq-q">Q. 2027년 종합부동산세는 어떻게 달라지나요?</p>
+        <p class="faq-a">2026년 12월 22일 공포된 종합부동산세법 개정(법률 제22153호, 2027년 1월 1일 시행)은 2027년 6월 1일 과세기준일분부터 적용됩니다. 거주 1세대 1주택 기본공제 14억 원(비거주 12억 원), 공정시장가액비율 하한 60% → 70%(실제 비율은 시행령, 70% 가정), 2027년 2주택 이하 세율표는 과세표준 6억 초과 12억 원 이하 1.0% → 1.3%, 12억 초과 25억 원 이하 1.3% → 1.5% 등으로 오르고 3주택 이상은 2028년 이후 단일 세율표(12억 초과 2.0~5.0%)를 먼저 적용합니다. 세액공제는 거주기간 중심으로 바뀌고 금액 한도 800만 원이 생기며, 부부 공동명의 1주택은 세무서장이 '부부 각각 합산'과 '1인 납세의무자 특례' 중 적은 금액으로 결정합니다. 세율·공제의 구체적 거주 판정은 시행령이 아직 없습니다.</p>
+        <p class="faq-q">Q. 부부 공동명의가 단독명의보다 유리한가요?</p>
+        <p class="faq-a">공시가격과 세액공제율에 따라 다릅니다. 2026년 부부 공동명의 1주택은 9월 16~30일 신청하면 1인 납세의무자로 12억 원 공제 + 1세대 1주택 세액공제를 받고(특례), 신청하지 않으면 부부가 각각 납세의무자로 9억 원씩(합계 18억 원) 공제받고 세액공제는 받지 못합니다. 공시가격 15억 원·세액공제 0%라면 각각 납부가 267만 3,000원으로 특례(336만 4,200원)·단독(412만 200원)보다 유리하지만, 30억 원·70세·15년 보유(공제율 80%)라면 특례가 840만 7,440원으로 각각(991만 800원)보다 유리합니다. 재산세는 지분 1/2씩 따로 과세되어 세율 구간이 낮아지는 효과가 있습니다. 2027년은 세무서장이 유리한 금액으로 결정합니다.</p>
+        <p class="faq-q">Q. 재산세 중복분 공제는 어떻게 계산하나요?</p>
+        <p class="faq-a">재산세는 공시가격 전체에, 종합부동산세는 기본공제를 넘는 부분에 매겨 겹치는 부분의 재산세를 종부세에서 빼 줍니다(종합부동산세법 제9조 제3항, 시행령 제4조의3). 공제액 = 재산세 본세 × (종부세 과세표준 × 재산세 공정시장가액비율 × 0.4%) ÷ (공시가격 합산액 × 재산세 공정시장가액비율에 표준세율을 적용한 재산세). 분자의 0.4%는 재산세 최고세율이고, 재산세 도시지역분과 지방교육세는 공제 대상이 아닙니다. 예를 들어 2026년 공시가격 30억 원 1세대 1주택은 과세표준 10억 8,000만 원 × 45% × 0.4% = 194만 4,000원을 산출세액 840만 원에서 뺍니다.</p>
+        <p class="faq-q">Q. 종합부동산세 세부담상한 150%는 무엇인가요?</p>
+        <p class="faq-a">해당 연도에 낼 주택분 재산세 상당액과 종합부동산세 상당액의 합계가 직전 연도에 그 주택에 부과된 총세액상당액의 150%를 넘으면 그 초과분은 없는 것으로 보는 제도입니다(종합부동산세법 제10조). 2026년 세제개편 정부안에서 200%로 올리는 방안이 논의됐지만 최종안에서 철회돼 150%가 유지됩니다. 직전 연도 세액을 알아야 판단할 수 있어 이 계산기는 반영하지 않았으므로, 직전 연도보다 보유세가 급등한 경우 실제 고지액이 계산 결과보다 낮을 수 있습니다.</p>
+        <p class="faq-q">Q. 재산세 20만 원 이하 7월 일괄 기준은 무엇인가요?</p>
+        <p class="faq-a">주택분 재산세는 원칙적으로 7월 16~31일과 9월 16~30일에 절반씩 냅니다(지방세법 제115조). 다만 해당 연도 주택분 재산세액이 20만 원 이하이면 지방자치단체 조례에 따라 7월에 한꺼번에 부과·징수할 수 있습니다. 이때 20만 원과 비교하는 금액은 고지서 총액이 아니라 재산세 본세와 도시지역분을 더한 금액(지방교육세 제외)입니다. 예를 들어 2026년 공시가격 2억 원 1세대 1주택(도시지역)은 본세 5만 6,000원 + 도시지역분 12만 400원 = 17만 6,400원으로 20만 원 이하라 7월 일괄 대상이고, 공시가격 2억 2,400만 원(20만 1,168원)부터는 7월·9월로 나뉩니다.</p>
+
+        <div class="info-box">
+          <h3>더 정확하게 확인하려면</h3>
+          <ul>
+            <li>재산세 고지서·납부·과세표준 확인: 위택스(wetax.go.kr), 서울은 이택스(etax.seoul.go.kr), 관할 시·군·구청 세무과</li>
+            <li>종합부동산세 모의계산·신고·납부: 홈택스(hometax.go.kr), 손택스, 세무서, 국세상담센터 126</li>
+            <li>공시가격: 부동산공시가격알리미(realtyprice.kr), 국토교통부</li>
+            <li>법령: 지방세법 제110조·제111조·제111조의2·제112조·제115조·제151조(시행 2026.1.1. 법률 제21308호), 같은 법 시행령 제109조(2026.5.29. 개정, 시행 2026.12.3. 대통령령 제36878호), 종합부동산세법 제7조·제8조·제9조·제10조·제10조의2(시행 2026.1.1. 법률 제21224호 / 시행 2027.1.1. 법률 제22153호, 2026.12.22. 공포), 같은 법 시행령 제2조의4·제4조의3·제5조의2(시행 2026.12.3. 대통령령 제36878호), 농어촌특별세법 제5조 제1항 제8호</li>
+            <li>2027년 재산세 특례세율 연장안: 국회 의안정보시스템 의안 2224180(지방세법 일부개정법률안 대안), 2027년 1세대 1주택 공정시장가액비율 시행령(2026-12-31 기준 미제정)</li>
+            <li>함께 보면 좋은 도구·글: <a href="../acquisition-tax-calculator/index.html">2026~2027 주택 취득세 &amp; 중개보수(복비) 계산기</a>, <a href="../capital-gains-tax-calculator/index.html">2026~2027 주택 양도소득세 계산기</a>, <a href="../gift-tax-calculator/index.html">2026~2027 증여세 &amp; 혼인·출산 공제 계산기</a>, <a href="../jeonse-wolse-calculator/index.html">2026~2027 전월세 전환율 &amp; 월세·전세대출 비교 계산기</a>, <a href="../../guides/tax-refund/index.html">국세 환급금 조회·수령 방법 총정리</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="guide-grid" style="margin-top:18px">
+        <a class="card guide-card" href="../acquisition-tax-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026~2027 주택 취득세 &amp; 중개보수(복비) 계산기</h3>
+            <p>취득세 6억 1%·6~9억 누진·9억 3%·다주택 8%·12%·생애최초 200만·300만 원·지방교육세·농어촌특별세·중개보수 법정 상한</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../capital-gains-tax-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026~2027 주택 양도소득세 계산기</h3>
+            <p>1세대 1주택 비과세 12억·초과분 안분·장기보유특별공제 표1 30%·표2 80%·기본세율 6~45%·단기 70%·60%·다주택 중과·2027년 한시 완화·지방소득세 10%</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../gift-tax-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026~2027 증여세 &amp; 혼인·출산 공제 계산기</h3>
+            <p>배우자 6억·직계존속 5,000만/2,000만 원·혼인출산 공제 1억·세율 10~50%·세대생략 할증·자진신고 3%</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/tax-refund/index.html">
+          <div class="body">
+            <span class="cat">가이드</span>
+            <h3>국세 환급금 조회·수령 방법 총정리</h3>
+            <p>홈택스·손택스·정부24·ARS에서 수수료 없이 찾는 법. 종합부동산세 과오납 환급도 홈택스에서 확인할 수 있습니다.</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong>Aidenblog 생활금융</strong>
+        <p>환급금·절세·숨은돈을 1분 만에 확인하는 생활 금융 도구함</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <a href="../../index.html">홈</a>
+        <a href="../../tools/yearend-settlement-calculator/index.html">연말정산 계산기</a>
+        <a href="../../tools/salary-calculator/index.html">실수령액 계산기</a>
+        <a href="../../tools/unemployment-calculator/index.html">실업급여 계산기</a>
+        <a href="../../tools/severance-calculator/index.html">퇴직금 계산기</a>
+        <a href="../../tools/deposit-calculator/index.html">예·적금 이자 계산기</a>
+        <a href="../../tools/loan-calculator/index.html">대출 이자 계산기</a>
+        <a href="../../tools/parental-leave-calculator/index.html">육아휴직 급여 계산기</a>
+        <a href="../../tools/jeonse-wolse-calculator/index.html">전월세 전환·비교 계산기</a>
+        <a href="../../tools/nhis-calculator/index.html">건강보험료·피부양자 계산기</a>
+        <a href="../../tools/year-end-tax-calculator/index.html">연말정산 환급·카드 공제 계산기</a>
+        <a href="../../tools/refinance-calculator/index.html">대출 갈아타기 계산기</a>
+        <a href="../../tools/national-pension-calculator/index.html">국민연금 예상 수령액 계산기</a>
+        <a href="../../tools/gift-tax-calculator/index.html">증여세·혼인출산 공제 계산기</a>
+        <a href="../../tools/weekly-holiday-allowance-calculator/index.html">주휴수당·연차수당 계산기</a>
+        <a href="../../tools/car-tax-calculator/index.html">자동차세·연납 계산기</a>
+        <a href="../../tools/hometown-donation-calculator/index.html">고향사랑기부제 계산기</a>
+        <a href="../../tools/pension-irp-calculator/index.html">연금저축·IRP 계산기</a>
+        <a href="../../tools/acquisition-tax-calculator/index.html">취득세·중개보수 계산기</a>
+        <a href="../../tools/capital-gains-tax-calculator/index.html">양도소득세 계산기</a>
+        <a href="../../tools/property-tax-calculator/index.html">재산세·종부세 계산기</a>
+        <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+        <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+        <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+        <a href="../../guides/kpass/index.html">교통비 환급</a>
+        <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+        <a href="../../guides/unemployment-benefit/index.html">실업급여 가이드</a>
+        <a href="../../guides/wolse-tax-credit/index.html">월세 세액공제 가이드</a>
+        <a href="../../guides/pension-irp-tax-credit/index.html">연금저축·IRP 가이드</a>
+        <a href="../../guides/cheongyak-tax-deduction/index.html">주택청약 소득공제 가이드</a>
+        <a href="../../guides/culture-fitness-deduction/index.html">문화비·헬스장 공제 가이드</a>
+        <a href="../../guides/hometown-donation/index.html">고향사랑기부제 가이드</a>
+        <a href="../../guides/earned-income-credit/index.html">근로·자녀장려금 가이드</a>
+        <a href="../../guides/jeonse-guarantee-fee/index.html">전세보증료 지원 가이드</a>
+        <a href="../../guides/parental-leave-benefit/index.html">육아휴직 급여 가이드</a>
+        <a href="../../guides/maternity-leave-benefit/index.html">출산전후휴가·육아기 단축 가이드</a>
+        <a href="../../guides/unclaimed-insurance/index.html">숨은 보험금·휴면예금 완벽 가이드</a>
+        <a href="../../guides/car-tax-prepay/index.html">자동차세 연납 가이드</a>
+        <a href="../../guides/youth-savings-comparison/index.html">청년도약·청년미래적금 비교 가이드</a>
+        <a href="../../guides/mortgage-refinance/index.html">주담대·전세대출 갈아타기 가이드</a>
+        <a href="../../guides/energy-utility-discount/index.html">에너지바우처·공과금 감면 가이드</a>
+        <a href="../../guides/national-pension-guide/index.html">국민연금 수령액·연기 가이드</a>
+        <a href="../../guides/salary-deduction-guide/index.html">4대보험·실수령액 공제 가이드</a>
+        <a href="../../guides/severance-tax-guide/index.html">퇴직금·퇴직소득세 가이드</a>
+        <a href="../../guides/gift-tax-guide/index.html">증여세·혼인출산 공제 가이드</a>
+        <a href="../../guides/weekly-holiday-allowance-guide/index.html">주휴수당·연차수당 가이드</a>
+      </nav>
+    </div>
+    <nav class="foot-legal" aria-label="사이트 정보">
+      <a href="../../about/index.html">소개</a>
+      <a href="../../privacy/index.html">개인정보처리방침</a>
+      <a href="../../terms/index.html">이용약관</a>
+      <a href="../../contact/index.html">문의</a>
+    </nav>
+    <p class="disclaimer">© 2026 Aidenblog. 이 사이트의 글과 계산기는 일반 정보 제공을 목적으로 하며 세무·법률 자문이 아닙니다. 계산 결과는 입력값과 2026년 12월 31일 기준 지방세법 제110조~제115조·제151조·시행령 제109조, 종합부동산세법 제7조~제10조의2(법률 제21224호, 2027년 시행 법률 제22153호), 농어촌특별세법 제5조를 바탕으로 한 예상치이므로, 실제 세액은 개별 사실관계와 2027년 시행령·입법 결과에 따라 달라질 수 있습니다. 위택스(wetax.go.kr)·홈택스(hometax.go.kr)·관할 지방자치단체·세무서·국세상담센터 126에서 확인하세요.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/property-tax-calculator.js?v=20261231a"></script>
+</body>
+</html>
