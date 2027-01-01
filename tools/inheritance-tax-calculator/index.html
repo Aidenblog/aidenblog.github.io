@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8XCD9KYJYY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-8XCD9KYJYY');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026~2027 상속세 계산기 — 기초 2억·일괄 5억·자녀 5,000만·배우자 5~30억·금융재산 2억·세율 10~50%·세대생략 할증 | Aidenblog 생활금융</title>
+<meta name="description" content="2026~2027년 기준 상속세 계산기. 총 상속재산과 채무·공과금·장례비용, 배우자 유무(법정상속분 자동·실제 상속액 직접 입력), 자녀 수, 순금융재산, 사전증여(상속인 10년·그 외 5년), 동거주택 상속공제, 세대생략 할증(30%·40%), 신고세액공제 3%를 반영해 상속세 과세가액·상속공제(일괄 5억 vs 기초 2억+인적공제 자동 선택, 배우자 5~30억, 금융재산 최대 2억, 동거주택 6억)·과세표준·세율 10~50%·최종 납부할 상속세·실효세율을 계산합니다. 재산 구간별·배우자 유무별 비교표까지 바로 확인하세요.">
+<meta name="keywords" content="상속세 계산기, 2026 상속세, 2027 상속세, 상속세 계산, 상속세율, 상속세 누진공제, 기초공제 2억, 일괄공제 5억, 자녀공제 5000만, 배우자 상속공제, 배우자 상속공제 5억 30억, 배우자 상속공제 한도, 법정상속분, 금융재산 상속공제, 금융재산 상속공제 2억, 순금융재산 20%, 동거주택 상속공제, 동거주택 상속공제 6억, 세대생략 할증, 세대생략 할증 30% 40%, 손자녀 상속세, 사전증여 합산, 사전증여 10년 5년, 증여세액 공제, 신고세액공제 3%, 상속세 신고기한 6개월, 상속세 분납, 상속세 연부연납 10년, 상속세 과세최저한 50만원, 상속세 공제 한도, 제24조 공제 한도, 장례비 500만 1000만, 상속세 및 증여세법 제19조 제26조 제27조 제28조, 법률 제22150호, 유산취득세, 자녀공제 5억, 상속세 개편, 배우자 단독 상속, 상속세 절세, 상속세 10억, 상속세 20억, 상속세 30억, 상속세 50억">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0e2a44">
+<link rel="canonical" href="https://aidenblog.github.io/tools/inheritance-tax-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aidenblog 생활금융">
+<meta property="og:title" content="2026~2027 상속세 계산기 — 기초 2억·일괄 5억·자녀 5,000만·배우자 5~30억·금융재산 2억·세율 10~50%·세대생략 할증">
+<meta property="og:description" content="총 상속재산·채무·장례비·배우자·자녀 수·순금융재산·사전증여·동거주택·세대생략 할증을 넣고 2027년 기준 상속세 과세가액, 상속공제(일괄 5억·배우자 5~30억·금융재산 2억·동거주택 6억), 과세표준, 최종 납부할 상속세와 재산 구간별·배우자 유무별 비교표를 1분 만에 확인하세요.">
+<meta property="og:url" content="https://aidenblog.github.io/tools/inheritance-tax-calculator/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261221e">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026~2027 상속세 계산기",
+  "url": "https://aidenblog.github.io/tools/inheritance-tax-calculator/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "상속세 및 증여세법(시행 2027.1.1. 법률 제22150호·시행령) 제13조·제14조·제18조·제19조·제20조·제21조·제22조·제23조의2·제24조·제25조·제26조·제27조·제28조·제69조 기준으로 상속세를 계산하는 무료 웹 계산기. 총 상속재산에서 채무·공과금·장례비용(500만~1,000만 원 보정)을 빼고 사전증여(상속인 10년·그 외 5년)를 더한 상속세 과세가액, 기초공제 2억 원 + 자녀 1인당 5,000만 원과 일괄공제 5억 원 중 큰 금액 자동 선택, 배우자 상속공제(법정상속지분 한도·최소 5억·최대 30억·실제 상속액 직접 입력), 금융재산 상속공제(순금융재산 20%·최대 2억 원), 동거주택 상속공제(6억 원 한도), 제24조 공제 한도, 과세표준(과세최저한 50만 원), 세율 10~50% 누진공제, 세대생략 할증 30%/40%, 증여세액 공제, 신고세액공제 3%를 반영해 최종 납부할 상속세·실효세율을 계산하고 재산 구간별·배우자 유무별 비교표를 보여줍니다.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "상속세는 언제부터 나오나요? 배우자와 자녀가 있으면 얼마까지 세금이 없나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "배우자와 자녀가 있으면 일괄공제 5억 원과 배우자 상속공제 최소 5억 원이 더해져 순상속재산 10억 원까지는 대부분 상속세가 0원입니다. 자세히 보면 기초공제 2억 원과 자녀 1인당 5,000만 원을 합친 금액과 일괄공제 5억 원 중 큰 금액을 고르고(상증세법 제18조·제20조·제21조), 배우자 상속공제는 실제 상속받은 금액·법정상속지분 한도·30억 원 중 가장 작은 금액이되 5억 원 미만이면 5억 원을 공제합니다(제19조). 배우자 없이 자녀만 있으면 5억 원, 배우자가 단독으로 상속받으면 일괄공제를 쓸 수 없어 기초공제 2억 원 + 배우자 공제 5억 원 = 7억 원이 최소 공제입니다. 예를 들어 총 상속재산 20억 원에 배우자와 자녀 2명, 장례비 500만 원, 순금융재산 2억 원이면 공제 13억 9,500만 원, 과세표준 6억 원, 최종 납부세액 1억 1,640만 원입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2026~2027년 상속세율과 공제는 바뀌었나요? 유산취득세·자녀공제 5억은 확정인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "확정된 법령 기준으로는 그대로입니다. 2026년 12월 22일 공포되어 2027년 1월 1일 시행되는 상속세 및 증여세법 개정(법률 제22150호)은 가업상속공제 개편(2027년 7월 1일 이후 상속분), 최대주주 상장주식 주가 누르기 평가(2028년 1월 1일 이후), 장애인신탁 증여세 불산입 한도 10억 원(2027년 1월 1일 이후), 가상자산사업자 금융재산 일괄조회(2027년 1월 1일 이후)를 담았을 뿐 세율(10~50%)·기초공제 2억 원·일괄공제 5억 원·자녀공제 1인당 5,000만 원·배우자 상속공제(5~30억 원)·금융재산 상속공제·동거주택 상속공제는 바꾸지 않았습니다. 유산취득세 전환(의안 2210618·2221818), 자녀공제 1인당 5억 원(2026년 8월 발의), 일괄공제 7억 원·배우자 최소공제 10억 원(의안 2213925), 최고세율 40% 인하(의안 2221801)는 모두 국회에 계류 중이라 2027년 1월 1일 기준으로는 적용되지 않습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "배우자 상속공제 5억~30억 원은 어떻게 정해지나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "배우자 상속공제는 실제 상속받은 금액, 법정상속지분 한도금액, 30억 원 중 가장 작은 금액입니다(상증세법 제19조 제1항). 한도금액 = (상속재산가액 − 공과금·채무 + 10년 이내 상속인 증여재산) × 배우자 법정상속분(− 배우자의 사전증여 과세표준)이고, 배우자 법정상속분은 자녀 1명이면 3/5(60%), 2명이면 3/7(42.86%), 3명이면 1/3(33.33%)입니다(민법 제1009조). 배우자가 실제 상속받은 금액이 없거나 5억 원 미만이면 5억 원을 공제하고, 한도금액이 5억 원 미만이어도 최소 5억 원을 공제합니다(제19조 제4항·국세청 해석). 5억 원을 넘는 공제를 받으려면 상속세 신고기한 다음 날부터 9개월이 되는 날까지 배우자 명의로 분할(등기·명의개서 포함)하고 세무서에 신고해야 합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "금융재산 상속공제는 얼마나 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "예금·주식·채권·보험금 등 금융재산에서 금융채무를 뺀 순금융재산이 2,000만 원 이하이면 전액, 2,000만 원을 넘으면 순금융재산의 20%와 2,000만 원 중 큰 금액을 공제하되 최대 2억 원까지 공제합니다(상증세법 제22조). 예를 들어 순금융재산 1억 원이면 2,000만 원, 5억 원이면 1억 원, 10억 원 이상이면 2억 원 한도가 적용됩니다. 금융재산은 총 상속재산에 이미 포함된 금액이므로 계산기에 총 상속재산과 순금융재산을 따로 넣습니다. 최대주주가 보유한 주식과 신고기한까지 신고하지 않은 타인 명의 금융재산은 공제 대상에서 빠집니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "동거주택 상속공제 요건과 한도는 무엇인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "피상속인과 상속인(직계비속과 대습상속을 받은 그 배우자)이 상속개시일부터 소급해 10년 이상 계속 같은 주택에서 동거했고(상속인이 미성년자인 기간은 제외), 10년 이상 1세대를 구성하면서 1세대 1주택에 해당했으며, 상속개시일 현재 상속인이 무주택자이거나 피상속인과 공동으로 1세대 1주택을 보유한 사람으로서 그 주택을 상속받은 경우에 상속주택가액(주택부수토지 포함, 주택에 담보된 피상속인 채무는 차감)의 100%를 공제합니다. 한도는 6억 원입니다(상증세법 제23조의2). 징집·취학·근무상 형편·질병 요양 등 시행령이 정한 사유로 동거하지 못한 기간은 동거 기간에 넣지 않습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "세대생략 할증은 얼마나 붙나요? 조부모가 손자녀에게 재산을 물려주면?",
+      "acceptedAnswer": { "@type": "Answer", "text": "상속인이나 수유자가 피상속인의 자녀가 아닌 직계비속(손자녀 등)이면 상속세 산출세액에 '그 상속인이 받은 재산 ÷ 상속재산(가산한 상속인 증여재산 포함)'의 비율을 곱한 금액의 30%를 가산합니다. 그 상속인이 미성년자이면서 받은 상속재산이 20억 원을 초과하면 40%를 가산합니다(상증세법 제27조). 대습상속은 할증 대상이 아닙니다. 예를 들어 배우자·자녀 없이 상속재산 15억 원 전부를 성년 손자녀가 받으면 과세표준 10억 원, 산출세액 2억 4,000만 원에 30% 할증 7,200만 원을 더한 3억 1,200만 원에서 신고세액공제 3%(936만 원)를 빼 3억 264만 원을 냅니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "사전증여가 있으면 상속세는 어떻게 달라지나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "상속개시일 전 10년 이내에 피상속인이 상속인에게 증여한 재산가액과 5년 이내에 상속인이 아닌 자에게 증여한 재산가액은 상속세 과세가액에 가산합니다(상증세법 제13조). 이미 낸 증여세는 상속세 산출세액에서 공제하되, 상속세 산출세액 × (가산한 증여재산의 과세표준 ÷ 상속세 과세표준)을 한도로 하고(제28조), 상속세 과세가액이 5억 원 이하이면 공제하지 않습니다. 예를 들어 총 상속재산 20억 원에 배우자·자녀 2명, 10년 전 자녀에게 증여한 1억 원(기납부 증여세 500만 원)이 있으면 과세가액 21억 원 → 상속공제 13억 5,714만 원 → 과세표준 7억 4,286만 원 → 산출세액 1억 6,286만 원 − 증여세액 공제 500만 원 − 신고세액공제 473만 원 = 1억 5,312만 원입니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "상속세 신고 기한과 분납·연부연납은 어떻게 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "상속세 과세표준 신고·납부 기한은 상속개시일이 속하는 달의 말일부터 6개월 이내입니다(상증세법 제67조, 피상속인이나 상속인이 외국에 주소를 두면 9개월). 기한 내 신고하면 (산출세액 + 세대생략 할증 − 증여세액 공제 등)의 3%를 신고세액공제로 뺍니다(제69조). 낼 세액이 1,000만 원을 넘으면 납부기한이 지난 뒤 2개월 이내에 분납할 수 있고(2,000만 원 이하면 1,000만 원 초과금, 2,000만 원 초과면 세액의 50% 이하), 2,000만 원을 넘으면 담보를 제공하고 연부연납을 신청해 일반 재산은 허가일부터 10년까지 나눠 낼 수 있습니다(제70조·제71조). 연부연납 가산금 이자율은 연 3.1%입니다(2025년 3월 21일 이후)." }
+    },
+    {
+      "@type": "Question",
+      "name": "배우자에게 더 많이 물려주면 상속세가 줄어드나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "네, 배우자 상속공제는 최대 30억 원까지 늘어나므로 법정상속지분 한도 안에서 배우자가 실제로 상속받는 금액을 늘리면 공제가 커집니다. 다만 법정상속지분 한도(자녀 1명 60%·2명 42.86%·3명 33.33%)를 넘는 부분은 공제되지 않고, 5억 원을 넘는 공제를 받으려면 상속세 신고기한 다음 날부터 9개월 안에 배우자 명의로 분할·신고해야 합니다. 예를 들어 아파트 15억 원을 배우자와 자녀 1명이 상속할 때 자녀가 모두 받아 배우자 실제 상속액이 0이면 공제 10억 원(일괄 5억 + 배우자 최소 5억)으로 8,730만 원을 내지만, 배우자가 법정지분 9억 원을 받으면 공제 14억 원으로 970만 원만 냅니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html" aria-label="Aidenblog 생활금융 홈">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Aidenblog 생활금융<small>환급금·절세·숨은돈 도구함</small></span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="../../index.html">홈</a>
+      <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+      <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+      <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+      <a href="../../guides/kpass/index.html">교통비 환급</a>
+      <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+      <a href="../../guides/wolse-tax-credit/index.html">월세 공제</a>
+      <a href="../../guides/pension-irp-tax-credit/index.html">연금·IRP</a>
+      <a href="../salary-calculator/index.html">실수령액 계산기</a>
+      <a href="../yearend-settlement-calculator/index.html">연말정산 계산기</a>
+      <a class="nav-cta" href="./index.html" aria-current="page">상속세 계산기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="tool-hero">
+    <div class="wrap">
+      <p class="breadcrumb" style="padding-top:0"><a href="../../index.html">홈</a><span>›</span>도구<span>›</span>상속세 계산기</p>
+      <h1>2026~2027 상속세 계산기</h1>
+      <p><strong>총 상속재산</strong>과 <strong>채무·공과금·장례비용</strong>, <strong>배우자 유무</strong>(법정상속분 자동 · 실제 상속액 직접 입력), <strong>자녀 수</strong>, <strong>순금융재산</strong>, <strong>사전증여</strong>(상속인 10년 · 그 외 5년), <strong>동거주택 상속공제</strong>, <strong>세대생략 할증</strong>을 넣으면 <strong>기초공제 2억 원·자녀 1인당 5,000만 원 vs 일괄공제 5억 원</strong> 가운데 유리한 공제를 자동으로 골라 <strong>배우자 상속공제(최소 5억·최대 30억)</strong>, <strong>금융재산 상속공제(최대 2억)</strong>, <strong>동거주택 상속공제(6억 한도)</strong>, <strong>제24조 공제 한도</strong>, <strong>세율 10~50%</strong>, <strong>세대생략 할증 30%/40%</strong>, <strong>증여세액 공제</strong>, <strong>신고세액공제 3%</strong>까지 반영한 예상 최종 납부 상속세와 실효세율을 계산합니다. 입력한 값은 서버로 전송되지 않고 이 브라우저에서만 계산됩니다.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="calc-layout">
+      <form class="calc-form" id="calcForm" novalidate>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+          <button type="button" class="link-btn" id="exampleBtn">예시값으로 채워보기</button>
+          <span style="color:#cbd5e1">·</span>
+          <button type="button" class="link-btn" id="resetBtn">입력 초기화</button>
+        </div>
+
+        <fieldset class="fieldset">
+          <legend>1. 상속재산과 차감 항목</legend>
+          <p class="fs-note">상속세는 <strong>상속재산의 시가 평가액</strong>에서 <strong>채무·공과금·장례비용</strong>을 뺀 금액(순상속재산)에 사전증여를 더해 과세가액을 만듭니다(상증세법 제13조·제14조).</p>
+          <div class="field-grid">
+            <div class="field full">
+              <label for="estate">총 상속재산 (시가 평가액)</label>
+              <div class="input-wrap">
+                <input type="number" id="estate" name="estate" inputmode="numeric" min="0" step="100" placeholder="예: 200000">
+                <span class="unit">만원</span>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn estate-preset" data-estate="30000">3억</button>
+                <button type="button" class="preset-btn estate-preset" data-estate="50000">5억</button>
+                <button type="button" class="preset-btn estate-preset" data-estate="100000">10억</button>
+                <button type="button" class="preset-btn estate-preset" data-estate="200000">20억</button>
+                <button type="button" class="preset-btn estate-preset" data-estate="300000">30억</button>
+                <button type="button" class="preset-btn estate-preset" data-estate="500000">50억</button>
+              </div>
+              <span class="hint">만원 단위로 입력하세요. 예: 1억 원 = 10000, 20억 원 = 200000. 부동산은 시가(감정가·매매사례가·보충적 평가액), 현금·예금·주식 등은 상속개시일 현재 평가액입니다. 배우자·자녀가 있으면 순상속재산 10억 원 안팎까지는 세금이 0원인 경우가 많습니다.</span>
+            </div>
+            <div class="field">
+              <label for="debt">채무 (빚·담보대출·미납금 등)</label>
+              <div class="input-wrap">
+                <input type="number" id="debt" name="debt" inputmode="numeric" min="0" step="1" placeholder="없으면 비워 두세요">
+                <span class="unit">만원</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="utility">공과금 (재산세·소득세·공공요금)</label>
+              <div class="input-wrap">
+                <input type="number" id="utility" name="utility" inputmode="numeric" min="0" step="1" placeholder="없으면 비워 두세요">
+                <span class="unit">만원</span>
+              </div>
+            </div>
+            <div class="field full">
+              <label for="funeral">장례비용 (실제 지출)</label>
+              <div class="input-wrap">
+                <input type="number" id="funeral" name="funeral" inputmode="numeric" min="0" step="10" placeholder="예: 500">
+                <span class="unit">만원</span>
+              </div>
+              <span class="hint">장례비는 실제 지출액이 <strong>500만 원 미만이면 500만 원, 1,000만 원을 넘으면 1,000만 원</strong>으로 인정됩니다(시행령 제9조 제2항). 봉안시설·자연장지 사용료(최대 500만 원 추가)는 반영하지 않았습니다. 장례를 치르지 않았거나 반영하지 않으려면 비워 두세요.</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>2. 배우자 · 자녀 수 (상속인 구성)</legend>
+          <p class="fs-note">배우자 유무와 자녀 수에 따라 <strong>일괄공제 5억 원</strong>, <strong>배우자 상속공제(최소 5억~최대 30억)</strong>, <strong>법정상속지분</strong>이 달라집니다.</p>
+          <div class="field-grid">
+            <div class="field full">
+              <span class="field-label">배우자 유무</span>
+              <div class="mode-toggle wrap" role="group" aria-label="배우자 유무">
+                <button type="button" class="mode-btn spouse-btn active" data-spouse="1" aria-pressed="true">배우자 있음 (법률상 혼인)</button>
+                <button type="button" class="mode-btn spouse-btn" data-spouse="0" aria-pressed="false">배우자 없음</button>
+              </div>
+              <span class="hint">사실혼 배우자는 상속인이 아니어서 배우자 상속공제 대상이 아닙니다.</span>
+            </div>
+            <div class="field full">
+              <label for="children">자녀 수 (태아 포함)</label>
+              <div class="input-wrap">
+                <input type="number" id="children" name="children" inputmode="numeric" min="0" max="20" step="1" value="2">
+                <span class="unit">명</span>
+              </div>
+              <div class="preset-row" style="margin-top:4px">
+                <span class="preset-label">빠른 선택</span>
+                <button type="button" class="preset-btn child-preset" data-child="0">0명</button>
+                <button type="button" class="preset-btn child-preset" data-child="1">1명</button>
+                <button type="button" class="preset-btn child-preset" data-child="2">2명</button>
+                <button type="button" class="preset-btn child-preset" data-child="3">3명</button>
+              </div>
+              <span class="hint">자녀 1명당 인적공제 5,000만 원(상증세법 제20조). 미성년자(1,000만 원 × 19세까지 연수)·65세 이상(5,000만 원)·장애인 공제는 반영하지 않았으므로 해당하면 실제 세액이 더 줄어듭니다.</span>
+            </div>
+            <div class="field full only-nochildren-spouse">
+              <span class="field-label">자녀가 없을 때 — 피상속인의 직계존속(부모) 생존 여부</span>
+              <div class="mode-toggle wrap" role="group" aria-label="직계존속 생존 여부">
+                <button type="button" class="mode-btn parent-btn active" data-parent="0" aria-pressed="true">직계존속 없음 (배우자 단독상속 · 지분 100% · 일괄공제 불가)</button>
+                <button type="button" class="mode-btn parent-btn" data-parent="1" aria-pressed="false">직계존속 있음 (배우자 지분 2/3 · 일괄공제 가능)</button>
+              </div>
+              <span class="hint">배우자만 상속인이면 일괄공제 5억 원을 쓸 수 없어 기초공제 2억 원만 적용됩니다(상증세법 제21조 제2항). 직계존속이 함께 상속받으면 일괄공제가 가능하고 배우자 법정상속분은 2/3입니다(직계존속이 한 분이면 3/5).</span>
+            </div>
+            <div class="field full only-spouse">
+              <span class="field-label">배우자가 실제 상속받는 금액</span>
+              <div class="mode-toggle wrap" role="group" aria-label="배우자 실제 상속액 입력 방식">
+                <button type="button" class="mode-btn spmode-btn active" data-spmode="auto" aria-pressed="true">법정상속분 자동 (순상속재산 × 배우자 지분)</button>
+                <button type="button" class="mode-btn spmode-btn" data-spmode="manual" aria-pressed="false">실제 상속액 직접 입력</button>
+              </div>
+              <span class="hint">배우자 법정상속분은 자녀 1명 3/5(60%) · 2명 3/7(42.86%) · 3명 1/3(33.33%)입니다(민법 제1009조). 배우자가 실제로 받는 금액이 법정지분과 다르면 직접 입력하세요. 실제 상속액이 5억 원 미만이면 5억 원, 법정지분 한도를 넘으면 한도까지만 공제됩니다.</span>
+            </div>
+            <div class="field full only-manual-spouse">
+              <label for="spouseActual">배우자가 실제 상속받은 금액</label>
+              <div class="input-wrap">
+                <input type="number" id="spouseActual" name="spouseActual" inputmode="numeric" min="0" step="100" placeholder="예: 90000 (9억 원)">
+                <span class="unit">만원</span>
+              </div>
+              <span class="hint">배우자가 상속받은 재산가액에서 배우자가 승계한 공과금·채무를 뺀 금액입니다. 사전증여재산은 포함하지 않습니다. 5억 원을 넘는 공제를 받으려면 상속세 신고기한 다음 날부터 9개월 안에 배우자 명의로 분할(등기·명의개서)하고 신고해야 합니다.</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>3. 금융재산 · 동거주택 · 세대생략 할증 (선택)</legend>
+          <div class="field-grid">
+            <div class="field full">
+              <label for="financial">순금융재산 (금융재산 − 금융채무)</label>
+              <div class="input-wrap">
+                <input type="number" id="financial" name="financial" inputmode="numeric" min="0" step="100" placeholder="예: 20000 (2억 원)">
+                <span class="unit">만원</span>
+              </div>
+              <span class="hint">총 상속재산에 <strong>이미 포함된</strong> 예금·주식·채권·보험금 등에서 금융채무를 뺀 금액입니다. 2,000만 원 이하면 전액, 넘으면 20%와 2,000만 원 중 큰 금액, 최대 2억 원까지 공제합니다(상증세법 제22조). 예: 1억 원 → 2,000만 원, 5억 원 → 1억 원, 10억 원 이상 → 2억 원.</span>
+            </div>
+            <div class="field full">
+              <label class="check-row" for="cohabit">
+                <input type="checkbox" id="cohabit" name="cohabit">
+                <span><strong>동거주택 상속공제 적용</strong> — 피상속인과 상속인(직계비속)이 <strong>10년 이상 같은 주택에서 동거</strong>하고 10년 이상 1세대 1주택을 유지했으며, 무주택 상속인(또는 공동명의 상속인)이 그 주택을 상속받은 경우에만 체크하세요. 주택가액의 100%, <strong>6억 원 한도</strong>입니다(상증세법 제23조의2).</span>
+              </label>
+            </div>
+            <div class="field full only-cohabit">
+              <label for="cohabitHouse">상속받는 동거주택 가액 (주택 + 부수토지 − 담보된 피상속인 채무)</label>
+              <div class="input-wrap">
+                <input type="number" id="cohabitHouse" name="cohabitHouse" inputmode="numeric" min="0" step="100" placeholder="예: 50000 (5억 원)">
+                <span class="unit">만원</span>
+              </div>
+              <span class="hint">6억 원을 넘으면 6억 원만 공제합니다. 요건을 충족하지 못하면 동거주택 상속공제를 받을 수 없으니 체크를 풀고 계산하세요.</span>
+            </div>
+            <div class="field full">
+              <label class="check-row" for="genSkip">
+                <input type="checkbox" id="genSkip" name="genSkip">
+                <span><strong>세대생략 할증 적용</strong> — 손자녀 등 <strong>피상속인의 자녀가 아닌 직계비속</strong>이 상속인일 때 체크하세요. 산출세액 × (그 상속인이 받은 재산 ÷ 상속재산) × <strong>30%</strong>, 미성년이면서 받은 상속재산이 <strong>20억 원을 초과</strong>하면 <strong>40%</strong>를 가산합니다(상증세법 제27조). 대습상속은 할증 대상이 아닙니다.</span>
+              </label>
+            </div>
+            <div class="field only-genskip">
+              <label for="genSkipReceived">손자녀(세대생략 상속인)가 받은 재산가액</label>
+              <div class="input-wrap">
+                <input type="number" id="genSkipReceived" name="genSkipReceived" inputmode="numeric" min="0" step="100" placeholder="예: 50000">
+                <span class="unit">만원</span>
+              </div>
+              <span class="hint">상속재산 중 그 상속인이 받았거나 받을 재산가액입니다(가산한 상속인 증여재산 포함).</span>
+            </div>
+            <div class="field only-genskip">
+              <label class="check-row" for="genSkipMinor">
+                <input type="checkbox" id="genSkipMinor" name="genSkipMinor">
+                <span><strong>미성년 손자녀</strong> (받은 재산이 20억 원을 초과하면 40% 할증)</span>
+              </label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>4. 사전증여 합산 · 신고세액공제 (선택)</legend>
+          <p class="fs-note">상속개시일 전 <strong>10년 이내 상속인</strong>에게 증여한 재산과 <strong>5년 이내 상속인이 아닌 자</strong>에게 증여한 재산은 상속세 과세가액에 가산합니다(상증세법 제13조). 이미 낸 증여세는 한도 안에서 상속세에서 공제합니다(제28조).</p>
+          <div class="field-grid">
+            <div class="field">
+              <label for="preGift">사전증여재산 합산액</label>
+              <div class="input-wrap">
+                <input type="number" id="preGift" name="preGift" inputmode="numeric" min="0" step="100" placeholder="없으면 비워 두세요">
+                <span class="unit">만원</span>
+              </div>
+              <span class="hint">상속세 과세가액에 더할 증여재산가액 합계입니다.</span>
+            </div>
+            <div class="field">
+              <label for="preGiftHeir">증여 상대 (합산 기간)</label>
+              <div class="select-wrap">
+                <select id="preGiftHeir" name="preGiftHeir">
+                  <option value="heir" selected>상속인에게 증여 (10년 이내)</option>
+                  <option value="nonheir">상속인이 아닌 자에게 증여 (5년 이내)</option>
+                </select>
+              </div>
+              <span class="hint">상속인에게 준 재산만 배우자 상속공제 한도와 세대생략 할증 분모에 더해집니다.</span>
+            </div>
+            <div class="field">
+              <label for="preGiftTaxPaid">기납부 증여세액 (증여 당시 산출세액)</label>
+              <div class="input-wrap">
+                <input type="number" id="preGiftTaxPaid" name="preGiftTaxPaid" inputmode="numeric" min="0" step="1" placeholder="예: 500 (500만 원)">
+                <span class="unit">만원</span>
+              </div>
+              <span class="hint">증여 당시 낸 증여세의 <strong>산출세액</strong>입니다. 상속세 산출세액 × (증여 과세표준 ÷ 상속세 과세표준)이 한도입니다.</span>
+            </div>
+            <div class="field">
+              <label for="preGiftTaxBase">증여 당시 과세표준 (모르면 비워 두세요)</label>
+              <div class="input-wrap">
+                <input type="number" id="preGiftTaxBase" name="preGiftTaxBase" inputmode="numeric" min="0" step="1" placeholder="비워 두면 자동 추정">
+                <span class="unit">만원</span>
+              </div>
+              <span class="hint">비워 두면 사전증여재산에서 직계비속 증여재산공제 5,000만 원을 뺀 금액으로 추정합니다(배우자 증여는 공제 6억 원 등 실제와 다를 수 있음).</span>
+            </div>
+            <div class="field full">
+              <label class="check-row" for="filingCredit">
+                <input type="checkbox" id="filingCredit" name="filingCredit" checked>
+                <span><strong>기한 내 신고 신고세액공제 3% 적용</strong> — 상속개시일이 속하는 달의 말일부터 6개월 이내에 신고하면 (산출세액 + 세대생략 할증 − 증여세액 공제 등)의 <strong>3%</strong>를 뺍니다(상증세법 제69조). 기한을 넘길 예정이면 체크를 풀어 보세요.</span>
+              </label>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+
+      <section class="calc-result" aria-label="상속세 계산 결과">
+        <div class="result-main" aria-live="polite">
+          <div class="label">예상 최종 납부 상속세 (신고세액공제 후)</div>
+          <div class="amount" id="resAmount">—</div>
+          <span class="res-badge mid" id="resBadge" style="display:none"></span>
+          <span class="res-badge floor" id="resBadge2" style="display:none"></span>
+          <div class="sub" id="resSub" style="margin-top:6px">총 상속재산(만원)을 입력하면 상속세 과세가액·공제·과세표준·최종 납부세액을 바로 계산합니다.</div>
+          <div class="result-refund" id="resBox" style="display:none"></div>
+        </div>
+
+        <div class="result-stats">
+          <div class="stat"><div class="k">상속세 과세가액</div><div class="v" id="statEstate">—</div></div>
+          <div class="stat"><div class="k">적용 상속공제 합계</div><div class="v" id="statDed">—</div></div>
+          <div class="stat"><div class="k">배우자 상속공제</div><div class="v" id="statSpouse">—</div></div>
+          <div class="stat"><div class="k">금융재산 상속공제</div><div class="v" id="statFin">—</div></div>
+          <div class="stat"><div class="k">상속세 과세표준</div><div class="v" id="statTaxable">—</div></div>
+          <div class="stat"><div class="k">적용 세율 구간</div><div class="v" id="statRate">—</div></div>
+          <div class="stat"><div class="k">산출세액 (세대생략 할증 포함)</div><div class="v" id="statTax">—</div></div>
+          <div class="stat"><div class="k">세대생략 할증세액</div><div class="v" id="statSurcharge">—</div></div>
+          <div class="stat"><div class="k">증여세액 공제</div><div class="v" id="statGiftCredit">—</div></div>
+          <div class="stat"><div class="k">신고세액공제 (3%)</div><div class="v" id="statFiling">—</div></div>
+          <div class="stat"><div class="k">실효세율 (납부세액 ÷ 상속세 과세가액)</div><div class="v" id="statEff">—</div></div>
+          <div class="stat"><div class="k">순상속재산 (차감 후·사전증여 전)</div><div class="v" id="statNet">—</div></div>
+        </div>
+
+        <div class="warnings" id="warnings" aria-live="polite"></div>
+
+        <div class="breakdown">
+          <h3>계산 상세 내역</h3>
+          <table>
+            <tbody id="breakdownBody"></tbody>
+          </table>
+        </div>
+
+        <div class="breakdown">
+          <h3>재산 구간별 비교 — 3억 · 5억 · 10억 · 20억 · 30억 · 50억</h3>
+          <div class="compare-wrap">
+            <table class="compare-table loan-compare">
+              <thead>
+                <tr><th>총 상속재산</th><th>상속공제</th><th>과세표준</th><th>산출세액<br>(할증 포함)</th><th>최종 납부세액</th><th>실효<br>세율</th></tr>
+              </thead>
+              <tbody id="estateBody"></tbody>
+            </table>
+          </div>
+          <p class="compare-note" id="estateNote"></p>
+        </div>
+
+        <div class="breakdown">
+          <h3>배우자 유무별 비교표 — 현재 조건</h3>
+          <div class="compare-wrap">
+            <table class="compare-table loan-compare">
+              <thead>
+                <tr><th>구분</th><th>배우자<br>상속공제</th><th>상속공제<br>합계</th><th>과세표준</th><th>최종<br>납부세액</th><th>배우자로<br>줄어든 세금</th></tr>
+              </thead>
+              <tbody id="spouseBody"></tbody>
+            </table>
+          </div>
+          <p class="compare-note" id="spouseNote"></p>
+        </div>
+
+        <div class="calc-notes">
+          <strong>이 계산기의 가정 (2027년 1월 1일 기준)</strong>
+          <ul>
+            <li><strong>근거 법령</strong> — 상속세 및 증여세법 [시행 2027.1.1. 법률 제22150호, 2026.12.22. 일부개정] 및 같은 법 시행령 [시행 2026.10.1. 대통령령 제36741호]. 2026년 12월 22일 공포된 개정은 가업상속공제(2027.7.1. 시행)·주가 누르기 상장주식 평가(2028.1.1. 시행)·장애인신탁 불산입 한도 10억 원(2027.1.1.)·가상자산사업자 금융재산 조회(2027.1.1.)가 중심이며, 이 계산기가 쓰는 세율(제26조)과 기초·인적·일괄·배우자·금융재산·동거주택 공제 금액은 바뀌지 않았습니다.</li>
+            <li><strong>상속세 과세가액(제13조·제14조)</strong> — 총 상속재산 − (채무 + 공과금 + 장례비용 인정액) + 사전증여재산. 차감액이 상속재산을 넘으면 초과액은 없는 것으로 봅니다. 장례비용은 직접 소요 금액을 500만 원 ~ 1,000만 원으로 보정했습니다(봉안시설·자연장지 사용료 최대 500만 원 추가는 미반영). 사전증여는 상속인 10년 이내·상속인이 아닌 자 5년 이내 증여분을 더합니다.</li>
+            <li><strong>기초공제·인적공제·일괄공제(제18조·제20조·제21조)</strong> — 기초공제 2억 원 + 자녀 1명당 5,000만 원과 일괄공제 5억 원 중 큰 금액을 자동으로 고릅니다. 배우자가 단독으로 상속받으면 일괄공제를 쓸 수 없어 기초공제 + 인적공제만 적용합니다. 미성년자(1,000만 원 × 19세까지 연수)·65세 이상(5,000만 원)·장애인 공제는 반영하지 않았습니다.</li>
+            <li><strong>배우자 상속공제(제19조·시행령 제17조)</strong> — min(실제 상속받은 금액, 법정상속지분 한도금액, 30억 원)이되 5억 원 미만이면 5억 원(한도금액이 5억 원 미만이어도 최소 5억 원). 한도금액 = (순상속재산 + 10년 이내 상속인 증여재산) × 배우자 법정상속분 − 배우자 사전증여 과세표준(0으로 가정). 법정상속분은 자녀 1명 3/5, 2명 3/7, 3명 3/9이며, 자녀가 없으면 배우자 단독 100% 또는 직계존속 동반 시 2/3로 계산합니다. '법정상속분 자동'은 배우자가 순상속재산을 지분대로 나눠 받는다고 가정한 값입니다. 배우자 상속공제 중 5억 원을 넘는 금액은 상속세 신고기한 다음 날부터 9개월 내 배우자 명의로 분할(등기·명의개서 포함)하고 신고해야 합니다(부득이한 사유 시 6개월 연장).</li>
+            <li><strong>금융재산 상속공제(제22조)</strong> — 순금융재산 2,000만 원 이하 전액, 2,000만 원 초과 시 max(순금융재산 × 20%, 2,000만 원), 한도 2억 원. 최대주주 주식·신고하지 않은 타인 명의 금융재산은 제외됩니다.</li>
+            <li><strong>동거주택 상속공제(제23조의2)</strong> — 상속주택가액(주택 + 부수토지 − 담보된 피상속인 채무)의 100%, 한도 6억 원. 10년 이상 동거·10년 이상 1세대 1주택·무주택 상속인 등 요건을 충족한다고 가정한 선택 항목입니다.</li>
+            <li><strong>상속공제 적용 한도(제24조)</strong> — 상속공제 합계는 상속세 과세가액에서 선순위가 아닌 자에 대한 유증·상속포기로 다음 순위가 받은 재산·가산한 증여재산가액(증여재산공제 차감, 상속세 과세가액 5억 원 초과 시)을 뺀 금액을 넘을 수 없습니다. 유증·상속포기는 반영하지 않았습니다.</li>
+            <li><strong>과세표준·과세최저한(제25조)·세율(제26조)</strong> — 과세표준 = 상속세 과세가액 − 상속공제. 과세표준 50만 원 미만이면 상속세를 부과하지 않습니다. 세율은 1억 원 이하 10%, 1억 초과~5억 원 이하 20%(누진공제 1,000만 원), 5억 초과~10억 원 이하 30%(6,000만 원), 10억 초과~30억 원 이하 40%(1억 6,000만 원), 30억 원 초과 50%(4억 6,000만 원)입니다.</li>
+            <li><strong>세대생략 할증(제27조)</strong> — 산출세액 × (그 상속인이 받은 재산 ÷ 상속재산[가산한 상속인 증여재산 포함]) × 30%, 미성년이면서 받은 상속재산이 20억 원을 초과하면 40%. 대습상속은 제외입니다.</li>
+            <li><strong>증여세액 공제(제28조)·신고세액공제(제69조)</strong> — 증여세액 공제 = min(기납부 증여세 산출세액, 상속세 산출세액 × 증여재산 과세표준 ÷ 상속세 과세표준). 상속세 과세가액 5억 원 이하이면 공제하지 않습니다. 신고세액공제 = (산출세액 + 세대생략 할증 − 증여세액 공제) × 3%.</li>
+            <li><strong>금액 처리</strong> — 산출세액·할증·증여세액 공제 한도·신고세액공제·배우자 한도는 원 미만 절사. 모든 입력은 만원 단위이며 원 단위로 환산해 계산했습니다. 실효세율은 최종 납부세액 ÷ 상속세 과세가액을 소수 둘째 자리로 반올림했습니다.</li>
+            <li><strong>미반영</strong> — 재산 평가(부동산 감정평가·보충적 평가), 감정평가수수료 공제(제25조 제1항 제2호), 미성년·65세 이상·장애인 공제, 재해손실 공제, 가업상속공제·영농상속공제, 유증·사인증여·상속포기, 추정상속재산(제15조)·보험금 간주상속재산(제10조), 비과세·과세가액 불산입 재산, 배우자 사전증여 과세표준, 신고불성실·납부지연 가산세, 연부연납 가산금·물납, 외국납부세액공제, 단기세액공제, 비거주자. 2026년 12월 2일 국회를 통과해 2026년 12월 22일 공포된 개정(법률 제22150호) 중 가업상속공제(2027.7.1.)·주가 누르기 평가(2028.1.1.)는 이 계산기 범위 밖입니다. 유산취득세 전환·자녀공제 1인당 5억 원·일괄공제 7억 원·배우자 최소공제 10억 원·최고세율 40% 인하는 국회 계류 중인 개정안으로 반영하지 않았습니다.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <aside class="ad-slot" aria-label="광고 영역">광고·제휴 링크 영역 (추후 애드센스 배치 예정)</aside>
+
+    <section class="section content-note">
+      <div class="section-head">
+        <h2>2026~2027 상속세, 공제받고 얼마를 내야 할까</h2>
+        <p>기초공제 2억 · 일괄공제 5억 · 자녀 1인당 5,000만 · 배우자 5~30억 · 금융재산 최대 2억 · 동거주택 6억 · 세율 10~50% · 세대생략 할증 30%/40% · 신고세액공제 3% · 신고기한 6개월</p>
+      </div>
+      <div class="article-body">
+        <p>상속세는 <strong>물려받는 재산 전체에 누진세율을 매기는 유산세 방식</strong>이다. 세금을 내는 사람은 상속인이지만, 세액은 피상속인의 재산과 상속인 구성(배우자·자녀·손자녀)으로 정해진다. 순서는 <strong>과세가액 → 상속공제 → 과세표준 → 세율 → 세액공제</strong>다. 2027년 1월 1일 기준으로 쓰는 법은 <strong>상속세 및 증여세법 [시행 2027.1.1. 법률 제22150호, 2026.12.22. 일부개정]</strong>이며, 2026년 12월 2일 국회를 통과한 개정(가업상속공제 개편·주가 누르기 평가·장애인신탁·가상자산 조사)은 세율과 일반 가정의 공제 금액을 바꾸지 않았다.</p>
+        <p>결론부터 정리하면 이렇다. <strong>배우자와 자녀가 있으면 최소 10억 원</strong>(일괄공제 5억 원 + 배우자 상속공제 최소 5억 원)까지 세금이 0원인 경우가 많다. 배우자가 없고 자녀만 있으면 5억 원, 배우자가 단독으로 상속받으면 일괄공제를 쓸 수 없어 7억 원(기초 2억 + 배우자 5억)이 최소 공제다. 다만 배우자 상속공제는 <strong>법정상속지분 한도와 30억 원 한도</strong>가 있고, 5억 원을 넘는 금액은 <strong>신고기한 다음 날부터 9개월 안에 배우자 명의로 분할·신고</strong>해야 한다. 이 계산기는 재산·채무·장례비·배우자·자녀 수·금융재산·사전증여·동거주택·세대생략 할증을 넣어 이 계산을 바로 해 준다.</p>
+
+        <h2>1. 상속세 계산 6단계 — 20억 원 사례로 보기</h2>
+        <div class="info-box">
+          <h3>상속세 계산 흐름</h3>
+          <ul>
+            <li><b>① 순상속재산</b> — 총 상속재산 − 채무 − 공과금 − 장례비용(500만~1,000만 원 인정)</li>
+            <li><b>② 상속세 과세가액</b> — 순상속재산 + 사전증여(상속인 10년·그 외 5년 이내)</li>
+            <li><b>③ 상속공제</b> — 기초 2억+자녀 5,000만 vs <b>일괄 5억</b> 중 큰 금액 + <b>배우자 5~30억</b> + <b>금융재산 최대 2억</b> + <b>동거주택 6억</b> (제24조 한도)</li>
+            <li><b>④ 과세표준</b> — 상속세 과세가액 − 상속공제. <b>50만 원 미만이면 미부과</b></li>
+            <li><b>⑤ 산출세액</b> — 과세표준 × 세율(10~50%) − 누진공제. 손자녀 상속이면 <b>세대생략 할증 30%/40%</b></li>
+            <li><b>⑥ 세액공제</b> — 증여세액 공제(한도 있음) − 기한 내 신고 시 <b>3%</b> 신고세액공제</li>
+          </ul>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>단계</th><th>계산식</th><th>예시 — 총 상속재산 20억 원 · 배우자 + 자녀 2명 · 장례비 500만 원 · 순금융재산 2억 원</th></tr></thead>
+            <tbody>
+              <tr><td>① 순상속재산</td><td>총 상속재산 − 채무·공과금·장례비</td><td>20억 − 500만 = <strong>19억 9,500만 원</strong></td></tr>
+              <tr><td>② 상속세 과세가액</td><td>순상속재산 + 사전증여</td><td>사전증여 없음 → <strong>19억 9,500만 원</strong></td></tr>
+              <tr><td>③-1 기본 공제</td><td>기초 2억 + 자녀 5,000만×2 = 3억 vs 일괄 5억</td><td>일괄공제 <strong>5억 원</strong></td></tr>
+              <tr><td>③-2 배우자 상속공제</td><td>실제 상속액 · 법정지분 한도(3/7) · 30억 중 작은 금액</td><td>19억 9,500만 × 3/7 = <strong>8억 5,500만 원</strong></td></tr>
+              <tr><td>③-3 금융재산 상속공제</td><td>순금융재산 × 20%(최대 2억)</td><td>2억 × 20% = <strong>4,000만 원</strong></td></tr>
+              <tr><td>③-4 상속공제 합계</td><td>5억 + 8억 5,500만 + 4,000만</td><td><strong>13억 9,500만 원</strong></td></tr>
+              <tr><td>④ 과세표준</td><td>19억 9,500만 − 13억 9,500만</td><td><strong>6억 원</strong></td></tr>
+              <tr><td>⑤ 산출세액</td><td>6억 × 30% − 6,000만 원</td><td><strong>1억 2,000만 원</strong></td></tr>
+              <tr><td>⑥ 신고세액공제</td><td>1억 2,000만 × 3%</td><td>− 360만 원</td></tr>
+              <tr><td>최종 납부세액</td><td>⑤ − ⑥</td><td><strong>1억 1,640만 원</strong> (실효세율 5.83%)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>같은 조건에서 배우자가 없다면 공제는 일괄 5억 원 + 금융재산 4,000만 원 = 5억 4,000만 원으로 줄고, 과세표준 14억 5,500만 원 × 40% − 1억 6,000만 원 = 4억 2,200만 원, 신고세액공제 1,266만 원을 빼 <strong>4억 934만 원</strong>을 낸다. 배우자 상속공제 하나로 세금이 <strong>2억 9,294만 원</strong> 줄어드는 셈이다.</p>
+
+        <h2>2. 상속공제 한눈에 보기 — 기초 2억 · 일괄 5억 · 자녀 5,000만</h2>
+        <p>상속공제는 과세가액에서 빼는 금액이라 <strong>공제가 1억 원 늘면 세금은 최대 5,000만 원</strong> 줄어든다. 크게 ① 기본 공제(기초·인적·일괄), ② 배우자 상속공제, ③ 금융재산 상속공제, ④ 동거주택 상속공제로 나뉘고, 모두 <strong>제24조 공제 적용 한도</strong>(상속세 과세가액) 안에서만 공제된다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>공제</th><th>금액</th><th>핵심 조건</th><th>근거</th></tr></thead>
+            <tbody>
+              <tr><td>기초공제</td><td><strong>2억 원</strong></td><td>누구나</td><td>제18조</td></tr>
+              <tr><td>인적공제</td><td>자녀 1명당 <strong>5,000만 원</strong></td><td>미성년자(1,000만×19세까지 연수)·65세 이상 5,000만·장애인 별도(계산기 미반영)</td><td>제20조</td></tr>
+              <tr><td>일괄공제</td><td><strong>5억 원</strong></td><td>기초+인적 합계와 큰 금액 선택. <strong>배우자 단독 상속은 불가</strong></td><td>제21조</td></tr>
+              <tr><td>배우자 상속공제</td><td><strong>5억 ~ 30억 원</strong></td><td>실제 상속액·법정지분 한도·30억 중 작은 금액, 5억 미만이면 5억. 5억 초과분은 9개월 내 분할·신고</td><td>제19조</td></tr>
+              <tr><td>금융재산 상속공제</td><td>최대 <strong>2억 원</strong></td><td>순금융재산 2,000만 원 이하 전액, 초과 시 20%와 2,000만 원 중 큰 금액</td><td>제22조</td></tr>
+              <tr><td>동거주택 상속공제</td><td>최대 <strong>6억 원</strong></td><td>10년 이상 동거·10년 이상 1세대 1주택·무주택 상속인이 상속</td><td>제23조의2</td></tr>
+              <tr><td>공제 적용 한도</td><td>과세가액 한도</td><td>과세가액 5억 초과 시 가산 증여재산가액(증여재산공제 차감)은 한도에서 제외</td><td>제24조</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>기초공제와 인적공제를 합친 금액이 5억 원보다 적으면 <strong>일괄공제 5억 원</strong>을 고르는 것이 유리하다. 자녀가 6명(5,000만 원 × 6 = 3억 원 + 기초 2억 원 = 5억 원)을 넘으면 항목별 공제가 더 커진다. 반대로 <strong>배우자가 단독으로 상속받으면 일괄공제를 쓸 수 없어</strong> 기초공제 2억 원과 인적공제만 적용하고, 대신 배우자 상속공제(최소 5억 원~최대 30억 원)가 붙는다.</p>
+        <p class="tip">자녀가 미성년자이거나 65세 이상 부모가 상속인 또는 동거가족이면 인적공제가 더 붙는다(미성년자 1,000만 원 × 19세까지 연수, 65세 이상 5,000만 원, 장애인 1,000만 원 × 기대여명 연수). 이 계산기는 자녀 1명당 5,000만 원만 반영하므로 해당하면 실제 세액이 계산 결과보다 낮아진다.</p>
+
+        <h2>3. 배우자 상속공제 — 최소 5억 · 최대 30억, 법정상속지분 한도</h2>
+        <p>배우자 상속공제는 상속세 부담을 가장 크게 줄이는 공제다. 공식은 <strong>min(배우자가 실제 상속받은 금액, 법정상속지분 한도금액, 30억 원)</strong>이고, 배우자가 실제로 받은 금액이 없거나 <strong>5억 원 미만이면 5억 원</strong>을 공제한다(제19조 제4항). 한도금액이 5억 원 미만으로 계산돼도 최소 5억 원은 공제된다(국세청 해석).</p>
+        <div class="info-box">
+          <h3>한도금액 계산식 (제19조 제1항 제1호, 시행령 제17조)</h3>
+          <ul>
+            <li><b>한도금액 = (A + C) × D − E</b></li>
+            <li><b>A</b> — 상속으로 얻은 자산총액 − 비과세·과세가액 불산입 재산 − 공과금·장례비·채무 (= 순상속재산)</li>
+            <li><b>C</b> — 상속개시일 전 10년 이내에 <b>상속인에게 증여한 재산가액</b> (상속인이 아닌 자에게 준 재산은 제외)</li>
+            <li><b>D</b> — 민법 제1009조 <b>배우자 법정상속분</b> (배우자 1.5 : 자녀·직계존속 각 1)</li>
+            <li><b>E</b> — 배우자가 사전증여받은 재산의 증여세 과세표준 (계산기는 0으로 가정)</li>
+          </ul>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>상속인 구성</th><th>배우자 법정상속분</th><th>49억 원일 때 배우자 한도</th><th>실제 상속액별 배우자 공제</th></tr></thead>
+            <tbody>
+              <tr><td>배우자 + 자녀 1명</td><td><strong>3/5 (60%)</strong></td><td>29억 4,000만 원</td><td>실제 9억 → 9억 / 실제 40억 → 29억 4,000만</td></tr>
+              <tr><td>배우자 + 자녀 2명</td><td><strong>3/7 (42.86%)</strong></td><td><strong>21억 원</strong></td><td>실제 12억 → 12억 / 실제 25억 → 21억 / 실제 3억 → <strong>5억(최소)</strong></td></tr>
+              <tr><td>배우자 + 자녀 3명</td><td><strong>1/3 (33.33%)</strong></td><td>16억 3,333만 원</td><td>실제 20억 → 16억 3,333만</td></tr>
+              <tr><td>배우자 + 자녀 4명</td><td>3/11 (27.27%)</td><td>13억 3,636만 원</td><td>실제 20억 → 13억 3,636만</td></tr>
+              <tr><td>자녀 없음 + 직계존속(부모)</td><td>2/3 (66.67%)</td><td>32억 6,666만 원</td><td>—</td></tr>
+              <tr><td>자녀·직계존속 없음(배우자 단독)</td><td>100%</td><td>49억 원(단, 30억 한도)</td><td>실제 40억 → 30억(한도)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>예를 들어 아파트 15억 원을 배우자와 자녀 1명이 상속할 때, 자녀가 전부 받아 배우자의 실제 상속액이 0이면 공제는 일괄 5억 + 배우자 5억 = 10억 원으로 과세표준 5억 원, 산출세액 9,000만 원, 신고세액공제 270만 원을 빼 <strong>8,730만 원</strong>을 낸다. 반대로 배우자가 법정지분 9억 원을 받으면 공제 5억 + 9억 = 14억 원, 과세표준 1억 원, <strong>970만 원</strong>만 낸다. 배우자에게 법정지분 안에서 더 물려주는 것이 절세의 핵심인 이유다.</p>
+        <p class="tip"><strong>분할·신고 기한</strong> — 배우자 상속공제 중 5억 원을 넘는 금액은 상속세 과세표준 신고기한(상속개시일이 속한 달의 말일부터 6개월)의 <strong>다음 날부터 9개월</strong>이 되는 날까지 배우자의 상속재산을 분할(등기·등록·명의개서 포함)하고 그 사실을 세무서에 신고해야 적용된다(제19조 제2항). 소송·심판청구 등 부득이한 사유가 있으면 그 사유가 끝난 날 다음 날부터 6개월까지 연장된다. 최소 5억 원 공제는 분할과 관계없이 받을 수 있다.</p>
+
+        <h2>4. 금융재산·동거주택 상속공제 — 최대 2억 원·6억 원</h2>
+        <p><strong>금융재산 상속공제</strong>는 예금·적금·주식·채권·보험금 등 금융재산에서 금융채무를 뺀 <strong>순금융재산</strong>을 기준으로 한다(제22조). 순금융재산이 2,000만 원 이하이면 전액, 2,000만 원을 넘으면 <strong>순금융재산의 20%와 2,000만 원 중 큰 금액</strong>을 공제하되 <strong>2억 원</strong>이 한도다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>순금융재산</th><th>금융재산 상속공제</th><th>설명</th></tr></thead>
+            <tbody>
+              <tr><td>1,500만 원</td><td>1,500만 원</td><td>2,000만 원 이하 → 전액</td></tr>
+              <tr><td>2,000만 원</td><td>2,000만 원</td><td>전액</td></tr>
+              <tr><td>5,000만 원</td><td>2,000만 원</td><td>20%(1,000만 원)보다 2,000만 원이 큼</td></tr>
+              <tr><td>1억 원</td><td>2,000만 원</td><td>20% = 2,000만 원</td></tr>
+              <tr><td>5억 원</td><td>1억 원</td><td>20%</td></tr>
+              <tr><td>10억 원</td><td>2억 원</td><td>20% = 2억 원(한도)</td></tr>
+              <tr><td>15억 원</td><td>2억 원</td><td>한도 2억 원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>동거주택 상속공제</strong>는 부모와 10년 이상 함께 살던 무주택 자녀가 그 집을 물려받을 때 주택가액(주택 + 부수토지 − 담보된 피상속인 채무)의 100%를 <strong>6억 원 한도</strong>로 공제한다(제23조의2). ① 피상속인과 상속인(직계비속과 대습상속을 받은 그 배우자)이 상속개시일부터 소급해 10년 이상(상속인이 미성년자인 기간 제외) 같은 주택에서 동거, ② 10년 이상 1세대를 구성하면서 1세대 1주택 유지, ③ 상속개시일 현재 무주택자이거나 피상속인과 공동으로 1세대 1주택을 보유한 상속인이 상속받은 주택이어야 한다. 징집·취학·근무상 형편·질병 요양 등 시행령이 정한 사유로 함께 살지 못한 기간은 동거 기간에 넣지 않는다.</p>
+
+        <h2>5. 상속세 세율표와 누진공제 — 10%에서 50%까지 5단계</h2>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>과세표준</th><th>세율</th><th>누진공제</th><th>산출세액 계산식</th></tr></thead>
+            <tbody>
+              <tr><td>1억 원 이하</td><td>10%</td><td>없음</td><td>과세표준 × 10%</td></tr>
+              <tr><td>1억 원 초과 ~ 5억 원 이하</td><td>20%</td><td>1,000만 원</td><td>과세표준 × 20% − 1,000만 원</td></tr>
+              <tr><td>5억 원 초과 ~ 10억 원 이하</td><td>30%</td><td>6,000만 원</td><td>과세표준 × 30% − 6,000만 원</td></tr>
+              <tr><td>10억 원 초과 ~ 30억 원 이하</td><td>40%</td><td>1억 6,000만 원</td><td>과세표준 × 40% − 1억 6,000만 원</td></tr>
+              <tr><td>30억 원 초과</td><td>50%</td><td>4억 6,000만 원</td><td>과세표준 × 50% − 4억 6,000만 원</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>상속세율은 증여세와 같은 세율표(제26조·제56조)로 2010년 이후 10~50% 5단계가 유지되고 있다. 2024년 정부안(최고세율 40%·구간 축소)은 국회에서 부결됐고, 2026년 12월 기준으로도 최고세율 인하안(의안 2221801)은 계류 중이다. 과세표준 50만 원 미만이면 상속세를 부과하지 않는다(제25조 제2항).</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>총 상속재산 (배우자 + 자녀 2명, 채무·금융재산 없음)</th><th>상속공제</th><th>과세표준</th><th>산출세액</th><th>신고세액공제 3% 후</th><th>실효세율</th></tr></thead>
+            <tbody>
+              <tr><td>5억 원</td><td>5억 원</td><td>0원</td><td>0원</td><td><strong>0원</strong></td><td>0%</td></tr>
+              <tr><td>10억 원</td><td>10억 원</td><td>0원</td><td>0원</td><td><strong>0원</strong></td><td>0%</td></tr>
+              <tr><td>15억 원</td><td>11억 4,285만 원</td><td>3억 5,714만 원</td><td>6,142만 원</td><td><strong>5,958만 5,714원</strong></td><td>3.97%</td></tr>
+              <tr><td>20억 원</td><td>13억 5,714만 원</td><td>6억 4,285만 원</td><td>1억 3,285만 원</td><td><strong>1억 2,887만 1,428원</strong></td><td>6.44%</td></tr>
+              <tr><td>30억 원</td><td>17억 8,571만 원</td><td>12억 1,428만 원</td><td>3억 2,571만 원</td><td><strong>3억 1,594만 2,858원</strong></td><td>10.53%</td></tr>
+              <tr><td>50억 원</td><td>26억 4,285만 원</td><td>23억 5,714만 원</td><td>7억 8,285만 원</td><td><strong>7억 5,937만 1,429원</strong></td><td>15.19%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>15억 원에서 공제가 11억 4,285만 원으로 뛰는 이유는 배우자 상속공제가 최소 5억 원에서 법정지분만큼(15억 × 3/7 = 6억 4,285만 원) 늘어나기 때문이다. 배우자 없이 자녀 2명만 상속하면 같은 10억 원에도 과세표준 5억 원, <strong>8,730만 원</strong>을 내고, 20억 원이면 <strong>4억 2,680만 원</strong>을 낸다. 재산 규모가 10억~30억 원 구간일 때 배우자·자녀 공제의 효과가 가장 크다.</p>
+
+        <h2>6. 세대생략 할증 — 손자녀가 물려받으면 산출세액의 30%, 미성년·20억 초과 40%</h2>
+        <p>조부모가 자녀 세대를 건너뛰고 손자녀에게 직접 물려주면 세대가 한 번 건너뛴 만큼 세금이 줄어드는 것을 막기 위해 <strong>세대생략 할증</strong>을 매긴다(제27조). 상속인이나 수유자가 피상속인의 자녀가 아닌 직계비속이면 <strong>산출세액 × (그 상속인이 받은 재산 ÷ 상속재산) × 30%</strong>를 가산하고, 그 상속인이 미성년자이면서 받은 상속재산이 <strong>20억 원을 초과</strong>하면 <strong>40%</strong>를 가산한다.</p>
+        <p>재산가액에 30%·40%를 곱하는 세율이 아니라 <strong>일반 세율로 구한 산출세액에 비율을 곱한 뒤 할증</strong>하는 구조다. 분모인 상속재산에는 제13조에 따라 상속재산에 가산한 증여재산 중 상속인(손자녀)이 받은 증여재산이 포함된다. 대습상속(상속인이 될 직계비속이 먼저 사망해 그 자녀가 대신 상속)은 할증하지 않는다.</p>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>사례</th><th>과세표준</th><th>산출세액</th><th>할증</th><th>신고세액공제 3% 후</th></tr></thead>
+            <tbody>
+              <tr><td>성년 손자녀가 15억 원 전부 상속</td><td>10억 원</td><td>2억 4,000만 원</td><td>30% · 7,200만 원</td><td><strong>3억 264만 원</strong></td></tr>
+              <tr><td>성년 손자녀가 15억 원 중 7억 5,000만 원 상속</td><td>10억 원</td><td>2억 4,000만 원</td><td>30% × 1/2 · 3,600만 원</td><td><strong>2억 6,772만 원</strong></td></tr>
+              <tr><td>미성년 손자녀가 25억 원 중 20억 원 상속</td><td>20억 원</td><td>6억 4,000만 원</td><td>30% · 1억 9,200만 원</td><td><strong>7억 6,979만 2,000원</strong></td></tr>
+              <tr><td>미성년 손자녀가 20억 원 초과 상속</td><td>20억 원</td><td>6억 4,000만 원</td><td>40% · 약 2억 481만 원</td><td><strong>8억 1,946만 원대</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>7. 사전증여 합산과 증여세액 공제 — 10년·5년</h2>
+        <p>상속세는 죽기 전에 나눠 준 재산까지 되짚는다. 상속개시일 전 <strong>10년 이내</strong>에 피상속인이 <strong>상속인</strong>에게 증여한 재산가액과 <strong>5년 이내</strong>에 <strong>상속인이 아닌 자</strong>에게 증여한 재산가액을 상속세 과세가액에 가산한다(제13조). 이미 낸 증여세는 상속세 산출세액에서 빼 주는데, <strong>상속세 산출세액 × (가산한 증여재산의 과세표준 ÷ 상속세 과세표준)</strong>을 한도로 한다(제28조 제2항). 상속세 과세가액이 5억 원 이하이면 증여세액을 공제하지 않는다.</p>
+        <div class="info-box">
+          <h3>계산 예시 — 총 상속재산 20억 원(배우자 + 자녀 2명) + 10년 전 자녀 증여 1억 원(기납부 증여세 500만 원)</h3>
+          <ul>
+            <li>상속세 과세가액: 20억 원 + 1억 원 = <b>21억 원</b></li>
+            <li>상속공제: 일괄 5억 원 + 배우자 8억 5,714만 원(21억 원 × 3/7) = <b>13억 5,714만 원</b></li>
+            <li>과세표준: 21억 원 − 13억 5,714만 원 = <b>7억 4,286만 원</b> → 산출세액 <b>1억 6,286만 원</b></li>
+            <li>증여세액 공제: 1억 6,286만 원 × 증여 과세표준 5,000만 원 ÷ 7억 4,286만 원 ≈ 1,096만 원 한도 → 낸 세액 <b>500만 원</b> 공제</li>
+            <li>신고세액공제 3%: (1억 6,286만 원 − 500만 원) × 3% = <b>473만 원</b></li>
+            <li>최종 납부세액: <b>1억 5,312만 원</b></li>
+          </ul>
+        </div>
+        <p class="tip">증여세 과세표준을 모르면 계산기가 사전증여재산에서 직계비속 증여재산공제 5,000만 원을 뺀 금액으로 추정한다. 배우자에게 증여한 재산이면 공제 한도가 6억 원이라 실제 과세표준이 더 작을 수 있으므로, 증여세 신고서에 적힌 과세표준을 알고 있다면 직접 입력하는 것이 정확하다. 증여자(아버지·어머니)가 직계존속이면 그 배우자의 증여도 같은 사람에게 받은 것으로 합산한다.</p>
+
+        <h2>8. 신고·납부 — 6개월 기한, 3% 신고세액공제, 분납·연부연납·물납</h2>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>구분</th><th>내용</th></tr></thead>
+            <tbody>
+              <tr><td>신고·납부 기한</td><td>상속개시일이 속하는 달의 말일부터 <strong>6개월</strong> 이내(외국 주소 9개월, 제67조). 예: 2027년 1월에 사망하면 2027년 7월 31일(토요일이면 다음 평일)</td></tr>
+              <tr><td>신고세액공제</td><td>기한 내 신고 시 (산출세액 + 세대생략 할증 − 증여세액 공제 등) × <strong>3%</strong>(제69조)</td></tr>
+              <tr><td>분납</td><td>낼 세액 1,000만 원 초과 시 기한이 지난 뒤 2개월 이내. 2,000만 원 이하면 1,000만 원 초과금, 2,000만 원 초과면 세액의 50% 이하(제70조 제2항)</td></tr>
+              <tr><td>연부연납</td><td>낼 세액 2,000만 원 초과 시 담보 제공·신청. 일반 재산은 허가일부터 <strong>10년</strong>(가업상속재산은 20년), 각 회분 1,000만 원 초과. 가산금 이자율 연 3.1%(2025.3.21. 이후)</td></tr>
+              <tr><td>물납</td><td>부동산·유가증권으로 낼 수 있음. 납부세액이 상속재산 중 금전·예금·채권 등 금융재산 가액을 넘을 때 신청(제73조)</td></tr>
+              <tr><td>가산세</td><td>무신고 20%·과소신고 10%(부정행위 40%) 신고불성실 가산세, 납부지연 가산세(일 0.022%)</td></tr>
+              <tr><td>문의</td><td>국세상담센터 126 · 홈택스(hometax.go.kr) 상속세 신고 · 관할 세무서</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>9. 상속세 절세 체크리스트</h2>
+        <div class="info-box">
+          <h3>신고 전에 꼭 챙길 6가지</h3>
+          <ul>
+            <li><b>배우자에게 법정지분만큼 상속</b> — 배우자 상속공제가 최대 30억 원까지 늘어난다. 5억 원 초과분은 신고기한 다음 날부터 9개월 안에 배우자 명의로 분할·신고(등기·명의개서 포함)</li>
+            <li><b>채무·공과금·장례비 증빙</b> — 금융기관 채무 증명서, 카드·계좌 영수증으로 실제 지출을 남긴다. 장례비는 500만~1,000만 원, 봉안시설 사용료는 최대 500만 원까지 추가 인정</li>
+            <li><b>금융재산 상속공제</b> — 예금·주식·보험금 등 순금융재산의 20%, 최대 2억 원. 신고기한까지 신고해야 공제된다</li>
+            <li><b>동거주택 상속공제</b> — 10년 이상 동거한 무주택 자녀가 집을 물려받으면 6억 원 한도. 주민등록표상 동거·1세대 1주택 기간 증빙을 확인</li>
+            <li><b>사전증여는 10년 주기·증여재산공제와 함께 설계</b> — 증여재산공제(자녀 5,000만 원·배우자 6억 원·혼인·출산 1억 원)를 활용하되, 10년 안에 준 재산은 상속세 과세가액에 다시 합산되는 것을 기억</li>
+            <li><b>감정평가수수료·미성년·장애인·65세 이상 공제</b> — 이 계산기가 반영하지 않은 항목이므로 해당하면 신고 시 빠뜨리지 않는다</li>
+          </ul>
+        </div>
+
+        <h2>10. 2026~2027 개정 — 확정된 것과 아직 법이 아닌 것</h2>
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>구분</th><th>내용</th><th>적용 시점</th></tr></thead>
+            <tbody>
+              <tr><td>확정(법률 제22150호, 2026.12.22. 공포)</td><td>가업상속공제 개편 — 피상속인 경영 20년 이상, 한도 경영연수 × 20억 원(최대 1,000억 원), 사후관리 10년</td><td>2027년 7월 1일 이후 상속분</td></tr>
+              <tr><td>확정</td><td>최대주주 상장주식 '주가 누르기' 평가 — 시가가 순자산가치의 80% 미만이고 예외에 해당하지 않으면 보충적 평가</td><td>2028년 1월 1일 이후 상속·증여분</td></tr>
+              <tr><td>확정</td><td>장애인신탁 증여세 과세가액 불산입 한도 5억 → 10억 원, 해외 상장 추진 주식 평가, 가상자산사업자 금융재산 일괄조회</td><td>2027년 1월 1일</td></tr>
+              <tr><td>그대로(변경 없음)</td><td>세율 10~50%, 기초공제 2억, 일괄공제 5억, 자녀공제 1인당 5,000만, 배우자 상속공제 5~30억, 금융재산·동거주택 상속공제, 10년 합산</td><td>—</td></tr>
+              <tr><td>미통과(계류)</td><td>유산취득세 전환(의안 2210618·2221818), 자녀공제 1인당 5억 원, 일괄공제 7억·배우자 최소공제 10억(의안 2213925), 최고세율 40%(의안 2221801)</td><td>법률 아님(2027-01-01 기준)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tip">"자녀 1인당 5억 원 공제", "일괄공제 10억 원", "유산취득세 전환"은 아직 법이 아니다. 상속을 앞두고 있다면 기사 제목 대신 국가법령정보센터의 시행 중 조문과 이 계산기를 기준으로 준비하고, 국회 처리 상황은 국회 의안정보시스템에서 확인하는 것이 안전하다.</p>
+
+        <h2>11. 자주 묻는 질문</h2>
+        <p class="faq-q">Q. 상속세는 언제부터 나오나요? 배우자와 자녀가 있으면 얼마까지 세금이 없나요?</p>
+        <p class="faq-a">배우자와 자녀가 있으면 일괄공제 5억 원과 배우자 상속공제 최소 5억 원이 더해져 순상속재산 10억 원까지는 대부분 상속세가 0원입니다. 자세히 보면 기초공제 2억 원과 자녀 1인당 5,000만 원을 합친 금액과 일괄공제 5억 원 중 큰 금액을 고르고(상증세법 제18조·제20조·제21조), 배우자 상속공제는 실제 상속받은 금액·법정상속지분 한도·30억 원 중 가장 작은 금액이되 5억 원 미만이면 5억 원을 공제합니다(제19조). 배우자 없이 자녀만 있으면 5억 원, 배우자가 단독으로 상속받으면 일괄공제를 쓸 수 없어 기초공제 2억 원 + 배우자 공제 5억 원 = 7억 원이 최소 공제입니다. 예를 들어 총 상속재산 20억 원에 배우자와 자녀 2명, 장례비 500만 원, 순금융재산 2억 원이면 공제 13억 9,500만 원, 과세표준 6억 원, 최종 납부세액 1억 1,640만 원입니다.</p>
+        <p class="faq-q">Q. 2026~2027년 상속세율과 공제는 바뀌었나요? 유산취득세·자녀공제 5억은 확정인가요?</p>
+        <p class="faq-a">확정된 법령 기준으로는 그대로입니다. 2026년 12월 22일 공포되어 2027년 1월 1일 시행되는 상속세 및 증여세법 개정(법률 제22150호)은 가업상속공제 개편(2027년 7월 1일 이후 상속분), 최대주주 상장주식 주가 누르기 평가(2028년 1월 1일 이후), 장애인신탁 증여세 불산입 한도 10억 원(2027년 1월 1일 이후), 가상자산사업자 금융재산 일괄조회(2027년 1월 1일 이후)를 담았을 뿐 세율(10~50%)·기초공제 2억 원·일괄공제 5억 원·자녀공제 1인당 5,000만 원·배우자 상속공제(5~30억 원)·금융재산 상속공제·동거주택 상속공제는 바꾸지 않았습니다. 유산취득세 전환(의안 2210618·2221818), 자녀공제 1인당 5억 원(2026년 8월 발의), 일괄공제 7억 원·배우자 최소공제 10억 원(의안 2213925), 최고세율 40% 인하(의안 2221801)는 모두 국회에 계류 중이라 2027년 1월 1일 기준으로는 적용되지 않습니다.</p>
+        <p class="faq-q">Q. 배우자 상속공제 5억~30억 원은 어떻게 정해지나요?</p>
+        <p class="faq-a">배우자 상속공제는 실제 상속받은 금액, 법정상속지분 한도금액, 30억 원 중 가장 작은 금액입니다(상증세법 제19조 제1항). 한도금액 = (상속재산가액 − 공과금·채무 + 10년 이내 상속인 증여재산) × 배우자 법정상속분(− 배우자의 사전증여 과세표준)이고, 배우자 법정상속분은 자녀 1명이면 3/5(60%), 2명이면 3/7(42.86%), 3명이면 1/3(33.33%)입니다(민법 제1009조). 배우자가 실제 상속받은 금액이 없거나 5억 원 미만이면 5억 원을 공제하고, 한도금액이 5억 원 미만이어도 최소 5억 원을 공제합니다(제19조 제4항·국세청 해석). 5억 원을 넘는 공제를 받으려면 상속세 신고기한 다음 날부터 9개월이 되는 날까지 배우자 명의로 분할(등기·명의개서 포함)하고 세무서에 신고해야 합니다.</p>
+        <p class="faq-q">Q. 금융재산 상속공제는 얼마나 되나요?</p>
+        <p class="faq-a">예금·주식·채권·보험금 등 금융재산에서 금융채무를 뺀 순금융재산이 2,000만 원 이하이면 전액, 2,000만 원을 넘으면 순금융재산의 20%와 2,000만 원 중 큰 금액을 공제하되 최대 2억 원까지 공제합니다(상증세법 제22조). 예를 들어 순금융재산 1억 원이면 2,000만 원, 5억 원이면 1억 원, 10억 원 이상이면 2억 원 한도가 적용됩니다. 금융재산은 총 상속재산에 이미 포함된 금액이므로 계산기에 총 상속재산과 순금융재산을 따로 넣습니다. 최대주주가 보유한 주식과 신고기한까지 신고하지 않은 타인 명의 금융재산은 공제 대상에서 빠집니다.</p>
+        <p class="faq-q">Q. 동거주택 상속공제 요건과 한도는 무엇인가요?</p>
+        <p class="faq-a">피상속인과 상속인(직계비속과 대습상속을 받은 그 배우자)이 상속개시일부터 소급해 10년 이상 계속 같은 주택에서 동거했고(상속인이 미성년자인 기간은 제외), 10년 이상 1세대를 구성하면서 1세대 1주택에 해당했으며, 상속개시일 현재 상속인이 무주택자이거나 피상속인과 공동으로 1세대 1주택을 보유한 사람으로서 그 주택을 상속받은 경우에 상속주택가액(주택부수토지 포함, 주택에 담보된 피상속인 채무는 차감)의 100%를 공제합니다. 한도는 6억 원입니다(상증세법 제23조의2). 징집·취학·근무상 형편·질병 요양 등 시행령이 정한 사유로 동거하지 못한 기간은 동거 기간에 넣지 않습니다.</p>
+        <p class="faq-q">Q. 세대생략 할증은 얼마나 붙나요? 조부모가 손자녀에게 재산을 물려주면?</p>
+        <p class="faq-a">상속인이나 수유자가 피상속인의 자녀가 아닌 직계비속(손자녀 등)이면 상속세 산출세액에 '그 상속인이 받은 재산 ÷ 상속재산(가산한 상속인 증여재산 포함)'의 비율을 곱한 금액의 30%를 가산합니다. 그 상속인이 미성년자이면서 받은 상속재산이 20억 원을 초과하면 40%를 가산합니다(상증세법 제27조). 대습상속은 할증 대상이 아닙니다. 예를 들어 배우자·자녀 없이 상속재산 15억 원 전부를 성년 손자녀가 받으면 과세표준 10억 원, 산출세액 2억 4,000만 원에 30% 할증 7,200만 원을 더한 3억 1,200만 원에서 신고세액공제 3%(936만 원)를 빼 3억 264만 원을 냅니다.</p>
+        <p class="faq-q">Q. 사전증여가 있으면 상속세는 어떻게 달라지나요?</p>
+        <p class="faq-a">상속개시일 전 10년 이내에 피상속인이 상속인에게 증여한 재산가액과 5년 이내에 상속인이 아닌 자에게 증여한 재산가액은 상속세 과세가액에 가산합니다(상증세법 제13조). 이미 낸 증여세는 상속세 산출세액에서 공제하되, 상속세 산출세액 × (가산한 증여재산의 과세표준 ÷ 상속세 과세표준)을 한도로 하고(제28조), 상속세 과세가액이 5억 원 이하이면 공제하지 않습니다. 예를 들어 총 상속재산 20억 원에 배우자·자녀 2명, 10년 전 자녀에게 증여한 1억 원(기납부 증여세 500만 원)이 있으면 과세가액 21억 원 → 상속공제 13억 5,714만 원 → 과세표준 7억 4,286만 원 → 산출세액 1억 6,286만 원 − 증여세액 공제 500만 원 − 신고세액공제 473만 원 = 1억 5,312만 원입니다.</p>
+        <p class="faq-q">Q. 상속세 신고 기한과 분납·연부연납은 어떻게 되나요?</p>
+        <p class="faq-a">상속세 과세표준 신고·납부 기한은 상속개시일이 속하는 달의 말일부터 6개월 이내입니다(상증세법 제67조, 피상속인이나 상속인이 외국에 주소를 두면 9개월). 기한 내 신고하면 (산출세액 + 세대생략 할증 − 증여세액 공제 등)의 3%를 신고세액공제로 뺍니다(제69조). 낼 세액이 1,000만 원을 넘으면 납부기한이 지난 뒤 2개월 이내에 분납할 수 있고(2,000만 원 이하면 1,000만 원 초과금, 2,000만 원 초과면 세액의 50% 이하), 2,000만 원을 넘으면 담보를 제공하고 연부연납을 신청해 일반 재산은 허가일부터 10년까지 나눠 낼 수 있습니다(제70조·제71조). 연부연납 가산금 이자율은 연 3.1%입니다(2025년 3월 21일 이후).</p>
+        <p class="faq-q">Q. 배우자에게 더 많이 물려주면 상속세가 줄어드나요?</p>
+        <p class="faq-a">네, 배우자 상속공제는 최대 30억 원까지 늘어나므로 법정상속지분 한도 안에서 배우자가 실제로 상속받는 금액을 늘리면 공제가 커집니다. 다만 법정상속지분 한도(자녀 1명 60%·2명 42.86%·3명 33.33%)를 넘는 부분은 공제되지 않고, 5억 원을 넘는 공제를 받으려면 상속세 신고기한 다음 날부터 9개월 안에 배우자 명의로 분할·신고해야 합니다. 예를 들어 아파트 15억 원을 배우자와 자녀 1명이 상속할 때 자녀가 모두 받아 배우자 실제 상속액이 0이면 공제 10억 원(일괄 5억 + 배우자 최소 5억)으로 8,730만 원을 내지만, 배우자가 법정지분 9억 원을 받으면 공제 14억 원으로 970만 원만 냅니다.</p>
+
+        <div class="info-box">
+          <h3>더 정확하게 확인하려면</h3>
+          <ul>
+            <li>신고·상담: 국세상담센터 126, 홈택스(hometax.go.kr) 상속세 신고, 손택스 앱, 관할 세무서</li>
+            <li>법령·안내: 상속세 및 증여세법 제13조·제14조·제18조~제28조·제67조·제69조~제71조·제73조, 같은 법 시행령 제9조·제17조·제20조의2, 민법 제1009조, 국세청 '상속세 세액계산 흐름도'</li>
+            <li>함께 보면 좋은 도구·글: <a href="../gift-tax-calculator/index.html">2026~2027 증여세 &amp; 혼인·출산 공제 계산기</a>, <a href="../property-tax-calculator/index.html">2026~2027 주택 재산세 &amp; 종합부동산세 계산기</a>, <a href="../capital-gains-tax-calculator/index.html">2026~2027 주택 양도소득세 계산기</a>, <a href="../../guides/gift-tax-guide/index.html">2026~2027 증여세 면제한도·혼인·출산 공제 &amp; 자진신고 3% 완벽 가이드</a>, <a href="../../guides/tax-refund/index.html">국세 환급금 조회·수령 방법 총정리</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="guide-grid" style="margin-top:18px">
+        <a class="card guide-card" href="../gift-tax-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026~2027 증여세 &amp; 혼인·출산 공제 계산기</h3>
+            <p>배우자 6억·직계존속 5,000만/2,000만·혼인출산 1억·세율 10~50%·세대생략 할증 30%/40%·10년 사전증여 합산·자진신고 3%</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../property-tax-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026~2027 주택 재산세 &amp; 종합부동산세 계산기</h3>
+            <p>재산세 공정시장가액비율 43~45%·특례세율 0.05~0.35%·종부세 12억/14억 공제·세액공제 80%·농어촌특별세 20%</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../capital-gains-tax-calculator/index.html">
+          <div class="body">
+            <span class="cat">계산기</span>
+            <h3>2026~2027 주택 양도소득세 계산기</h3>
+            <p>1세대 1주택 비과세 12억 원·초과분 안분·장기보유특별공제 표2 최대 80%·기본세율 6~45%·다주택 중과·2027년 한시 완화</p>
+            <span class="more">계산해 보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/gift-tax-guide/index.html">
+          <div class="thumb"><img src="../../assets/img/gift-tax-2026-2027-summary-card.png?v=20261221g" alt="2026~2027 증여세 면제한도·혼인·출산 공제 &amp; 자진신고 3% 완벽 가이드 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">세금·증여</span>
+            <h3>2026~2027 증여세 면제한도·혼인·출산 공제 &amp; 자진신고 3% 완벽 가이드</h3>
+            <p>배우자 6억·직계존속 5,000만(미성년 2,000만)·혼인·출산 1억, 세율 10~50%, 세대생략 할증 30%/40%, 신고기한 3개월·자진신고 3%</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/tax-refund/index.html">
+          <div class="thumb"><img src="../../assets/img/tax-refund-2026-summary-card.png?v=20261221f" alt="국세 환급금 조회·수령 방법 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">국세</span>
+            <h3>국세 환급금 조회·수령 방법 총정리</h3>
+            <p>홈택스·손택스·정부24·ARS 1544-9944에서 수수료 없이 찾는 법</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+        <a class="card guide-card" href="../../guides/hometown-donation/index.html">
+          <div class="thumb"><img src="../../assets/img/gohyang-2026-summary-card.png?v=20261221f" alt="2026 고향사랑기부제 세액공제 요약 카드" loading="lazy"></div>
+          <div class="body">
+            <span class="cat">연말정산</span>
+            <h3>2026 고향사랑기부제 세액공제 총정리</h3>
+            <p>10만 원까지 100%·10~20만 원 44%·12월 31일 마감·2027년 권역별 차등</p>
+            <span class="more">읽어보기 →</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong>Aidenblog 생활금융</strong>
+        <p>환급금·절세·숨은돈을 1분 만에 확인하는 생활 금융 도구함</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <a href="../../index.html">홈</a>
+        <a href="../../tools/yearend-settlement-calculator/index.html">연말정산 계산기</a>
+        <a href="../../tools/salary-calculator/index.html">실수령액 계산기</a>
+        <a href="../../tools/unemployment-calculator/index.html">실업급여 계산기</a>
+        <a href="../../tools/severance-calculator/index.html">퇴직금 계산기</a>
+        <a href="../../tools/deposit-calculator/index.html">예·적금 이자 계산기</a>
+        <a href="../../tools/loan-calculator/index.html">대출 이자 계산기</a>
+        <a href="../../tools/parental-leave-calculator/index.html">육아휴직 급여 계산기</a>
+        <a href="../../tools/jeonse-wolse-calculator/index.html">전월세 전환·비교 계산기</a>
+        <a href="../../tools/nhis-calculator/index.html">건강보험료·피부양자 계산기</a>
+        <a href="../../tools/year-end-tax-calculator/index.html">연말정산 환급·카드 공제 계산기</a>
+        <a href="../../tools/refinance-calculator/index.html">대출 갈아타기 계산기</a>
+        <a href="../../tools/national-pension-calculator/index.html">국민연금 예상 수령액 계산기</a>
+        <a href="../../tools/gift-tax-calculator/index.html">증여세·혼인출산 공제 계산기</a>
+        <a href="../../tools/weekly-holiday-allowance-calculator/index.html">주휴수당·연차수당 계산기</a>
+        <a href="../../tools/car-tax-calculator/index.html">자동차세·연납 계산기</a>
+        <a href="../../tools/hometown-donation-calculator/index.html">고향사랑기부제 계산기</a>
+        <a href="../../tools/pension-irp-calculator/index.html">연금저축·IRP 계산기</a>
+        <a href="../../tools/acquisition-tax-calculator/index.html">취득세·중개보수 계산기</a>
+        <a href="../../tools/capital-gains-tax-calculator/index.html">양도소득세 계산기</a>
+        <a href="../../tools/property-tax-calculator/index.html">재산세·종부세 계산기</a>
+        <a href="../../tools/inheritance-tax-calculator/index.html">상속세 계산기</a>
+        <a href="../../guides/tax-refund/index.html">국세 환급금</a>
+        <a href="../../guides/hidden-money/index.html">숨은 보험금</a>
+        <a href="../../guides/nhis-refund/index.html">건강보험 환급금</a>
+        <a href="../../guides/kpass/index.html">교통비 환급</a>
+        <a href="../../guides/telecom-refund/index.html">통신비 환급</a>
+        <a href="../../guides/unemployment-benefit/index.html">실업급여 가이드</a>
+        <a href="../../guides/wolse-tax-credit/index.html">월세 세액공제 가이드</a>
+        <a href="../../guides/pension-irp-tax-credit/index.html">연금저축·IRP 가이드</a>
+        <a href="../../guides/cheongyak-tax-deduction/index.html">주택청약 소득공제 가이드</a>
+        <a href="../../guides/culture-fitness-deduction/index.html">문화비·헬스장 공제 가이드</a>
+        <a href="../../guides/hometown-donation/index.html">고향사랑기부제 가이드</a>
+        <a href="../../guides/earned-income-credit/index.html">근로·자녀장려금 가이드</a>
+        <a href="../../guides/jeonse-guarantee-fee/index.html">전세보증료 지원 가이드</a>
+        <a href="../../guides/parental-leave-benefit/index.html">육아휴직 급여 가이드</a>
+        <a href="../../guides/maternity-leave-benefit/index.html">출산전후휴가·육아기 단축 가이드</a>
+        <a href="../../guides/unclaimed-insurance/index.html">숨은 보험금·휴면예금 완벽 가이드</a>
+        <a href="../../guides/car-tax-prepay/index.html">자동차세 연납 가이드</a>
+        <a href="../../guides/youth-savings-comparison/index.html">청년도약·청년미래적금 비교 가이드</a>
+        <a href="../../guides/mortgage-refinance/index.html">주담대·전세대출 갈아타기 가이드</a>
+        <a href="../../guides/energy-utility-discount/index.html">에너지바우처·공과금 감면 가이드</a>
+        <a href="../../guides/national-pension-guide/index.html">국민연금 수령액·연기 가이드</a>
+        <a href="../../guides/salary-deduction-guide/index.html">4대보험·실수령액 공제 가이드</a>
+        <a href="../../guides/severance-tax-guide/index.html">퇴직금·퇴직소득세 가이드</a>
+        <a href="../../guides/gift-tax-guide/index.html">증여세·혼인출산 공제 가이드</a>
+        <a href="../../guides/weekly-holiday-allowance-guide/index.html">주휴수당·연차수당 가이드</a>
+      </nav>
+    </div>
+    <nav class="foot-legal" aria-label="사이트 정보">
+      <a href="../../about/index.html">소개</a>
+      <a href="../../privacy/index.html">개인정보처리방침</a>
+      <a href="../../terms/index.html">이용약관</a>
+      <a href="../../contact/index.html">문의</a>
+    </nav>
+    <p class="disclaimer">© 2026 Aidenblog. 이 사이트의 글과 계산기는 일반 정보 제공을 목적으로 하며 세무·법률 자문이 아닙니다. 계산 결과는 입력값과 2027년 1월 1일 기준 상속세 및 증여세법(법률 제22150호)·국세청 안내를 바탕으로 한 예상치이므로, 실제 상속세는 재산 평가·유증·상속포기·가업상속공제·가산세 등에 따라 달라질 수 있습니다. 신고 전 국세상담센터(126)·홈택스·관할 세무서에서 확인하세요.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/inheritance-tax-calculator.js?v=20270101a"></script>
+</body>
+</html>
